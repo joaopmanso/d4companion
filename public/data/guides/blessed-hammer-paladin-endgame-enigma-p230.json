@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/blessed-hammer-paladin-endgame/?var=0",
  "updated": "November 27, 2026",
  "author": "",
- "checked": "2026-11-27",
+ "checked": "2026-11-28",
  "tier": "B",
  "short": "Hammerdin",
  "slots": {
@@ -18,7 +18,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/crown_of_lucion.png",
-    "tip": "Crown of Lucion\nMythic Unique Helm\nPrimary Core Stat\nMaximum Life\nResistance to All Elements\nCooldown Reduction\nMaximum Life\nEach time you use a Skill with a Primary Resource Cost, gain x [9.75%] increased damage and Resource Cost is increased by +30% for 6 seconds, stacking up to 6 times.\nDropped By:\nAll Bosses, \nAstaroth"
+    "tip": "Crown of Lucion\nMythic Unique Helm\nPrimary Core Stat\nResource Cost Reduction\nResistance to All Elements\nCooldown Reduction\nMaximum Resolve Stacks\nEach time you use a Skill with a Primary Resource Cost, gain x [9.75%] increased damage and Resource Cost is increased by +30% for 6 seconds, stacking up to 6 times.\nDropped By:\nAll Bosses, \nAstaroth"
    },
    "affixes": [
     "strength",
@@ -53,7 +53,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
-    "tip": "Juggernaut's Aspect\nCodex • Every Class\nYou gain + [100 - 150%] Total Armor, but your Evade has 100% increased Cooldown.\nStrength\nMaximum Life\nArmor\nCooldown Reduction\nMaximum Resolve Stacks\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+    "tip": "Juggernaut's Aspect\nCodex • Every Class\nYou gain + [100 - 150%] Total Armor, but your Evade has 100% increased Cooldown.\nMaximum Life\nHeaven's Radiant Fire\n: Maximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
     "life"
@@ -88,7 +88,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fists_of_fate.png",
-    "tip": "Fists of Fate\nUnique Gloves\nPrimary Core Stat\nAll Damage Multiplier\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nDefiance Aura Potency\nYour attacks randomly deal 1% to [250 - 300%] of their normal damage.\nDropped By:\nAll Bosses"
+    "tip": "Fists of Fate\nMythic Unique Gloves\nPrimary Core Stat\nPhysical Damage Multiplier\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nDefiance Aura Potency\nYour attacks randomly deal 1% to [390%] of their normal damage.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "critChance",
@@ -119,7 +119,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/tibault's_will.png",
-    "tip": "Tibault's Will\nUnique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nThorns\nMaximum Resolve Stacks\nYou deal x [15 - 20%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
+    "tip": "Tibault's Will\nUnique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nFaith Regeneration\nHoly Light Aura Potency\nYou deal x [15 - 20%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "strength",
@@ -156,7 +156,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
-    "tip": "Aspect of Rallying Reversal\nCodex • Every Class\nWhen you Crowd Control an enemy or apply any Stagger to a Boss, gain 1 Ferocity and [10 - 15%] Damage Reduction for 4 seconds.\nStrength\nMaximum Life\nMaximum Evade Charge\nFaith Regeneration\nEvade Cooldown Reduction\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
+    "tip": "Aspect of Rallying Reversal\nCodex • Every Class\nWhen you Crowd Control an enemy or apply any Stagger to a Boss, gain 1 Ferocity and [10 - 15%] Damage Reduction for 4 seconds.\nStrength\nMaximum Life\nMaximum Evade Charge\nFaith Regeneration\nEvade Cooldown Reduction\nHeaven's Radiant Fire\n: Maximum Life\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
    },
    "affixes": [
     "strength",
@@ -188,7 +188,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/herald's_morningstar.png",
-    "tip": "Herald's Morningstar\nUnique 1h Mace\nWeapon Damage\nRanks to Blessed Hammer\nCritical Strike Damage Multiplier\nAll Damage Multipler\nCritical Strike Chance\nBlessed Hammer deals x [80 - 100%] increased damage.\n\nLucky Hit: Up to a 20% chance to spawn a base Blessed Hammer on the target hit.\nPaladin\nDropped By:\nUrivar"
+    "tip": "Herald's Morningstar\nMythic Unique 1h Mace\nWeapon Damage\nRanks to Blessed Hammer\nCritical Strike Damage Multiplier\nAll Damage Multipler\nCritical Strike Chance\nBlessed Hammer deals x [130%] increased damage.\n\nLucky Hit: Up to a 20% chance to spawn a base Blessed Hammer on the target hit.\nPaladin\nDropped By:\nUrivar"
    },
    "affixes": [
     "weaponDamage",
@@ -223,7 +223,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of Sin\nSoul Splinter\nJewelry:4375 Lightning Resistance\nYou gain +50% Maximum Health, but your Maximum Primary Resource is reduced by 30%."
+    "tip": "Aspect of Utmost Glory\nPaladin\nWhile Healthy your Skills deal x [20 - 35%] increased damage. Double this bonus against Weakened enemies.\nVulnerable Damage Multiplier\nAll Damage Multiplier\nAll Skills\nCritical Strike Damage Multiplier\nCooldown Reduction\nAspect of the Disciple\n+1 Set count to \nLight's Epiphany\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "vulnDamage",
@@ -259,7 +259,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Duelist's Aspect\nCodex • Paladin\nWhile using a one-handed weapon, attacks increase your Weapon Damage by x [4.5 - 6.5%] stacking up to 10 times.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\n+1 Set count to \nCathan's Righteous Will\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Duelist's Aspect\nCodex • Paladin\nWhile using a one-handed weapon, attacks increase your Weapon Damage by x [4.5 - 6.5%] stacking up to 10 times.\nStrength\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\n+1 Set count to \nCathan's Iron Conviction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critChance",
@@ -295,7 +295,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of the Mother\nSoul Splinter\nJewelry:4375 Physical Resistance\nYou are Unhindered. Touching enemies makes them Vulnerable for 10 seconds. After touching 250 enemies, you are Stunned for 4 seconds."
+    "tip": "Crushing Aspect\nCodex • Paladin\nWhile Fortified, you deal x [45 - 65%] increased damage.\nCritical Strike Chance\nStrength\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCooldown Reduction\n+1 Set count to \nCathan's Iron Conviction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critChance",
@@ -452,7 +452,7 @@
    {
     "name": "Fanaticism Aura",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/fanaticism_aura.png",
-    "tip": "Fanaticism Aura\nRank 15\nAura\nZealot\nCooldown: 15 seconds\nPassive: Spending Faith emanates power from you, granting you and your allies + [7%] Attack Speed and + [2.8%] Critical Strike Chance for 3 seconds up to a maximum of 4 times.\nActive: Weaken all Nearby enemies for 4 seconds.\nModifiers\nFanaticism Aura's passive stacks 1 additional time.\nFanaticism Aura gains 15% more bonus from potency.\nFanaticism Aura Passive increases Critical Strike Damage by x [8.4%] for you and your allies.\nCritical Strikes trigger Fanaticism's Passive."
+    "tip": "Fanaticism Aura\nRank 15\nAura\nZealot\nCooldown: 15 seconds\nPassive: Spending Faith emanates power from you, granting you and your allies + [7%] Attack Speed and + [2.8%] Critical Strike Chance for 3 seconds up to a maximum of 4 times.\nActive: Weaken all Nearby enemies for 4 seconds.\nModifiers\nFanaticism Aura's passive stacks 1 additional time.\nFanaticism Aura gains 15% more bonus from potency.\nWeakened enemies who die within Fanaticism Aura's radius Heal you for 0.5% and Fortify for [1.4%] of your Maximum Life."
    },
    {
     "name": "Defiance Aura",
@@ -462,12 +462,12 @@
    {
     "name": "Holy Light Aura",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/holy_light_aura.png",
-    "tip": "Holy Light Aura\nRank 1\nAura\nJudicator\nCooldown: 25 seconds\nLucky Hit: 25%\nPassive: You and your allies emanate the Light, dealing [45%] damage every 2 seconds to 3 random Nearby enemies. Attack Speed further increases this damage.\nActive: Unleash 2 pure bolts of light, dealing [320%] Holy damage to the Closest enemy and chaining up to 4 additional enemies before returning to you. When your first bolt of light returns, Heal for 12% of your Maximum Life.\nModifiers\nHoly Light Aura's passive now targets 1 additional enemies.\nHoly Light Aura's deals x40% increased damage against enemies affected by Judgement.\nHoly Light's active now Stuns enemies for 3 seconds and deals [130%] damage in an area if the enemy dies during this effect.\nHoly Damage"
+    "tip": "Holy Light Aura\nRank 4\nAura\nJudicator\nCooldown: 25 seconds\nLucky Hit: 25%\nPassive: You and your allies emanate the Light, dealing [59%] damage every 2 seconds to 3 random Nearby enemies. Attack Speed further increases this damage.\nActive: Unleash 2 pure bolts of light, dealing [416%] Holy damage to the Closest enemy and chaining up to 4 additional enemies before returning to you. When your first bolt of light returns, Heal for 12% of your Maximum Life.\nModifiers\nHoly Light Aura's active bounces 1 additional time.\nHoly Light Aura gains 15% more bonus from potency.\nHoly Light's active also Judges enemies and its Cooldown is reduced per rank.\nHoly Damage"
    },
    {
     "name": "Rally",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/rally.png",
-    "tip": "Rally\nRank 4\nValor\nZealot\nCharges: 3\nCharge Cooldown: 16 seconds\nRally forth, generating [19] Faith and gaining +15% Movement Speed for 6 seconds.\nModifiers\nCasting Rally increases your Critical Strike Chance by +5% while active.\nRally's Cooldown and Costs are reduced by 15%.\nRally generates 20 more Faith and gains 1 additional Charge."
+    "tip": "Rally\nRank 1\nValor\nZealot\nCharges: 3\nCharge Cooldown: 16 seconds\nRally forth, generating [16] Faith and gaining +15% Movement Speed for 6 seconds.\nModifiers\nCasting Rally increases your Critical Strike Chance by +5% while active.\nRally's Cooldown and Costs are reduced by 15%.\nRally generates 20 more Faith and gains 1 additional Charge."
    },
    {
     "name": "Arbiter of Justice",

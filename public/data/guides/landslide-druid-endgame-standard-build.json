@@ -5,20 +5,20 @@
  "build": "Landslide - Druid",
  "variant": "Standard Build",
  "url": "https://d4builds.gg/builds/landslide-druid-endgame/?var=0",
- "updated": "September 18, 2026",
+ "updated": "November 28, 2026",
  "author": "",
- "checked": "2026-10-30",
- "tier": "A",
- "short": "Landslide",
+ "checked": "2026-11-28",
+ "tier": "",
+ "short": "Landslide - Druid",
  "slots": {
   "helm": {
    "name": "Helm",
    "item": {
-    "name": "Leoric's Crown",
-    "kind": "unique",
-    "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/leoric's_crown.png",
-    "tip": "Leoric's Crown\nUnique Helm\nPrimary Core Stat\nMaximum Life\nArmor\nResource Generation\nMaximum Life\nThis item counts as Jewelery and increases the effect of any gem socketed into the helm by x [75 - 100%]."
+    "name": "Snowveiled Aspect",
+    "kind": "aspect",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
+    "tip": "Snowveiled Aspect\nCodex • Druid\nWhile you have a Barrier, gain [20 - 30%] Damage Reduction.\nWillpower\nMaximum Life\nArmor\nResource Generation\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
     "willpower",
@@ -27,10 +27,11 @@
     "resourceGen"
    ],
    "affixNames": [
-    "Primary Core Stat",
+    "Willpower",
     "Maximum Life",
     "Armor",
-    "Resource Generation"
+    "Resource Generation",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -40,36 +41,34 @@
    ],
    "aspects": [],
    "sockets": [
-    "Splinter of Pain",
-    "Splinter of Hellfire"
+    "Sapphire",
+    "Sapphire"
    ],
    "socketArt": {
-    "Splinter of Pain": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_pain.png",
-    "Splinter of Hellfire": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_hellfire.png"
+    "Sapphire": "https://sunderarmor.com/DIABLO4/Gems/grand-sapphire.png"
    }
   },
   "chest": {
    "name": "Chest Armor",
    "item": {
-    "name": "Enigma",
-    "kind": "runeword",
-    "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/d4_chest_armor.png",
-    "tip": "Enigma\nUnique Chest Armor\nRanks to All Skills\nMovement Speed\nDamage Reduction\nMaximum Life\nArmor\nJahIthBer\nMaximum Life\nYour Evade is now Sorcerer's Teleport and costs 33 Primary Resource."
+    "name": "Aspect of Heavenly Strength",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
+    "tip": "Aspect of Heavenly Strength\nDruid\nWhile wielding a Two Handed Weapon, gain [20 - 30%] Damage Reduction.\nWillpower\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
-    "ranksAll",
-    "movementSpeed",
-    "damageReduction",
+    "willpower",
     "life",
-    "armor"
+    "armor",
+    "resAll"
    ],
    "affixNames": [
-    "Ranks To All Skills",
-    "Movement Speed",
-    "Damage Reduction",
+    "Willpower",
     "Maximum Life",
-    "Armor"
+    "Armor",
+    "Resistance To All Elements",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -79,11 +78,11 @@
    ],
    "aspects": [],
    "sockets": [
-    "Igni",
+    "Cir",
     "Que"
    ],
    "socketArt": {
-    "Igni": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+    "Cir": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
     "Que": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
    }
   },
@@ -94,19 +93,19 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fists_of_fate.png",
-    "tip": "Fists of Fate\nUnique Gloves\nPrimary Core Stat\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Chance\nCrowd Control Duration\nYour attacks randomly deal 1% to [250 - 300%] of their normal damage.\nDropped By:\nAll Bosses"
+    "tip": "Fists of Fate\nShapeshifting Skills\nYour attacks randomly deal 1% to [250 - 300%] of their normal damage."
    },
    "affixes": [
     "willpower",
     "vulnDamage",
-    "critDamage",
-    "critChance"
+    "critDamage"
    ],
    "affixNames": [
     "Primary Core Stat",
     "Vulnerable Damage Multiplier",
     "Critical Strike Damage Multiplier",
-    "Critical Strike Chance"
+    "All Damage Multiplier",
+    "Horadric Affix"
    ],
    "tempers": [],
    "aspects": [],
@@ -120,7 +119,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/tibault's_will.png",
-    "tip": "Tibault's Will\nUnique Pants\nWillpower\nMaximum Life\nArmor\nSpirit Regeneration\nMaximum Resolve Stacks\nYou deal x [15 - 20%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
+    "tip": "Tibault's Will\nUnique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Life\nYou deal x [15 - 20%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "willpower",
@@ -132,7 +131,8 @@
     "Primary Core Stat",
     "Maximum Life",
     "Armor",
-    "Resistance To All Elements"
+    "Resistance To All Elements",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -142,22 +142,22 @@
    ],
    "aspects": [],
    "sockets": [
-    "Poc",
-    "Thul"
+    "Igni",
+    "Kry"
    ],
    "socketArt": {
-    "Poc": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
-    "Thul": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
+    "Igni": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+    "Kry": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
    }
   },
   "boots": {
    "name": "Boots",
    "item": {
-    "name": "Exploiter's Aspect",
+    "name": "Overcharged Aspect",
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
-    "tip": "Exploiter's Aspect\nEvery Class\nYou have +50% increased Crowd Control Duration. While enemies are Unstoppable, you deal x [30 - 50%] increased damage to them.\nWillpower\nMaximum Life\nArmor\nMovement Speed\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
+    "tip": "Overcharged Aspect\nCodex • Druid\nYour Storm Skill damage makes enemies Vulnerable for 4 seconds. You deal x [15 - 20%] increased damage to Vulnerable enemies.\nWillpower\nMaximum Life\nArmor\nMovement Speed\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
    },
    "affixes": [
     "willpower",
@@ -169,7 +169,8 @@
     "Willpower",
     "Maximum Life",
     "Armor",
-    "Movement Speed"
+    "Movement Speed",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -185,10 +186,10 @@
    "name": "2H Weapon",
    "item": {
     "name": "The Basilisk",
-    "kind": "mythic",
-    "rarity": "mythic",
+    "kind": "unique",
+    "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/the_basilisk.png",
-    "tip": "The Basilisk\nMythic Unique Staff\nWeapon Damage\nCritical Strike Damage Multiplier\nMaximum Life\nWillpower\nCritical Strike Chance\nPetrified enemies have a + [130%] increased chance to be Critically Struck and take x [117%] increased damage. Additionally, Earth Skills Petrify Healthy enemies for 3 seconds.\nDruid\nDropped By:\nGrigoire"
+    "tip": "The Basilisk\nUnique Staff\nWeapon Damage\nCritical Strike Damage Multiplier\nMaximum Life\nWillpower\nAttack Speed\nPetrified enemies have a + [80 - 100%] increased chance to be Critically Struck and take x [60 - 90%] increased damage. Additionally, Earth Skills Petrify Healthy enemies for 3 seconds.\nDruid\nDropped By:\nGrigoire"
    },
    "affixes": [],
    "affixNames": [],
@@ -205,23 +206,23 @@
   "amulet": {
    "name": "Amulet",
    "item": {
-    "name": "Locran's Talisman",
+    "name": "Banished Lord's Talisman",
     "kind": "unique",
     "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/locran's_talisman.png",
-    "tip": "Splinter of Anguish\nSoul Splinter\nJewelry:4375 Fire Resistance\nYou gain +20% Critical Strike Chance and Attack Speed, but your Primary Resource Costs are increased by 30%."
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/banished_lord's_talisman.png",
+    "tip": "Banished Lord's Talisman\nUnique Amulet\nPrimary Core Stat\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nExploiter's Aspect\nAfter you spend 275 of your Primary Resource, gain 4 stacks of Overpower. Consuming Overpower increases your Critical Strike damage by x [80 - 100%] for 8 seconds.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "willpower",
     "critDamage",
-    "vulnDamage",
-    "critChance"
+    "vulnDamage"
    ],
    "affixNames": [
     "Primary Core Stat",
     "Critical Strike Damage Multiplier",
     "Vulnerable Damage Multiplier",
-    "Critical Strike Chance"
+    "All Damage Multiplier",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -230,35 +231,36 @@
     ]
    ],
    "aspects": [
-    "Overcharged Aspect"
+    "Exploiter's Aspect"
    ],
    "sockets": [
-    "Splinter of Anguish"
+    "Ruby"
    ],
    "socketArt": {
-    "Splinter of Anguish": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_anguish.png"
+    "Ruby": "https://sunderarmor.com/DIABLO4/Gems/grand-ruby.png"
    }
   },
   "ring1": {
    "name": "Ring 1",
    "item": {
-    "name": "Ring of Starless Skies",
-    "kind": "mythic",
-    "rarity": "mythic",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/ring_of_starless_skies.png",
-    "tip": "Splinter of the Black Soulstone\nSoul Splinter\nJewelry:50 All Stats\nYour kills absorbs a soul for 10 seconds. Each soul increases your damage by x2.5%, but increases your damage taken by 1%. This effect can stack up to 200 times, but does not refresh."
+    "name": "Crushing Aspect",
+    "kind": "aspect",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Crushing Aspect\nCodex • Druid\nWhile Fortified, you deal x [45 - 65%] increased damage.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nPhysical Resistance\nCritical Strike Damage\n+1 Set count to \nRush of the Red Wolf Moon\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "willpower",
     "attackSpeed",
     "critDamage",
-    "critChance"
+    "vulnDamage"
    ],
    "affixNames": [
-    "151 Primary Core Stat",
-    "26.25% Attack Speed",
+    "Willpower",
+    "Attack Speed",
     "Critical Strike Damage Multiplier",
-    "Critical Strike Chance"
+    "Vulnerable Damage Multiplier",
+    "+1 Set Count To Might Of The Den Mother"
    ],
    "tempers": [
     [
@@ -268,32 +270,33 @@
    ],
    "aspects": [],
    "sockets": [
-    "Splinter of the Black Soulstone"
+    "Topaz"
    ],
    "socketArt": {
-    "Splinter of the Black Soulstone": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_the_black_soulstone.png"
+    "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
    }
   },
   "ring2": {
    "name": "Ring 2",
    "item": {
-    "name": "Fractured Runestone",
-    "kind": "unique",
-    "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fractured_runestone.png",
-    "tip": "Splinter of Pain\nSoul Splinter\nJewelry:4375 Poison Resistance\nYou gain 25% Damage Reduction, but you lose 30% Movement Speed."
+    "name": "Archdruid's Aspect",
+    "kind": "aspect",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Archdruid's Aspect\nCodex • Druid\nGain an additional passive bonus for each Druid form:\n\n- Human: x [45 - 60%] increased damage to Distant enemies.\n- Werewolf: x [45 - 60%] increased Critical Strike Damage to Close enemies.\n- Werebear: x [45 - 60%] increased damage while you have Resolve\nWillpower\nCritical Strike Damage Multiplier\nMaximum Life\nPhysical Damage Multiplier\nCritical Strike Chance\nRush of the Red Wolf Moon\n: Werewolf Skill Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "willpower",
-    "ranks:earth-skills",
+    "attackSpeed",
     "critDamage",
-    "critChance"
+    "vulnDamage"
    ],
    "affixNames": [
     "Willpower",
-    "Ranks To Earth Skills",
+    "Attack Speed",
     "Critical Strike Damage Multiplier",
-    "Critical Strike Chance"
+    "Vulnerable Damage Multiplier",
+    "+1 Set Count To Song Of The Old Mountain"
    ],
    "tempers": [
     [
@@ -303,41 +306,41 @@
    ],
    "aspects": [],
    "sockets": [
-    "Splinter of Pain"
+    "Emerald"
    ],
    "socketArt": {
-    "Splinter of Pain": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_pain.png"
+    "Emerald": "https://sunderarmor.com/DIABLO4/Gems/grand-emerald.png"
    }
   }
  },
  "runes": [
+  {
+   "name": "Cir",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+   "tip": "Cir\nMagic Rune of Ritual\nGain: 300 Offering\nCast 5 Skills then become exhausted for 3 seconds."
+  },
+  {
+   "name": "Que",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
+   "tip": "Que\nRare Rune of Invocation\nRequires: 500 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Druid's Earthen Bulwark, granting yourself a Barrier."
+  },
   {
    "name": "Igni",
    "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
    "tip": "Igni\nLegendary Rune of Ritual\nGain: 25 Offering\nStores offering every 0.3 seconds. Cast a non-Basic Skill to gain the stored offering. (Up to 500 Offering)."
   },
   {
-   "name": "Que",
+   "name": "Kry",
    "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
-   "tip": "Que\nRare Rune of Invocation\nRequires: 300 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Druid's Earthen Bulwark, granting yourself a Barrier."
-  },
-  {
-   "name": "Poc",
-   "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
-   "tip": "Poc\nRare Rune of Ritual\nGain: 5 Offering\nSpend 5% of your Maximum Resource."
-  },
-  {
-   "name": "Thul",
-   "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
-   "tip": "Thul\nRare Rune of Invocation\nRequires: 300 Offering (Overflow: Increased Size)\nCooldown: 1 seconds\nInvoke the Sorcerer's Mystical Frost Nova, inflicting Freeze and Vulnerable onto enemies."
+   "tip": "Kry\nMagic Rune of Invocation\nRequires: 300 Offering (Overflow: Increased size)\nCooldown: 3 seconds\nInvoke the Spiritborn's Vortex, dealing damage and Pulling In enemies."
   }
  ],
  "talisman": {
   "seal": {
-   "name": "Legendary Seal",
-   "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal_legendary.png",
-   "affix": "Critical Strike Damage",
-   "tip": "Legendary Seal\nCritical Strike Damage\nEnemies are Petrified for longer\n+1 Charm Slot"
+   "name": "Seal of the Diamond Mind",
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal.png",
+   "affix": "",
+   "tip": "Seal of the Diamond Mind of the Diamond Mind\nReduces the number of Charms needed for Set bonuses by 1 (to a minimum of 2)"
   },
   "charms": [
    {
@@ -346,15 +349,15 @@
     "set": "Song of the Old Mountain",
     "mythic": false,
     "affix": "Nature Magic Skills",
-    "tip": "Berú of the Old Mountain\nNature Magic Skills\nLucky Hit: Chance to Freeze\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x15% for 4 seconds. Enemies become Fossilized at 4 stacks, Petrifying them for 3 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 200% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
+    "tip": "Berú of the Old Mountain\nNature Magic Skills\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x20% for 4 seconds. Enemies become Fossilized at 3 stacks, Petrifying them for 5 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 300% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
    },
    {
-    "name": "Fer of the Old Mountain",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/song_of_the_old_mountain.png",
-    "set": "Song of the Old Mountain",
-    "mythic": false,
-    "affix": "Nature Magic Skills",
-    "tip": "Fer of the Old Mountain\nNature Magic Skills\nLucky Hit: Chance to Freeze\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x15% for 4 seconds. Enemies become Fossilized at 4 stacks, Petrifying them for 3 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 200% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
+    "name": "Hellfire Torch",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
+    "set": "",
+    "mythic": true,
+    "affix": "20% All Stats",
+    "tip": "Hellfire Torch\n20% All Stats\n20% Resistance to All Elements\n4 to All Skills\nCan equip 1 more Unique Charm\n+1 Set count to Might of the Den Mother"
    },
    {
     "name": "Phoba of the Old Mountain",
@@ -362,32 +365,31 @@
     "set": "Song of the Old Mountain",
     "mythic": false,
     "affix": "Nature Magic Skills",
-    "tip": "Phoba of the Old Mountain\nNature Magic Skills\nLucky Hit: Chance to Freeze\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x15% for 4 seconds. Enemies become Fossilized at 4 stacks, Petrifying them for 3 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 200% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
+    "tip": "Phoba of the Old Mountain\nNature Magic Skills\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x20% for 4 seconds. Enemies become Fossilized at 3 stacks, Petrifying them for 5 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 300% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
    },
    {
-    "name": "Linta of the Old Mountain",
+    "name": "Fer of the Den Mother",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/might_of_the_den_mother.png",
+    "set": "Might of the Den Mother",
+    "mythic": false,
+    "affix": "Nature Magic Skills",
+    "tip": "Fer of the Den Mother\nNature Magic Skills\nMight of the Den Mother\nPhoba of the Den Mother\nFer of the Den Mother\nMlor of the Den Mother\nLinta of the Den Mother\nBerú of the Den Mother\nMight of the Den Mother\n(2) Set: Taking or dealing damage in Werebear form grants 1 stack of Stoicism, (2 while Berserking) which increases your damage by 4%. Stacks up to 20 times and lasts forever. Stacks are removed when taking direct damage.\n(3) Set: Increases your Damage Reduction while in Werebear form by 25% and an additional +10% while Berserking.\n(5) Set: At 40 stacks of Stoicism, you explode in a feral Rampage for 10 seconds. While Rampaging, you grow larger allowing your Werebear Skills to deal x225% bonus damage. In addition, Rampaging allows you to move Unhindered through enemies Knocking them Down. Rampaging lasts forever while you are above 15 stacks."
+   },
+   {
+    "name": "Fer of the Old Mountain",
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/song_of_the_old_mountain.png",
     "set": "Song of the Old Mountain",
     "mythic": false,
     "affix": "Nature Magic Skills",
-    "tip": "Linta of the Old Mountain\nNature Magic Skills\nLucky Hit: Chance to Freeze\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x15% for 4 seconds. Enemies become Fossilized at 4 stacks, Petrifying them for 3 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 200% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
+    "tip": "Fer of the Old Mountain\nNature Magic Skills\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x20% for 4 seconds. Enemies become Fossilized at 3 stacks, Petrifying them for 5 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 300% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
    },
    {
-    "name": "Azurewrath",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
-    "set": "",
-    "mythic": false,
-    "unique": true,
-    "affix": "Nature Magic Skills",
-    "tip": "Azurewrath\nNature Magic Skills\nLucky Hit: Chance to Freeze\nAfter Freeze expires, enemies take [120 - 150%] of the damage you dealt to them while Frozen."
-   },
-   {
-    "name": "Mlor of the Old Mountain",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/song_of_the_old_mountain.png",
-    "set": "Song of the Old Mountain",
+    "name": "Berú of the Den Mother",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/might_of_the_den_mother.png",
+    "set": "Might of the Den Mother",
     "mythic": false,
     "affix": "Nature Magic Skills",
-    "tip": "Mlor of the Old Mountain\nNature Magic Skills\nLucky Hit: Chance to Freeze\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x15% for 4 seconds. Enemies become Fossilized at 4 stacks, Petrifying them for 3 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 200% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
+    "tip": "Berú of the Den Mother\nNature Magic Skills\nMight of the Den Mother\nPhoba of the Den Mother\nFer of the Den Mother\nMlor of the Den Mother\nLinta of the Den Mother\nBerú of the Den Mother\nMight of the Den Mother\n(2) Set: Taking or dealing damage in Werebear form grants 1 stack of Stoicism, (2 while Berserking) which increases your damage by 4%. Stacks up to 20 times and lasts forever. Stacks are removed when taking direct damage.\n(3) Set: Increases your Damage Reduction while in Werebear form by 25% and an additional +10% while Berserking.\n(5) Set: At 40 stacks of Stoicism, you explode in a feral Rampage for 10 seconds. While Rampaging, you grow larger allowing your Werebear Skills to deal x225% bonus damage. In addition, Rampaging allows you to move Unhindered through enemies Knocking them Down. Rampaging lasts forever while you are above 15 stacks."
    }
   ]
  },
@@ -396,83 +398,40 @@
    {
     "name": "Wolves",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/wolves.png",
-    "tip": "Wolves\nRank 1\nCompanion\nVersatile\nSummon\nCooldown: 9.35 seconds\nLucky Hit: 50%\nPassive: Summon 2 wolf companions that bite enemies for [14%] damage.\nActive: Command your wolves to use their Feral Dash ability, instantly lunging at the target dealing [200%] damage and becoming Unstoppable.\nModifiers\nWhen your Wolves Critically Strike, you gain 20% Attack Speed for 5 seconds.\nAll Wolves' upgraded are increased by 100%.\nPhysical Damage"
+    "tip": "Wolves\nRank 15\nCompanion\nVersatile\nSummon\nCooldown: 9.35 seconds\nLucky Hit: 50%\nPassive: Summon 2 wolf companions that bite enemies for [36%] damage.\nActive: Command your wolves to use their Feral Dash ability, instantly lunging at the target dealing [510%] damage and becoming Unstoppable.\nModifiers\nWolves is also a Werewolf Skill.\nYour Wolf Companions are now Werewolf Companions and deal x50% bonus damage. Werewolf Companions will use Feral Dash on their own against Distant enemies but does not make them Unstoppable.\nPhysical Damage"
    },
    {
     "name": "Cyclone Armor",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/cyclone_armor.png",
-    "tip": "Cyclone Armor\nRank 15\nDefensive\nStorm\nNature Magic\nCooldown: 10.2 seconds\nLucky Hit: 25%\nPassive: Powerful winds surround you, granting a [23.6%] bonus to All Resistances.\nActive: The winds rapidly expand, Knocking Back enemies and dealing [146%] damage.\nModifiers\nActive: Cyclone Armor's radius is increased by 50%.\nPassive: Gain an additional +20% bonus to All Resistances.\nThe active winds are reversed pulling enemies towards you instead. In addition, the area of effect is increased by x30%.\nPhysical Damage"
+    "tip": "Cyclone Armor\nRank 1\nDefensive\nStorm\nNature Magic\nCooldown: 10.2 seconds\nLucky Hit: 25%\nPassive: Powerful winds surround you, granting a [10%] bonus to All Resistances.\nActive: The winds rapidly expand, Knocking Back enemies and dealing [30%] damage.\nModifiers\nActive: Cyclone Armor's radius is increased by 50%.\nPassive: Gain an additional +20% bonus to All Resistances.\nThe active winds are reversed pulling enemies towards you instead. In addition, the area of effect is increased by x30%.\nPhysical Damage"
    },
    {
     "name": "Lightning Storm",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/lightning_storm.png",
-    "tip": "Lightning Storm\nRank 15\nCore\nNature Magic\nHuman\nStorm\nChanneled\nSpirit Cost: 15 per period\nLucky Hit: 15%\nConjure a growing lightning storm that deals [166%] damage per strike. The number of strikes increase the longer the storm is channeled up to a maximum of 10 strikes at once. Lighting Storm may grow up to 5 times.\nThe size of your Lightning Storm is preserved for 4 seconds after channeling.\nModifiers\nLightning Storm's gains x10% bonus damage. This bonus is increased to x25% if the target is Vulnerable.\nLightning Storm always grows from a baseline of 2 strikes.\nLightning Storm can be toggled passively and travels with you. Lightning Storm deals [232%] damage and will be maintained as long as you have enough Spirit. Cast Lightning Storm again to cancel this effect.\nLightning Damage"
+    "tip": "Lightning Storm\nRank 1\nCore\nNature Magic\nHuman\nStorm\nChanneled\nSpirit Cost: 15 per period\nLucky Hit: 15%\nConjure a growing lightning storm that deals [65%] damage per strike. The number of strikes increase the longer the storm is channeled up to a maximum of 10 strikes at once. Lighting Storm may grow up to 5 times.\nThe size of your Lightning Storm is preserved for 4 seconds after channeling.\nModifiers\nGain 1 additional Lightning Strike. Furthermore, each stack of Ferocity also grants 1 additional Lightning Strike, up to a maximum of 4 additional strikes.\nThe size of your Lightning Storm is preserved for an additional 4 seconds after channeling. In addition, you gain a x10% Movement Speed bonus while Lightning Storm's size is preserved.\nLightning Storm can be toggled passively and travels with you. Lightning Storm deals [91%] damage and will be maintained as long as you have enough Spirit. Cast Lightning Storm again to cancel this effect.\nLightning Damage"
    },
    {
     "name": "Grizzly Rage",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/grizzly_rage.png",
-    "tip": "Grizzly Rage\nRank 1\nUltimate\nWerebear\nShapeshifting\nCooldown: 102.01 seconds\nShapeshift into a Dire Werebear for [20] seconds becoming Berserk and gaining +20% bonus Armor.\nModifiers\nReduces the cooldown of Grizzly Rage by 20 seconds.\nGrizzly Rage grants 100% Fortify when cast.\nYour damage is increased by x5% (max. x200%) each time you take or deal damage with a skill while Grizzly Rage is active."
+    "tip": "Grizzly Rage\nRank 15\nUltimate\nWerebear\nShapeshifting\nCooldown: 100 seconds\nShapeshift into a Dire Werebear for [22.5] seconds becoming Berserk and gaining +20% bonus Armor.\nModifiers\nReduces the cooldown of Grizzly Rage by 20 seconds.\nGrizzly Rage grants 8 stacks of Resolve when cast.\nYour damage is increased by x5% (max. x200%) each time you take or deal damage with a skill while Grizzly Rage is active."
    },
    {
-    "name": "Earth Spike",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/earth_spike.png",
-    "tip": "Earth Spike\nRank 15\nBasic\nNature Magic\nHuman\nEarth\nGenerate Spirit: 16\nLucky Hit: 35%\nSunder the earth, impaling all enemies hit for [230%] damage.\nModifiers\nIncrease Earth Spike's Spirit generation by 8.\nEarth Spike grants 1 stack of Overpower.\nEarth Spike launches spikes in a line in front of you dealing 70% of normal damage. Additionally, Earth Spike Slows enemies hit by 70% for 3 seconds.\nPhysical Damage"
+    "name": "Debilitating Roar",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/debilitating_roar.png",
+    "tip": "Debilitating Roar\nRank 14\nDefensive\nWerebear\nShapeshifting\nShout\nCooldown: 18.7 seconds\nShapeshift into a Werebear and bellow a mighty roar reducing Nearby enemies' damage dealt by 25% for [8.6] seconds.\nModifiers\nDebilitating Roar grants 2 stacks of Overpower.\nDebilitating Roar grants you and your allies 20% bonus Maximum Life for the duration.\nDebilitating Roar immediately grants 1 stack of Resolve and an additional 1 stack every second for the duration."
    },
    {
     "name": "Landslide",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/landslide.png",
-    "tip": "Landslide\nRank 15\nCore\nNature Magic\nEarth\nHuman\nSpirit Cost: 30\nLucky Hit: 20%\nCrush enemies between 3 pillars of earth, each dealing [140%] damage.\nModifiers\nGain 1 additional pillar.\nLandslide's Critical Strike Chance is increased by 5% and up to an additional 15% based on how much of your Maximum Life is Fortified.\nWhen cast, Landslide is dormant at the target location for 1 second. Afterwards, Landslide will automatically trigger when an enemy steps on it, dealing 500% bonus damage split between all enemies damaged.\nMax 5 Landslides can be active at a time and last 20 seconds. Landslide is also a Trap Skill.\nPhysical Damage"
+    "tip": "Landslide\nRank 15\nCore\nNature Magic\nEarth\nHuman\nSpirit Cost: 25\nLucky Hit: 20%\nCrush enemies between 3 pillars of earth, each dealing [140%] damage.\nModifiers\nGain 1 additional pillar.\nConsume up to 2 stacks of Overpower to gain an additional pillar per Overpower stack consumed.\nWhen cast, Landslide is dormant at the target location for 1 second. Afterwards, Landslide will automatically trigger when an enemy steps on it, dealing 500% bonus damage split between all enemies damaged.\nMax 5 Landslides can be active at a time and last 20 seconds. Landslide is also a Trap Skill.\nPhysical Damage"
    }
   ],
-  "prime": [
-   {
-    "name": "Siege Engine",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/siege-engine.png",
-    "main": false,
-    "tip": "Siege Engine\nPrime Evil Power\nIce of Excidium has a chance to grant Attunement while in the Undercity."
-   },
-   {
-    "name": "Cold Blood",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/cold-blood.png",
-    "main": false,
-    "tip": "Cold Blood\nPrime Evil Power\nIce of Excidium generates 50 Primary Resource."
-   },
-   {
-    "name": "Grisly Trophies",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/grisly-trophies.png",
-    "main": false,
-    "tip": "Grisly Trophies\nPrime Evil Power\nIce of Exidium causes Bosses to have a 30% chance to drop an additional Boss Trophy when killed."
-   },
-   {
-    "name": "Ice of Excidium",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/ice-of-excidium.png",
-    "main": true,
-    "tip": "Ice of Excidium\nMain Prime Evil Power\nBaal's power bursts forth from you, periodically unleashing a blast of ice, dealing X Cold damage and smaller projectiles that deal X damage."
-   },
-   {
-    "name": "Seizing Frost",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/seizing-frost.png",
-    "main": false,
-    "tip": "Seizing Frost\nPrime Evil Power\nIce of Exidium Chills enemies for 10% and makes them Vulnerable for 5 seconds. Smaller projectiles Chill for half as much."
-   },
-   {
-    "name": "Shattered Flesh",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/shattered-flesh.png",
-    "main": false,
-    "tip": "Shattered Flesh\nPrime Evil Power\nWhen an enemy is first hit by Ice of Exidiumm it deals an additonal 20% of their Maximum Life over 4 seconds. This damage cannot be increased."
-   },
-   {
-    "name": "Thrill of Ruin",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/thrill-of-ruin.png",
-    "main": false,
-    "tip": "Thrill of Ruin\nPrime Evil Power\nKilling enemies can fill you with Thrill of Ruin for 5 seconds, dramatically increasing the number of Ice of Exidium blasts you unleash."
-   }
-  ],
+  "prime": [],
   "soulShard": [
    {
     "shard": "Deer",
     "options": [
-     2
+     3
     ]
    },
    {
@@ -496,30 +455,29 @@
    }
   ],
   "tree": {
-   "699,615": 15,
-   "560,672": 1,
-   "388,583": 1,
-   "641,492": 1,
    "844,978": 15,
    "899,799": 1,
    "1117,945": 1,
-   "980,981": 1,
+   "935,980": 1,
    "463,908": 1,
    "370,910": 1,
    "190,875": 1,
    "407,728": 1,
    "1428,1307": 15,
-   "1527,1182": 1,
+   "1481,1181": 1,
    "1626,1219": 1,
    "1517,1364": 1,
    "1427,1491": 15,
-   "1534,1438": 1,
-   "1627,1582": 1,
+   "1627,1474": 1,
    "1562,1619": 1,
+   "1226,1691": 15,
+   "1334,1792": 1,
+   "1227,1928": 1,
+   "1116,1782": 1,
    "480,1851": 1,
    "280,1764": 1,
    "390,1907": 1,
-   "1082,3165": 1,
+   "1082,3165": 2,
    "955,3304": 1,
    "1082,3403": 1,
    "1210,3232": 1
@@ -528,7 +486,7 @@
  "paragon": [
   {
    "name": "Starting Board",
-   "glyph": "Dominate",
+   "glyph": "Spirit",
    "x": 0,
    "y": 0,
    "rotate": 0,
@@ -536,9 +494,7 @@
     "2,11",
     "2,12",
     "3,12",
-    "4,9",
     "4,12",
-    "5,9",
     "5,10",
     "5,12",
     "6,10",
@@ -547,14 +503,14 @@
     "7,11",
     "7,12",
     "8,11",
+    "9,9",
     "9,10",
     "9,11",
     "9,12",
-    "9,13",
-    "10,10",
-    "10,13",
+    "10,9",
+    "10,12",
     "11,9",
-    "11,10",
+    "11,12",
     "11,13",
     "12,9",
     "12,10",
@@ -567,8 +523,8 @@
    ]
   },
   {
-   "name": "Constricting Tendrils",
-   "glyph": "Fang and Claw",
+   "name": "Heightened Malice",
+   "glyph": "Tectonic",
    "x": 0,
    "y": -1,
    "rotate": 90,
@@ -576,84 +532,128 @@
     "2,11",
     "3,11",
     "4,11",
+    "4,18",
     "5,11",
-    "5,12",
-    "6,12",
-    "7,7",
+    "5,17",
+    "5,18",
+    "6,11",
+    "6,14",
+    "6,15",
+    "6,16",
+    "6,17",
     "7,8",
     "7,9",
-    "7,12",
+    "7,10",
+    "7,11",
     "7,13",
-    "8,7",
-    "8,9",
-    "8,10",
+    "7,14",
     "8,11",
-    "8,12",
+    "8,13",
     "9,11",
-    "9,15",
-    "9,16",
+    "9,13",
     "10,11",
-    "10,14",
-    "10,15",
-    "11,10",
+    "10,13",
     "11,11",
     "11,12",
     "11,13",
     "11,14",
+    "11,15",
+    "11,16",
+    "11,17",
     "11,18",
     "11,19",
     "11,20",
-    "12,9",
-    "12,10",
-    "12,14",
     "12,15",
-    "12,16",
-    "12,17",
-    "12,18",
-    "13,9",
     "13,15",
+    "14,13",
+    "14,14",
     "14,15",
-    "15,2",
-    "15,3",
-    "15,14",
-    "15,15",
-    "16,2",
-    "16,3",
-    "16,4",
+    "15,13",
     "16,5",
     "16,6",
-    "16,14",
-    "16,15",
-    "17,3",
-    "17,4",
+    "16,13",
     "17,6",
     "17,7",
     "17,8",
+    "17,9",
+    "17,10",
+    "17,11",
+    "17,12",
     "17,13",
-    "17,14",
-    "18,5",
-    "18,6",
-    "18,8",
+    "18,7",
     "18,9",
-    "18,10",
     "18,11",
-    "18,12",
-    "18,13",
-    "19,5",
     "19,6",
     "19,7",
+    "19,8",
     "19,11",
-    "20,6",
-    "20,7",
     "20,11"
+   ]
+  },
+  {
+   "name": "Devastation",
+   "glyph": "Earth and Sky",
+   "x": 1,
+   "y": -1,
+   "rotate": 0,
+   "on": [
+    "6,6",
+    "7,6",
+    "8,6",
+    "9,6",
+    "9,7",
+    "9,8",
+    "9,9",
+    "9,10",
+    "10,7",
+    "10,10",
+    "10,13",
+    "11,2",
+    "11,3",
+    "11,4",
+    "11,7",
+    "11,13",
+    "11,20",
+    "12,4",
+    "12,7",
+    "12,13",
+    "12,20",
+    "13,4",
+    "13,5",
+    "13,6",
+    "13,7",
+    "13,8",
+    "13,9",
+    "13,10",
+    "13,11",
+    "13,12",
+    "13,13",
+    "13,14",
+    "13,15",
+    "13,16",
+    "13,17",
+    "13,20",
+    "14,4",
+    "14,17",
+    "14,18",
+    "14,19",
+    "14,20",
+    "15,3",
+    "15,4",
+    "15,5",
+    "15,18",
+    "16,18",
+    "17,18",
+    "18,17",
+    "18,18"
    ]
   },
   {
    "name": "Survival Instincts",
    "glyph": "Outmatch",
-   "x": 1,
+   "x": -1,
    "y": -1,
-   "rotate": 270,
+   "rotate": 90,
    "on": [
     "2,11",
     "3,11",
@@ -694,135 +694,65 @@
     "17,15",
     "17,16",
     "18,16",
-    "19,15",
-    "19,16",
-    "20,11",
-    "20,12",
-    "20,13",
-    "20,14",
-    "20,15"
+    "19,16"
    ]
   },
   {
-   "name": "Earthen Devastation",
-   "glyph": "Earth and Sky",
-   "x": -1,
+   "name": "Ancestral Guidance",
+   "glyph": "Fang and Claw",
+   "x": 2,
    "y": -1,
-   "rotate": 180,
+   "rotate": 90,
    "on": [
+    "4,6",
+    "4,7",
+    "4,8",
+    "5,6",
     "6,6",
     "7,6",
+    "7,13",
+    "8,4",
+    "8,5",
     "8,6",
+    "8,12",
+    "8,13",
     "9,6",
     "9,7",
     "9,8",
-    "9,9",
-    "9,10",
     "9,12",
     "9,13",
-    "10,7",
+    "9,14",
+    "10,8",
+    "10,9",
     "10,10",
+    "10,11",
     "10,12",
-    "10,13",
-    "10,14",
-    "11,2",
-    "11,3",
-    "11,4",
-    "11,7",
+    "11,10",
+    "11,12",
     "11,13",
-    "12,4",
-    "12,7",
+    "12,8",
     "12,9",
     "12,10",
     "12,13",
-    "13,4",
-    "13,5",
-    "13,6",
-    "13,7",
-    "13,8",
-    "13,9",
-    "13,10",
-    "13,11",
-    "13,12",
     "13,13",
-    "13,14",
-    "13,15",
-    "13,16",
-    "14,4",
-    "14,10",
-    "14,16",
-    "15,3",
-    "15,4",
-    "15,5",
-    "15,16",
-    "16,16",
-    "17,16",
-    "17,18",
-    "18,16",
-    "18,17",
-    "18,18"
-   ]
-  },
-  {
-   "name": "Heightened Malice",
-   "glyph": "Spirit",
-   "x": 2,
-   "y": -1,
-   "rotate": 0,
-   "on": [
-    "4,18",
-    "5,16",
-    "5,17",
-    "5,18",
-    "6,14",
-    "6,15",
-    "6,16",
-    "7,8",
-    "7,13",
-    "7,14",
-    "8,8",
-    "8,13",
-    "9,8",
-    "9,13",
-    "10,7",
-    "10,8",
-    "10,13",
-    "11,2",
-    "11,3",
-    "11,4",
-    "11,5",
-    "11,6",
-    "11,7",
-    "11,11",
-    "11,12",
-    "11,13",
-    "11,14",
-    "11,15",
-    "12,5",
-    "12,9",
-    "12,10",
-    "12,11",
-    "12,15",
-    "13,5",
-    "13,6",
-    "13,7",
-    "13,8",
-    "13,9",
-    "13,15",
-    "14,5",
     "14,13",
-    "14,14",
-    "14,15",
-    "15,5",
-    "16,3",
-    "16,5",
-    "16,6",
-    "17,3",
-    "17,4",
-    "17,5",
-    "18,5",
-    "19,5",
-    "19,6"
+    "15,13",
+    "16,12",
+    "16,13",
+    "16,14",
+    "16,15",
+    "17,12",
+    "17,13",
+    "17,15",
+    "17,16",
+    "17,17",
+    "17,18",
+    "18,13",
+    "18,18",
+    "19,11",
+    "19,12",
+    "19,13",
+    "20,11"
    ]
   }
  ]

@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/auradin-paladin-endgame/?var=1",
  "updated": "November 27, 2026",
  "author": "",
- "checked": "2026-11-27",
+ "checked": "2026-11-28",
  "tier": "B",
  "short": "Auradin",
  "slots": {
@@ -18,7 +18,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/leoric's_crown.png",
-    "tip": "Leoric's Crown\nUnique Helm\nPrimary Core Stat\nMaximum Life\nCooldown Reduction\nThorns\nMaximum Resolve Stacks\nThis item counts as Jewelery and increases the effect of any gem socketed into the helm by x [75 - 100%]."
+    "tip": "Leoric's Crown\nMythic Unique Helm\nPrimary Core Stat\nMaximum Life\nFaith Regeneration\nCooldown Reduction\nHoly Light Aura Potency\nThis item counts as Jewelery and increases the effect of any gem socketed into the helm by x [130%]."
    },
    "affixes": [
     "strength",
@@ -88,7 +88,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fists_of_fate.png",
-    "tip": "Fists of Fate\nUnique Gloves\nPrimary Core Stat\nAll Damage Multiplier\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nDefiance Aura Potency\nYour attacks randomly deal 1% to [250 - 300%] of their normal damage.\nDropped By:\nAll Bosses"
+    "tip": "Fists of Fate\nMythic Unique Gloves\nPrimary Core Stat\nPhysical Damage Multiplier\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nDefiance Aura Potency\nYour attacks randomly deal 1% to [390%] of their normal damage.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "strength",
@@ -119,7 +119,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/tibault's_will.png",
-    "tip": "Tibault's Will\nUnique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nThorns\nMaximum Resolve Stacks\nYou deal x [15 - 20%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
+    "tip": "Tibault's Will\nUnique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nFaith Regeneration\nHoly Light Aura Potency\nYou deal x [15 - 20%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "strength",
@@ -180,7 +180,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/griswold's_opus.png",
-    "tip": "Griswold's Opus\nUnique 1h Sword\nWeapon Damage\nLucky Hit Chance\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nCritical Strike Chance\nDealing direct damage grants x [0.8 - 1%] increased Critical Strike Damage for each enemy hit within 10 seconds, up to x [40 - 50%].\n\nAt Maximum you gain:\n\nLucky Hit: Critical Strikes have up to a 50% chance to deal double damage, Heal for [X] Life, and refresh the duration of the bonus.\nPaladin\nDropped By:\nAstaroth"
+    "tip": "Griswold's Opus\nJuggernaut Skills\nDealing direct damage grants x [1.3%] increased Critical Strike Damage for each enemy hit within 10 seconds, up to x [65%].\n\nAt Maximum you gain:\n\nLucky Hit: Critical Strikes have up to a 50% chance to deal double damage, Heal for [X] Life, and refresh the duration of the bonus."
    },
    "affixes": [
     "weaponDamage",
@@ -214,7 +214,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of the Black Soulstone\nSoul Splinter\nJewelry:50 All Stats\nYour kills absorbs a soul for 10 seconds. Each soul increases your damage by x2.5%, but increases your damage taken by 1%. This effect can stack up to 200 times, but does not refresh."
+    "tip": "Aspect of Redirected Force\nCodex • Paladin\nGain increased Critical Strike Damage equal to x [40 - 60%] of your Block Chance. Blocking doubles this bonus for 10 seconds.\nAll Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\n+1 Set count to \nCathan's Righteous Will\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "vulnDamage",
@@ -284,7 +284,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of the Mother\nSoul Splinter\nJewelry:4375 Physical Resistance\nYou are Unhindered. Touching enemies makes them Vulnerable for 10 seconds. After touching 250 enemies, you are Stunned for 4 seconds."
+    "tip": "Crushing Aspect\nCodex • Paladin\nWhile Fortified, you deal x [45 - 65%] increased damage.\nCritical Strike Chance\nStrength\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCooldown Reduction\n+1 Set count to \nCathan's Iron Conviction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "vulnDamage",
@@ -356,7 +356,7 @@
   {
    "name": "Que",
    "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
-   "tip": "Que\nRare Rune of Invocation\nRequires: 300 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Druid's Earthen Bulwark, granting yourself a Barrier."
+   "tip": "Que\nRare Rune of Invocation\nRequires: 500 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Druid's Earthen Bulwark, granting yourself a Barrier."
   },
   {
    "name": "Mal",
@@ -432,12 +432,12 @@
    {
     "name": "Holy Light Aura",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/holy_light_aura.png",
-    "tip": "Holy Light Aura\nRank 1\nAura\nJudicator\nCooldown: 25 seconds\nLucky Hit: 25%\nPassive: You and your allies emanate the Light, dealing [45%] damage every 2 seconds to 3 random Nearby enemies. Attack Speed further increases this damage.\nActive: Unleash 2 pure bolts of light, dealing [320%] Holy damage to the Closest enemy and chaining up to 4 additional enemies before returning to you. When your first bolt of light returns, Heal for 12% of your Maximum Life.\nModifiers\nHoly Light Aura's passive now targets 1 additional enemies.\nHoly Light Aura's deals x40% increased damage against enemies affected by Judgement.\nHoly Light's active now Stuns enemies for 3 seconds and deals [130%] damage in an area if the enemy dies during this effect.\nHoly Damage"
+    "tip": "Holy Light Aura\nRank 4\nAura\nJudicator\nCooldown: 25 seconds\nLucky Hit: 25%\nPassive: You and your allies emanate the Light, dealing [59%] damage every 2 seconds to 3 random Nearby enemies. Attack Speed further increases this damage.\nActive: Unleash 2 pure bolts of light, dealing [416%] Holy damage to the Closest enemy and chaining up to 4 additional enemies before returning to you. When your first bolt of light returns, Heal for 12% of your Maximum Life.\nModifiers\nHoly Light Aura's active bounces 1 additional time.\nHoly Light Aura gains 15% more bonus from potency.\nHoly Light's active also Judges enemies and its Cooldown is reduced per rank.\nHoly Damage"
    },
    {
     "name": "Fanaticism Aura",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/fanaticism_aura.png",
-    "tip": "Fanaticism Aura\nRank 15\nAura\nZealot\nCooldown: 15 seconds\nPassive: Spending Faith emanates power from you, granting you and your allies + [7%] Attack Speed and + [2.8%] Critical Strike Chance for 3 seconds up to a maximum of 4 times.\nActive: Weaken all Nearby enemies for 4 seconds.\nModifiers\nFanaticism Aura's passive stacks 1 additional time.\nFanaticism Aura gains 15% more bonus from potency.\nFanaticism Aura Passive increases Critical Strike Damage by x [8.4%] for you and your allies.\nCritical Strikes trigger Fanaticism's Passive."
+    "tip": "Fanaticism Aura\nRank 15\nAura\nZealot\nCooldown: 15 seconds\nPassive: Spending Faith emanates power from you, granting you and your allies + [7%] Attack Speed and + [2.8%] Critical Strike Chance for 3 seconds up to a maximum of 4 times.\nActive: Weaken all Nearby enemies for 4 seconds.\nModifiers\nFanaticism Aura's passive stacks 1 additional time.\nFanaticism Aura gains 15% more bonus from potency.\nWeakened enemies who die within Fanaticism Aura's radius Heal you for 0.5% and Fortify for [1.4%] of your Maximum Life."
    },
    {
     "name": "Defiance Aura",
@@ -447,12 +447,12 @@
    {
     "name": "Aegis",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/aegis.png",
-    "tip": "Aegis\nRank 15\nValor\nDefensive\nJuggernaut\nCooldown: 20 seconds\nSurround yourself with shields of the Light, Taunting Close enemies and gaining [42%] Block Chance and 30% Armor for 4 seconds.\nModifiers\nCasting Aegis grants Unstoppable for 4 seconds.\nIncrease Aegis's duration by 4.\nAegis now applies Judgement instead of Taunting enemies.\nBlocking while Aegis is active applies Judgement to the attacker."
+    "tip": "Aegis\nRank 4\nValor\nDefensive\nJuggernaut\nCooldown: 20 seconds\nSurround yourself with shields of the Light, Taunting Close enemies and gaining [34%] Block Chance and 30% Armor for 4 seconds.\nModifiers\nCasting Aegis grants Unstoppable for 4 seconds.\nCasting Aegis increases your Block Damage Reduction by 15% while active.\nPassive: Gaining or spending Resolve has a 4% chance to trigger a free Aegis.\nCasting Aegis grants 8 stacks of Resolve."
    },
    {
     "name": "Purify",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/purify.png",
-    "tip": "Purify\nRank 1\nJustice\nDefensive\nJudicator\nCooldown: 12 seconds\nEnshroud your enemies in the Light, Dazing them for [2] seconds.\nModifiers\nPurify reduces its cooldown by 1 second per enemy it hits up to 3 seconds.\nIncrease the size of Purify by 50%.\nInstead of Dazing enemies, Purify now Stuns for [4] seconds."
+    "tip": "Purify\nJustice\nDefensive\nJudicator\nCooldown: 12 seconds\nEnshroud your enemies in the Light, Dazing them for [2] seconds."
    },
    {
     "name": "Arbiter of Justice",

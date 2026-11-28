@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/evade-spiritborn-endgame/?var=0",
  "updated": "November 26, 2026",
  "author": "",
- "checked": "2026-11-26",
+ "checked": "2026-11-28",
  "tier": "S",
  "short": "Evade",
  "slots": {
@@ -55,7 +55,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/jacinth_shell.png",
-    "tip": "Jacinth Shell\nMythic Unique Chest Armor\nDexterity\nVigor per Second\nMaximum Life\nArmor\nMaximum Life\nEach of your active Cooldowns grants x [9.1%] Damage Reduction, and each second, they drain 10% of your Maximum Vigor from you to reduce their durations by 1.5 seconds.\nSpiritborn\nDropped By:\nAndariel"
+    "tip": "Jacinth Shell\nMythic Unique Chest Armor\nDexterity\nVigor per Second\nMaximum Life\nArmor\nMaximum Life\nEach of your active Cooldowns grants x [11.7%] Damage Reduction, and each second, they drain 10% of your Maximum Vigor from you to reduce their durations by 1.5 seconds.\nSpiritborn\nDropped By:\nAndariel"
    },
    "affixes": [
     "dexterity",
@@ -92,7 +92,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Supremacy\nCodex • Spiritborn\nEnemies you kill while an Ultimate Skill is active grants a stack of Supremacy, each increasing your damage by x [6 - 9%] , up to x [60 - 90%]. When an Ultimate Skill ends, you gain 5 stacks of Supremacy up to 15, but you begin to lose one stack every second.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nDamage Over Time\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Supremacy\nCodex • Spiritborn\nEnemies you kill while an Ultimate Skill is active grants a stack of Supremacy, each increasing your damage by x [6 - 9%] , up to x [60 - 90%]. When an Ultimate Skill ends, you gain 5 stacks of Supremacy up to 15, but you begin to lose one stack every second.\nMaximum Ferocity\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [],
    "affixNames": [
@@ -115,7 +115,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
-    "tip": "Aspect of Glynn's Anvil\nSpiritborn\nYour maximum Resolve is increased by 2 and you gain [3 - 4%] Damage Reduction per Resolve up to x40%.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Resolve Stacks\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+    "tip": "Aspect of Glynn's Anvil\nSpiritborn\nYour maximum Resolve is increased by 2 and you gain [3 - 4%] Damage Reduction per Resolve up to x40%.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Resolve Stacks\nMaximum Ferocity\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
@@ -179,7 +179,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Plains Power\nSpiritborn\nLucky Hit: Up to a +25% chance to create a Mystic Circle for 10 seconds.\n\nCasting a Jaguar Skill in Mystic Circles empowers them to refresh Ferocity's duration and increase your damage by x [8 - 12%] per stack while you remain within.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Plains Power\nSpiritborn\nLucky Hit: Up to a +25% chance to create a Mystic Circle for 10 seconds.\n\nCasting a Jaguar Skill in Mystic Circles empowers them to refresh Ferocity's duration and increase your damage by x [8 - 12%] per stack while you remain within.\nWeapon Damage\nDexterity\nMaximum Life\nCritical Strike Damage Multiplier\nCritical Strike Chance\nMaximum Ferocity\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "weaponDamage",
@@ -253,7 +253,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Ferocious Aspect\nCodex • Spiritborn\nYour Maximum Ferocity stacks are increased by [4 - 6].\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nMaximum Resource\nMaximum Resolve Stacks\nAspect of Interdiction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Ferocious Aspect\nCodex • Spiritborn\nYour Maximum Ferocity stacks are increased by [4 - 6].\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nLightning Damage Multiplier\nCritical Strike Damage\n+1 Set count to \nRezoka's Rage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critChance",
@@ -407,27 +407,27 @@
    {
     "name": "Toxic Skin",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/toxic_skin.png",
-    "tip": "Toxic Skin\nRank 15\nFocus\nCentipede\nIncarnate\nCooldown: 15 seconds\nLucky Hit: 20%\nPassive: Enemies that attack you are Poisoned for [184%] damage over 6 seconds.\nActive: Your toxins overflow, applying the Poisoning in a trail and making you Unhindered for 5 seconds.\nModifiers\nWhile Toxic Skin is active, Heal for 3% of your Maximum Life per second.\nToxic Skin's Cooldown is reduced by 3 seconds and its damage Weakens enemies. While its active, you gain [128%] Armor.\nPoison Damage"
+    "tip": "Toxic Skin\nRank 15\nFocus\nCentipede\nIncarnate\nCooldown: 15 seconds\nLucky Hit: 20%\nPassive: Enemies that attack you are Poisoned for [184%] damage over 6 seconds.\nActive: Your toxins overflow, applying the Poisoning in a trail and making you Unhindered for 5 seconds.\nModifiers\nToxic Skin generates 5 Vigor per second while active.\nWhile Toxic Skin is active, Heal for 3% of your Maximum Life per second.\nToxic Skin's Cooldown is reduced by 3 seconds and its damage Weakens enemies. While its active, you gain [128%] Armor.\nPoison Damage"
    },
    {
     "name": "Ravager",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/ravager.png",
-    "tip": "Ravager\nRank 15\nFocus\nJaguar\nIncarnate\nCooldown: 25 seconds\nLucky Hit: 30%\nPassive: Minimum Ferocity increased by [2].\nActive: Unleash a savage roar, causing each of your attacks to trigger an additional [102%] damage strike per enemy over 6 seconds.\nModifiers\nRavager's duration is increased by 2 seconds.\nRavager's Passive also increases your Maximum Ferocity by 2.\nRavager's Passive gains: Whenever a Skill comes off Cooldown, deal [204%] damage to Close enemies.\nWhile Ravager is active, gain 25% Cooldown Rate.\nFire Damage"
+    "tip": "Ravager\nRank 1\nFocus\nJaguar\nIncarnate\nCooldown: 25 seconds\nLucky Hit: 30%\nPassive: Minimum Ferocity increased by [1].\nActive: Unleash a savage roar, causing each of your attacks to trigger an additional [40%] damage strike per enemy over 6 seconds.\nModifiers\nRavager's duration is increased by 2 seconds.\nRavager's Passive also increases your Maximum Ferocity by 2.\nRavager's Passive gains: Whenever a Skill comes off Cooldown, deal [80%] damage to Close enemies.\nWhile Ravager is active, gain 25% Cooldown Rate.\nFire Damage"
    },
    {
     "name": "Armored Hide",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/armored_hide.png",
-    "tip": "Armored Hide\nRank 9\nDefensive\nGorilla\nIncarnate\nCooldown: 25 seconds\nLucky Hit: 30%\nPassive: Gain 1 Resolve every [3.6] seconds.\nActive: Encase yourself, gaining + [51%] Block Chance for 3 seconds.\nModifiers\nWhile Armored Hide is active, gain +15% Blocked Damage Reduction.\nArmored Hide active duration is increased by 1 second.\nArmored Hide restores 50 Vigor and makes you Unstoppable for the duration.\nPhysical Damage"
+    "tip": "Armored Hide\nRank 15\nDefensive\nGorilla\nIncarnate\nCooldown: 25 seconds\nLucky Hit: 30%\nPassive: Gain 1 Resolve every [3.1] seconds.\nActive: Encase yourself, gaining + [55%] Block Chance for 3 seconds.\nModifiers\nWhile Armored Hide is active, gain +15% Blocked Damage Reduction.\nArmored Hide also grants a Barrier for 20% of your Maximum Life for 3 seconds.\nArmored Hide restores 50 Vigor and makes you Unstoppable for the duration.\nPhysical Damage"
    },
    {
     "name": "Scourge",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/scourge.png",
-    "tip": "Scourge\nRank 15\nDefensive\nCentipede\nCooldown: 12 seconds\nLucky Hit: 10%\nCall forth a wave of insects that bite enemies, Fearing and Slowing them by 70% for 3 seconds while applying [255%] Poisoning damage over 6 seconds.\nModifiers\nScourge also Weakens enemies for 6 seconds.\nEnemies affected by Scourge are Vulnerable.\nScourge grants you 15% Damage Reduction and continuously affects enemies around you for 4.5 seconds.\nPoison Damage"
+    "tip": "Scourge\nRank 15\nDefensive\nCentipede\nCooldown: 12 seconds\nLucky Hit: 10%\nCall forth a wave of insects that bite enemies, Fearing and Slowing them by 70% for 3 seconds while applying [255%] Poisoning damage over 6 seconds.\nModifiers\nScourge also Weakens enemies for 6 seconds.\nLucky Hit: Hitting an enemy affected by Scourge has up to a 30% chance to Heal you for 5% of your Maximum Life.\nScourge grants you 15% Damage Reduction and continuously affects enemies around you for 4.5 seconds.\nPoison Damage"
    },
    {
     "name": "Rushing Claw",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/rushing_claw.png",
-    "tip": "Rushing Claw\nRank 2\nPotency\nJaguar\nMobility\nCharges: 4\nCharge Cooldown: 4 per 20 seconds\nLucky Hit: 25%\nSlash a short distance through an enemy, striking all enemies along the way twice for a total of [176%] damage.\nModifiers\nRushing Claw gains 1 Charge.\nRushing Claw extends the duration of your active Incarnate Skills by 0.5 seconds up to 4 seconds.\nRushing Claw deals 30% increased damage and is empowered based on how many Charges it has when you Cast it:\n1: Heals [17%] of your Maximum Life.\n2: Guaranteed to Critically Strike.\n3: Gain 100% Dodge Chance for 1.5 seconds.\n4+: Strikes an additional time.\nUsing Rushing Claw's last Charge will refill 4 Charges by consuming 4 stacks of Ferocity.\nFire Damage"
+    "tip": "Rushing Claw\nRank 1\nPotency\nJaguar\nMobility\nCharges: 4\nCharge Cooldown: 4 per 20 seconds\nLucky Hit: 25%\nSlash a short distance through an enemy, striking all enemies along the way twice for a total of [160%] damage.\nModifiers\nRushing Claw gains 1 Charge.\nRushing Claw extends the duration of your active Incarnate Skills by 0.5 seconds up to 4 seconds.\nRushing Claw deals 30% increased damage and is empowered based on how many Charges it has when you Cast it:\n1: Heals [15%] of your Maximum Life.\n2: Guaranteed to Critically Strike.\n3: Gain 100% Dodge Chance for 1.5 seconds.\n4+: Strikes an additional time.\nUsing Rushing Claw's last Charge will refill 4 Charges by consuming 4 stacks of Ferocity.\nFire Damage"
    }
   ],
   "prime": [],

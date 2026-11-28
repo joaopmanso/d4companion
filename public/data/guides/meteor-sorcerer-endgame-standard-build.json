@@ -5,9 +5,9 @@
  "build": "Meteor Sorc",
  "variant": "Standard Build",
  "url": "https://d4builds.gg/builds/meteor-sorcerer-endgame/?var=0",
- "updated": "November 25, 2026",
+ "updated": "November 28, 2026",
  "author": "",
- "checked": "2026-11-25",
+ "checked": "2026-11-28",
  "tier": "S",
  "short": "Meteor",
  "slots": {
@@ -91,7 +91,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fists_of_fate.png",
-    "tip": "Fists of Fate\nPyromancy Skills\nYour attacks randomly deal 1% to [390%] of their normal damage."
+    "tip": "Fists of Fate\nMythic Unique Gloves\nPrimary Core Stat\nCritical Strike Chance\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Damage\nYour attacks randomly deal 1% to [390%] of their normal damage.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "intelligence",
@@ -123,7 +123,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/tibault's_will.png",
-    "tip": "Tibault's Will\nMythic Unique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nMana Regeneration\nMaximum Life\nYou deal x [26%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
+    "tip": "Tibault's Will\nMythic Unique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nMana Regeneration\nMaximum Life\nIntelligence\nYou deal x [26%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "intelligence",
@@ -228,7 +228,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Lingering Aspect\nCodex • Sorcerer\nYour Mastery Skills deal x [30 - 40%] increased damage every second they are active.\nMaximum Resource\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nFire Damage Multiplier\nCooldown Reduction\nAspect of Shredding Blades\n+1 Set count to \nHabacalva's Cauldron\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Lingering Aspect\nCodex • Sorcerer\nYour Mastery Skills deal x [30 - 40%] increased damage every second they are active.\nLightning Damage Multiplier\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Skills\nCooldown Reduction\nAspect of Shredding Blades\n+1 Set count to \nTal Rasha's Threefold Way\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critDamage",
@@ -456,12 +456,12 @@
    {
     "name": "Ice Armor",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/ice_armor.png",
-    "tip": "Ice Armor\nRank 1\nDefensive\nFrost\nCooldown: 20 seconds\nA Barrier of ice forms around you for 4 seconds, absorbing [30%] of your Maximum Life in damage.\nModifiers\nIce Armor's Cooldown is reduced to 16 seconds.\nIce Armor's duration is increased to 5 seconds and its Barrier amount is increased by x20%.\nIce Armor grants Unstoppable for 1 second and increases your Armor by [50%] while active."
+    "tip": "Ice Armor\nRank 11\nDefensive\nFrost\nCooldown: 20 seconds\nA Barrier of ice forms around you for 4 seconds, absorbing [63%] of your Maximum Life in damage.\nModifiers\nIce Armor's Cooldown is reduced to 16 seconds.\nIce Armor's duration is increased to 5 seconds and its Barrier amount is increased by x20%.\nIce Armor grants Unstoppable for 1 second and increases your Armor by [105%] while active."
    },
    {
     "name": "Flame Shield",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/flame_shield.png",
-    "tip": "Flame Shield\nRank 1\nDefensive\nPyromancy\nCooldown: 20 seconds\nLucky Hit: 35%\nEngulf yourself in flames for 1 seconds, becoming Immune and dealing [80%] Burning damage over 4 seconds to surrounding enemies.\nModifiers\nFlame Shield's Cooldown is reduced by 4 seconds.\nFlame Shield increases your minimum Overpower by 1 for 2 seconds.\nFlame Shield rains down 5 Meteorites per second that deal [9%] damage.\nFire Damage"
+    "tip": "Flame Shield\nRank 10\nDefensive\nPyromancy\nCooldown: 20 seconds\nLucky Hit: 35%\nEngulf yourself in flames for 1 seconds, becoming Immune and dealing [160%] Burning damage over 4 seconds to surrounding enemies.\nModifiers\nFlame Shield's Cooldown is reduced by 4 seconds.\nFlame Shield increases your minimum Overpower by 1 for 2 seconds.\nFlame Shield instantly scorches close enemies, dealing [28%] damage and Immobilizing them for 3 seconds.\nFire Damage"
    },
    {
     "name": "Inferno",
@@ -476,7 +476,7 @@
    {
     "name": "Teleport",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/teleport_blaze.png",
-    "tip": "Teleport\nRank 1\nDefensive\nShock\nMobility\nCooldown: 10 seconds\nLucky Hit: 65%\nTransform into lightning and surge to the target location, dealing [35%] damage around you upon arrival.\nModifiers\nTeleport Weakens enemies for 4 seconds.\nTeleport grants 2 stack of Ferocity if it hits an enemy.\nTeleport becomes a Pyromancy Skill that deals [60%] Fire damage.\nTeleport now only dashes you forward a short distance and will consume 1 stack of Overpower to refund its Cooldown.\nLightning Damage"
+    "tip": "Teleport\nRank 1\nDefensive\nShock\nMobility\nCooldown: 10 seconds\nLucky Hit: 65%\nTransform into lightning and surge to the target location, dealing [35%] damage around you upon arrival.\nModifiers\nTeleport increases your Movement Speed by +10% for 4 seconds and grants Unstoppable.\nTeleport grants 2 stack of Ferocity if it hits an enemy.\nTeleport becomes a Pyromancy Skill that deals [60%] Fire damage.\nTeleport now only dashes you forward a short distance and will consume 1 stack of Overpower to refund its Cooldown.\nLightning Damage"
    },
    {
     "name": "Meteor",
@@ -486,7 +486,7 @@
    {
     "name": "Hydra",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/hydra.png",
-    "tip": "Hydra\nEnchantment\nAfter spending 200 Mana, a 5-headed Hydra spawns for 10 seconds."
+    "tip": "Hydra\nRank 1\nConjuration\nPyromancy\nSummon\nMana Cost: 20\nLucky Hit: 5%\nSummon a 3-headed hydra for 10 seconds. Each head spits fire at enemies, dealing [35%] damage.\nYou may have up to 1 Hydra active at a time.\nModifiers\nHydra gains 1 head for every 2 Overpower you have on Cast.\nHydra reduces the Cooldown of a random Skill by 0.3 seconds whenever it attacks.\nHydra becomes a Frost Skill that deals [44%] Cold damage.\nHydra's attacks pierce enemies and Chill for 15%.\nFire Damage"
    }
   ],
   "prime": [],

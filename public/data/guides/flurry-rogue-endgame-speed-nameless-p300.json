@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/flurry-rogue-endgame/?var=0",
  "updated": "November 25, 2026",
  "author": "",
- "checked": "2026-11-26",
+ "checked": "2026-11-28",
  "tier": "S",
  "short": "Flurry Dance of Knives",
  "slots": {
@@ -18,7 +18,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/cowl_of_the_nameless.png",
-    "tip": "Cowl of the Nameless\nLucky Hit: Imbued Skills have up to a 40% chance to trigger a large explosion, dealing 75% of the damage dealt and applying the Imbuement effect to each enemy it hits with x [120 - 150%] Potency."
+    "tip": "Cowl of the Nameless\nMythic Unique Helm\nDexterity\nRanks to Imbuements Skills\nMaximum Life\nCooldown Reduction\nMaximum Life\nLucky Hit: Imbued Skills have up to a 40% chance to trigger a large explosion, dealing 75% of the damage dealt and applying the Imbuement effect to each enemy it hits with x [195%] Potency.\nRogue\nDropped By:\nButcher"
    },
    "affixes": [
     "dexterity",
@@ -55,7 +55,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
-    "tip": "Aspect of Debilitating Toxins\nCodex • Rogue\nYou gain [20 - 30%] Damage Reduction, and Poisoned enemies deal 15% less damage to you.\nDexterity\nMaximum Life\nArmor\nEnergy Regeneration\nMaximum Life\nCutthroat Skill Damage\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+    "tip": "Aspect of Debilitating Toxins\nCodex • Rogue\nYou gain [20 - 30%] Damage Reduction, and Poisoned enemies deal 15% less damage to you.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Life\nSpellbound Steel\n: Poison Damage\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
@@ -93,7 +93,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fist_of_the_iron_rose.png",
-    "tip": "Fist of the Iron Rose\nUnique Gloves\nDexterity\nAll Damage Multiplier\nVulnerable Damage Multiplier\nDexterity\nImbuement Potency\nDamage a Close enemy with Marksman or Cutthroat Skills each grant a +15% Attack Speed bonus for 8 seconds.\n\nWhile both Attack Speed bonuses are active, you deal x [45 - 60%] increased damage to Close enemies.\nRogue\nDropped By:\nButcher"
+    "tip": "Fist of the Iron Rose\nMythic Unique Gloves\nDexterity\nAll Damage Multiplier\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nImbuement Potency\nDamage a Close enemy with Marksman or Cutthroat Skills each grant a +15% Attack Speed bonus for 8 seconds.\n\nWhile both Attack Speed bonuses are active, you deal x [78%] increased damage to Close enemies.\nRogue\nDropped By:\nButcher"
    },
    "affixes": [
     "dexterity",
@@ -118,7 +118,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
-    "tip": "Aspect of Disobedience\nCodex • Every Class\nYour Damage over Time grants you [1 - 1.5%] Damage Reduction for 2 seconds, stacking up to 30 times.\nDexterity\nArmor\nMaximum Life\nResistance to All Elements\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+    "tip": "Aspect of Disobedience\nCodex • Every Class\nYour Damage over Time grants you [1 - 1.5%] Damage Reduction for 2 seconds, stacking up to 30 times.\nDexterity\nArmor\nMaximum Life\nResistance to All Elements\nMaximum Life\nSpellbound Steel\n: Poison Damage\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
@@ -156,7 +156,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
-    "tip": "Aspect of Siphoning Strikes\nCodex • Rogue\nLucky Hit: Cutthroat Skills have up to a [45 - 65%] chance to Heal you for 3% of your Maximum Life.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
+    "tip": "Aspect of Siphoning Strikes\nCodex • Rogue\nLucky Hit: Cutthroat Skills have up to a [45 - 65%] chance to Heal you for 3% of your Maximum Life.\nDexterity\nMovement Speed\nMaximum Life\nResistance to All Elements\nMovement Speed\nSpellbound Steel\n: Poison Damage\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
@@ -188,7 +188,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Writhing Aspect\nCodex • Rogue\nEnemies take [6 - 9%] increased Damage Over Time for every second they've been affected by a Damage Over Time, up to 10 seconds.\nDamage Over Time Multiplier\nAll Damage Multiplier\nDexterity\nMaximum Life\nImbuement Potency\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Writhing Aspect\nCodex • Rogue\nEnemies take [6 - 9%] increased Damage Over Time for every second they've been affected by a Damage Over Time, up to 10 seconds.\nDexterity\nMaximum Life\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nSpellbound Steel\n: Poison Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
@@ -219,7 +219,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of the Black Soulstone\nSoul Splinter\nJewelry:50 All Stats\nYour kills absorbs a soul for 10 seconds. Each soul increases your damage by x2.5%, but increases your damage taken by 1%. This effect can stack up to 200 times, but does not refresh."
+    "tip": "Aspect of Malice\nCodex • Rogue\nYou deal x [40 - 55%] increased damage to Vulnerable enemies, and x [15 - 20%] increased damage to Knocked Down enemies.\nAll Skills\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDamage Over Time Multiplier\nImbuement Potency\nEarthstriker's Aspect\n+1 Set count to \nLegacy of the Sightless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "ranksAll",
@@ -250,7 +250,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Crushing Aspect\nCodex • Rogue\nWhile Fortified, you deal x [45 - 65%] increased damage.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nImbuement Potency\nAspect of Accursed Touch\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Crushing Aspect\nCodex • Rogue\nWhile Fortified, you deal x [45 - 65%] increased damage.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nImbuement Potency\n+1 Set count to \nSpellbound Steel\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "vulnDamage",
@@ -279,7 +279,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Imitated Imbuement\nRogue\nYour Shadow Clones and Shades also mimic the Imbuements applied to your Skills.\n\nCasting an Imbuement Skill increases your Non-physical damage by x [40 - 60%] for 9 seconds.\nDexterity\nMaximum Life\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Imitated Imbuement\nRogue\nYour Shadow Clones and Shades also mimic the Imbuements applied to your Skills.\n\nCasting an Imbuement Skill increases your Non-physical damage by x [40 - 60%] for 9 seconds.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nImbuement Potency\n+1 Set count to \nSpellbound Steel\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "vulnDamage",
@@ -308,7 +308,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/asheara's_khanjar.png",
-    "tip": "Asheara's Khanjar\nMythic Unique 1h Dagger\nWeapon Damage\nMaximum Life\nCritical Strike Damage Multiplier\nDexterity\nCritical Strike Chance\nHits with this weapon increase your Attack Speed by + [6.5%] and damage by x [21.71%] for 4 seconds, up to + [19.5%] and x [65%] respectively.\nRogue\nDropped By:\nAstaroth"
+    "tip": "Asheara's Khanjar\nMythic Unique 1h Dagger\nWeapon Damage\nMaximum Life\nDexterity\nDamage Over Time Multiplier\nImbuement Potency\nHits with this weapon increase your Attack Speed by + [6.5%] and damage by x [21.71%] for 4 seconds, up to + [19.5%] and x [65%] respectively.\nRogue\nDropped By:\nAstaroth"
    },
    "affixes": [
     "weaponDamage",
@@ -338,7 +338,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/etna's_lost_dagger.png",
-    "tip": "Etna's Lost Dagger\nUnique 1h Dagger\nDexterity\nRanks to Imbuements Skills\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nDeal 2 different types of Non-Physical damage increases the Potency of your Imbuement Skills by x [45 - 60%] and Non-Physical damage by x [45 - 60%] for 8 seconds.\n\nBasic Skills are now Imbueable.\nRogue\nDropped By:\nHarbinger of Hatred"
+    "tip": "Etna's Lost Dagger\nMythic Unique 1h Dagger\nWeapon Damage\nRanks to Imbuements Skills\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nDeal 2 different types of Non-Physical damage increases the Potency of your Imbuement Skills by x [78%] and Non-Physical damage by x [78%] for 8 seconds.\n\nBasic Skills are now Imbueable.\nRogue\nDropped By:\nHarbinger of Hatred"
    },
    "affixes": [
     "weaponDamage",
@@ -451,17 +451,17 @@
    {
     "name": "Dark Shroud",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dark_shroud.png",
-    "tip": "Dark Shroud\nRank 15\nSubterfuge\nCooldown: 20 seconds\nSurround yourself with up to 5 protective shadows. Gain + [13.6%] Resistance to All per active shadow. If you have the maximum amount of shadows, direct damage is reduced by 20%. Each time you take direct damage, a shadow is consumed.\nModifiers\nEach active Dark Shroud shadow grants you x5% Movement Speed.\nDark Shroud shadows have a 15% chance to not be consumed.\nCasting Dark Shroud increases your Dodge Chance by 50% for 2 seconds. While you have at least 1 active shadow from Dark Shroud, gain [15.9%] Dodge Chance."
+    "tip": "Dark Shroud\nRank 1\nSubterfuge\nCooldown: 20 seconds\nSurround yourself with up to 5 protective shadows. Gain + [8%] Resistance to All per active shadow. If you have the maximum amount of shadows, direct damage is reduced by 20%. Each time you take direct damage, a shadow is consumed.\nModifiers\nEach active Dark Shroud shadow grants you x5% Movement Speed.\nDark Shroud shadows have a 15% chance to not be consumed.\nDark Shroud no longer grants Resistance to All Elements, but instead grants you x [15%] increased Energy Regeneration per shadow."
    },
    {
     "name": "Concealment",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/concealment.png",
-    "tip": "Concealment\nRank 6\nSubterfuge\nCooldown: 16 seconds\nVanish from sight, gaining an advanced form of Stealth for 5 seconds that will not be removed by taking damage.\nConcealment also makes you Unstoppable, grants + [36%] Movement Speed, and Unhindered for its duration.\nUsing an attack Skill during Concealment will break Concealment.\nModifiers\nEntering Concealment Fortifies you for [23.8%] of your Maximum Life over 5 seconds. Breaking Concealment Knocks Down Close enemies for 2 seconds."
+    "tip": "Concealment\nRank 8\nSubterfuge\nCooldown: 16 seconds\nVanish from sight, gaining an advanced form of Stealth for 5 seconds that will not be removed by taking damage.\nConcealment also makes you Unstoppable, grants + [38%] Movement Speed, and Unhindered for its duration.\nUsing an attack Skill during Concealment will break Concealment.\nModifiers\nCasting Concealment grants 4 stacks of Overpower. After breaking Concealment, you gain + [12.5%] increased Critical Strike Chance for the next 6 seconds."
    },
    {
     "name": "Shadow Clone",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/shadow_clone_sentry.png",
-    "tip": "Shadow Clone\nRank 15\nUltimate\nSummoning\nCutthroat\nCooldown: 60 seconds\nYour shadow mimicks your actions for 15 seconds. This Shadow Clone deals [56%] of your damage.\nModifiers\nCasting Shadow Clone makes all Nearby enemies Weakened and Vulnerable for 6 seconds.\nShadow Clone's Cooldown is reduced by 10 seconds.\nShadow Clone becomes a Marksman Skill and now summons a stationary shadow that fires 3 piercing arrows every 1 seconds. Each arrow deals [51%] damage.\nShadow Clone gains 2 additional Charges, and its Cooldown is reduced by 20 seconds. You may have up to 3 Shadow Clones active at a time.\nPhysical Damage"
+    "tip": "Shadow Clone\nRank 1\nUltimate\nSummoning\nCutthroat\nCooldown: 60 seconds\nYour shadow mimicks your actions for 15 seconds. This Shadow Clone deals [40%] of your damage.\nModifiers\nCasting Shadow Clone makes all Nearby enemies Weakened and Vulnerable for 6 seconds.\nShadow Clone's Cooldown is reduced by 10 seconds.\nShadow Clone becomes a Marksman Skill and a Trap Skill and now summons a stationary shadow that fires 3 piercing arrows every 1 seconds. Each arrow deals [20%] damage.\nShadow Clone gains 2 additional Charges, and its Cooldown is reduced by 20 seconds. You may have up to 3 Shadow Clones active at a time.\nPhysical Damage"
    },
    {
     "name": "Poison Imbuement",
@@ -471,7 +471,7 @@
    {
     "name": "Dance of Knives",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dance_of_knives.png",
-    "tip": "Dance of Knives\nRank 1\nCore\nCutthroat\nImbueable\nChanneled\nEnergy Cost: 25 per second\nLucky Hit: 35%\nChannel to launch knives at surrounding enemies with each knife dealing [52%] damage. Attack Speed increases damage done rather than number of knives thrown.\nModifiers\nDance of Knives Slows enemies hit by 25% for 4 seconds and grants x12% Movement Speed while Channeling.\nDance of Knives gains x20% increased Lucky Hit Chance.\nKnives have a 50% chance to shatter into 6 shards of metal on hit, dealing [26%] damage.\nDance of Knives becomes a Marksman Skill.\nPhysical Damage\nRequires Dual Wielded weapons"
+    "tip": "Dance of Knives\nRank 15\nCore\nCutthroat\nImbueable\nChanneled\nEnergy Cost: 25 per second\nLucky Hit: 35%\nChannel to launch knives at surrounding enemies with each knife dealing [133%] damage. Attack Speed increases damage done rather than number of knives thrown.\nModifiers\nDance of Knives Slows enemies hit by 25% for 4 seconds and grants x12% Movement Speed while Channeling.\nDance of Knives gains x20% increased Lucky Hit Chance.\nDance of Knives now throws a fan of 5 knives that each deal [92%] damage.\nPhysical Damage\nRequires Dual Wielded weapons"
    },
    {
     "name": "Preparation",

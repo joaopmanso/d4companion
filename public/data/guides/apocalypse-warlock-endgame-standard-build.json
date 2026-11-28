@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/apocalypse-warlock-endgame/?var=0",
  "updated": "November 27, 2026",
  "author": "",
- "checked": "2026-11-27",
+ "checked": "2026-11-28",
  "tier": "B",
  "short": "Apocalypse",
  "slots": {
@@ -49,7 +49,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fleshwrit_carapace.png",
-    "tip": "Fleshwrit Carapace\nUnique Chest Armor\nWillpower\nArmor\nMaximum Life\nResistance to All Elements\nMaximum Life\nSigil Skills deal x [70 - 90%] increased damage. Active Sigils gain 1 kill every second and unused kills are saved when they expire.\nWarlock\nDropped By:\nLord Zir"
+    "tip": "Fleshwrit Carapace\nMythic Unique Chest Armor\nWillpower\nArmor\nSigil Skills deal x [117%] increased damage. Active Sigils gain 1 kill every second and unused kills are saved when they expire.\nWarlock\nDropped By:\nLord Zir"
    },
    "affixes": [
     "willpower",
@@ -81,7 +81,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/hands_of_the_worldbreaker.png",
-    "tip": "Hands of the Worldbreaker\nMythic Unique Gloves\nFire Damage Multiplier\nAttack Speed\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nDamage Per Overpower Stack\nApocalypse deals up to x [455%] increased damage when cast in Sigil of Chaos based on the number of kills the Sigil has stored. \n\nApocalypse is now also a Sigil Skill.\nWarlock\nDropped By:\nGrigoire"
+    "tip": "Hands of the Worldbreaker\nMythic Unique Gloves\nWillpower\nAttack Speed\nApocalypse deals up to x [390%] increased damage when you cast it inside of Sigil of Chaos based on the number of kills the Sigil has stored. \n\nApocalypse is now also a Sigil Skill.\nWarlock\nDropped By:\nGrigoire"
    },
    "affixes": [
     "willpower",
@@ -107,7 +107,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/temerity.png",
-    "tip": "Temerity\nUnique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nFire Resistance\nFire Resistance\nEffects that Heal you beyond 100% Life grant you a Barrier up to [80 - 100%] of your Maximum Life that lasts for 8 seconds.\n\nYou may now drink your Healing Potion while at full Life.\nDropped By:\nAll Bosses, \nHarbinger of Hatred"
+    "tip": "Temerity\nMythic Unique Pants\nPrimary Core Stat\nMaximum Life\nEffects that Heal you beyond 100% Life grant you a Barrier up to [130%] of your Maximum Life that lasts for 4 seconds.\n\nYou may now drink your Healing Potion while at full Life.\nDropped By:\nAll Bosses, \nHarbinger of Hatred"
    },
    "affixes": [
     "willpower",
@@ -139,7 +139,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
-    "tip": "Aspect of Deeper Shadows\nCodex • Warlock\nMaximum Shadowform stacks increased by [2 - 6]. Gain +50% Shadow Resistance.\nWillpower\nMaximum Life\nProfane Sentinel\nMovement Speed\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
+    "tip": "Aspect of Deeper Shadows\nCodex • Warlock\nMaximum Shadowform stacks increased by [2 - 6]. Your Shadow Resistance is increased by 50%.\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
    },
    "affixes": [],
    "affixNames": [
@@ -225,7 +225,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/wendigo_brand.png",
-    "tip": "Splinter of Damnation\nSoul Splinter\nJewelry:4375 Shadow Resistance\nKilling an Elite Pack increases Monster Power by 1 and Experience gained by 25% for 25 seconds."
+    "tip": "Wendigo Brand\nUnique Ring\nPrimary Core Stat\nMaximum Life\nEvery 15 enemies killed in the last 50-60 seconds increases your damage by x2%, and Armor by 1%.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "willpower",
@@ -255,7 +255,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of the Mother\nSoul Splinter\nJewelry:4375 Physical Resistance\nYou are Unhindered. Touching enemies makes them Vulnerable for 10 seconds. After touching 250 enemies, you are Stunned for 4 seconds."
+    "tip": "Aspect of Calamity\nCodex • Warlock\nHex increases your Critical Strike Chance against an enemy by + [10 - 20%] per stack.\n+1 Set count to \nRite of the Nameless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [],
    "affixNames": [
@@ -377,22 +377,22 @@
    {
     "name": "Nether Step",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/nether_step.png",
-    "tip": "Nether Step\nRank 15\nDefensive\nOccult\nAbyss\nMobility\nCooldown: 12 seconds\nLucky Hit: 0%\nStep through the shadows of Hell to emerge at the target location, gaining 4 stacks of Shadowform as well as x50% increased Movement Speed which decays over [5.6] seconds.\nModifiers\nNether Step's Movement Speed Bonus lasts 50% longer.\nNether Step's portals remain for 10 seconds and can be re-entered to move back and forth.\nNether Step gains an additional Charge.\nShadow Damage"
+    "tip": "Nether Step\nRank 15\nDefensive\nOccult\nAbyss\nMobility\nCooldown: 12 seconds\nLucky Hit: 0%\nStep through the shadows of Hell to emerge at the target location, gaining 4 stacks of Shadowform as well as x50% increased Movement Speed which decays over [5.6] seconds.\nModifiers\nNether Step grants 60% Damage Reduction that decays alongside its Movement Speed Bonus.\nNether Step's Movement Speed Bonus lasts 50% longer.\nNether Step gains 2 extra charges and grants 1 Shadowform every 0.5s while its Movement Speed Bonus is active.\nShadow Damage"
    },
    {
     "name": "Sigil of Chaos",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/sigil_of_smoke.png",
-    "tip": "Sigil of Chaos\nRank 15\nSigil\nOccult\nHellfire\nCooldown: 10 seconds\nLucky Hit: 35%\nCreate a destructive ritual for 10 seconds that grants you Volatility while within.\nKilling enemies or Demons within fuels the ritual's chaotic hellfire, increasing the chance for each enemy to explode for [128%] damage on death.\nModifiers\nVolatility from Sigil of Chaos now lasts for 10 seconds after you leave the area.\nVolatility empowered casts within Sigil of Chaos count as triggering 3 kills.\nSigil of Chaos is now cast around yourself for 15 seconds and instantly explodes your Lesser Demons within for [61%] damage. Cooldown is increased to 25 seconds.\nFire Damage"
+    "tip": "Sigil of Chaos\nRank 1\nSigil\nOccult\nHellfire\nCooldown: 10 seconds\nLucky Hit: 35%\nCreate a destructive ritual for 10 seconds that grants you Volatility while within.\nKilling enemies or Demons within fuels the ritual's chaotic hellfire, increasing the chance for each enemy to explode for [50%] damage on death.\nModifiers\nHitting an enemy with Sigil of Chaos has a 20% chance to trigger the effect on them again.\nSigil of Chaos becomes an Abyss Skill and kills within now send out 2 tendrils of abyssal smoke that deal [36%] damage and pierce through Hexed enemies and apply Vulnerable.\nSacrifice 4% of your Maximum Life to instantly trigger each of Sigil of Chaos' kill costs, up to 48% total.\nFire Damage"
    },
    {
     "name": "Sigil of Subversion",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/sigil_of_subversion.png",
-    "tip": "Sigil of Subversion\nRank 15\nSigil\nOccult\nAbyss\nCooldown: 10 seconds\nLucky Hit: 20%\nCreate a subversive ritual for 10 seconds that Hexes enemies.\nKilling 8 enemies or Demons within fuels the ritual to send forth shadow trails for [11.2] seconds that periodically grant you 1 stack of Shadowform every second while in them.\nYou can have up to 3 trails active at once.\nModifiers\nSigil of Subversion trails grant you x20% increased Movement Speed while on them.\nSigil of Subversion trails Slow enemies by 75%.\nSigil of Subversion becomes a Hellfire Skill and now creates lava trails that periodically deal [893%] damage. Enemies that die within the trails have a 35% chance to be charred into Brimstones which deal [510%] damage when they explode."
+    "tip": "Sigil of Subversion\nRank 1\nSigil\nOccult\nAbyss\nCooldown: 10 seconds\nLucky Hit: 20%\nCreate a subversive ritual for 10 seconds that Hexes enemies.\nKilling 8 enemies or Demons within fuels the ritual to send forth shadow trails for [8] seconds that periodically grant you 1 stack of Shadowform every second while in them.\nYou can have up to 3 trails active at once.\nModifiers\nSigil of Subversion trails grant you x20% increased Movement Speed while on them.\nSigil of Subversion trails Slow enemies by 75%.\nSigil of Subversion trails now last 50% longer and extend away when you near their ends. While within a trail your Shadowform loses no stacks while moving."
    },
    {
     "name": "Apocalypse",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/minefield.png",
-    "tip": "Apocalypse\nRank 15\nUltimate\nOccult\nHellfire\nCooldown: 66.6 seconds\nLucky Hit: 50%\nCreate a massive sigil that detonates after 2 seconds dealing [1698%] damage to all enemies within.\nThis ritual does not benefit from Cooldown Reduction.\nModifiers\nApocalypse's final hit has a 20% chance to hit twice. When Apocalypse is empowered by Volatility this chance is increased to 100%.\nApocalypse launches a hellfire blast with at least 20 Stacks that deals [84%] damage. Hellfire Skill hits generate up to 100 Stacks, each Stack increases the blast's explosion size and damage by x40%.\nEnemies that survive Apocalypse take x15% increased damage from you for 3 seconds. This bonus lasts 200% longer against Hexed enemies.\nFire Damage"
+    "tip": "Apocalypse\nRank 15\nUltimate\nOccult\nHellfire\nCooldown: 66.6 seconds\nLucky Hit: 50%\nCreate a massive sigil that detonates after 2 seconds dealing [1698%] damage to all enemies within.\nThis ritual does not benefit from Cooldown Reduction.\nModifiers\nApocalypse deals up to x25% increased damage the closer enemies are to its center.\nApocalypse becomes an Abyss Skill, creating a field of Abyssal Mines which arm after 0.8 seconds and each deal [1698%] damage when an enemy triggers them.\nEnemies that survive Apocalypse take x6.66% increased damage from you for 3 seconds, and stacks up to 12 times per hit with Apocalypse. This bonus lasts 200% longer against Hexed enemies.\nFire Damage"
    },
    {
     "name": "Bombardment",

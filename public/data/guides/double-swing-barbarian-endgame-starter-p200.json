@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/double-swing-barbarian-endgame/?var=0",
  "updated": "November 27, 2026",
  "author": "",
- "checked": "2026-11-27",
+ "checked": "2026-11-28",
  "tier": "A",
  "short": "Double Swing",
  "slots": {
@@ -18,7 +18,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/tuskhelm_of_joritz_the_mighty.png",
-    "tip": "Tuskhelm of Joritz the Mighty\nUnique Helm\nStrength\nCooldown Reduction\nMaximum Resource\nMaximum Life\nMaximum Life\nWhen you gain Berserking while already Berserk, you become more enraged granting x [40 - 50%] increased damage, 6 Fury per second, and 10% Cooldown Reduction.\nBarbarian\nDropped By:\nBartuc"
+    "tip": "Tuskhelm of Joritz the Mighty\nMythic Unique Helm\nStrength\nCooldown Reduction\nMaximum Resource\nMaximum Life\nMaximum Life\nWhen you gain Berserking while already Berserk, you become more enraged granting x [65%] increased damage, 6 Fury per second, and 10% Cooldown Reduction.\nBarbarian\nDropped By:\nBartuc"
    },
    "affixes": [
     "strength",
@@ -55,7 +55,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
-    "tip": "Splinter of Anguish\nSoul Splinter\nJewelry:4375 Fire Resistance\nYou gain +20% Critical Strike Chance and Attack Speed, but your Primary Resource Costs are increased by 30%."
+    "tip": "Aspect of Disobedience\nCodex • Every Class\nYour Damage over Time grants you [1 - 1.5%] Damage Reduction for 2 seconds, stacking up to 30 times.\nStrength\nFlay\nFury Regeneration\nMaximum Life\nMaximum Life\nBerserker's Crucible\n: Damage Reduction while Berserking\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
     "strength",
@@ -92,7 +92,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/twin_strikes.png",
-    "tip": "Twin Strikes\nMythic Unique Gloves\nStrength\nRanks to Double Swing\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nDouble Swing's initial sweep deals x [78%] increased damage and applies Vulnerable. Subsequent swings deals x [156%] increased damage and grants Berserking for 3 seconds.\nBarbarian\nDropped By:\nLord Zir"
+    "tip": "Twin Strikes\nUnique Gloves\nCritical Strike Chance\nRanks to Double Swing\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nDouble Swing's initial sweep deals x [45 - 60%] increased damage and applies Vulnerable. Subsequent swings deals x [90 - 120%] increased damage and grants Berserking for 3 seconds.\nBarbarian\nDropped By:\nLord Zir"
    },
    "affixes": [
     "critChance",
@@ -124,7 +124,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
-    "tip": "Juggernaut's Aspect\nCodex • Every Class\nYou gain + [100 - 150%] Total Armor, but your Evade has 100% increased Cooldown.\nStrength\nMaximum Resource\nMaximum Life\nFury per Second\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+    "tip": "Juggernaut's Aspect\nCodex • Every Class\nYou gain + [100 - 150%] Total Armor, but your Evade has 100% increased Cooldown.\nStrength\nMaximum Life\nFury Regeneration\nResistance to All Elements\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
     "strength",
@@ -160,7 +160,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
-    "tip": "Earthstriker's Aspect\nCodex • Barbarian\nGain 1 Overpower stack each time you swap weapons. You deal x [15.5 - 20.5%] increased damage while you have Overpower.\nStrength\nMovement Speed\nFury Regeneration\nShadow Resistance\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
+    "tip": "Earthstriker's Aspect\nCodex • Barbarian\nGain 1 Overpower stack each time you swap weapons. You deal x [15.5 - 20.5%] increased damage while you have Overpower.\nStrength\nMovement Speed\nFury Regeneration\nMaximum Life\nEvade Cooldown Reduction\nDamage Reduction while Berserking\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
    },
    "affixes": [
     "strength",
@@ -192,7 +192,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Duelist's Aspect\nCodex • Barbarian\nWhile using a one-handed weapon, attacks increase your Weapon Damage by x [4.5 - 6.5%] stacking up to 10 times. This bonus is lost when swapping weapons.\nWeapon Damage\nStrength\nAll Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Duelist's Aspect\nCodex • Barbarian\nWhile using a one-handed weapon, attacks increase your Weapon Damage by x [4.5 - 6.5%] stacking up to 10 times. This bonus is lost when swapping weapons.\nCooldown Reduction\nResource Generation\nVulnerable Damage Multiplier\nDamage Over Time Multiplier\nCooldown Reduction\n+1 Set count to \nBloodletter's Flow\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "overpower",
@@ -231,7 +231,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of the Warpath\nCodex • Barbarian\nWhile you have Overpower charges, your Bludgeoning weapon attacks deal x [40 - 60%] increased damage.\nAll Damage Multiplier\nStrength\nCritical Strike Damage Multiplier\nMaximum Life\nAttack Speed\nPhysical Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of the Warpath\nCodex • Barbarian\nWhile you have Overpower charges, your Bludgeoning weapon attacks deal x [40 - 60%] increased damage.\nWeapon Damage\nStrength\nMaximum Life\nCritical Strike Damage Multiplier\nCritical Strike Damage\nDamage Reduction while Berserking\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "overpower",
@@ -270,7 +270,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Crushing Aspect\nCodex • Barbarian\nWhile Fortified, you deal x [45 - 65%] increased damage.\nDamage Over Time Multiplier\nAll Damage Multiplier\nStrength\nMaximum Life\nDamage Over Time\nFire Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Crushing Aspect\nCodex • Barbarian\nWhile Fortified, you deal x [45 - 65%] increased damage.\nPhysical Damage Multiplier\nAll Skills\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nAspect of Anger Management\n+1 Set count to \nBerserker's Crucible\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "ranksAll",
@@ -306,7 +306,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of Anguish\nSoul Splinter\nJewelry:4375 Fire Resistance\nYou gain +20% Critical Strike Chance and Attack Speed, but your Primary Resource Costs are increased by 30%."
+    "tip": "Edgemaster's Aspect\nCodex • Every Class\nSkills deal up to x [40 - 60%] increased damage based on your available Primary Resource when cast, receiving the maximum benefit while you have full Primary Resource.\nCooldown Reduction\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\n+1 Set count to \nSescheron's Fury\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "cdr",
@@ -378,7 +378,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Walloping\nCodex • Barbarian\nYour Skills using Bludgeoning weapons deal x [40 - 60%] increased damage if the enemy is Incapacitated or Vulnerable.\nStrength\nMaximum Life\nWeapon Damage\nCritical Strike Damage Multiplier\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Walloping\nCodex • Barbarian\nYour Skills using Bludgeoning weapons deal x [40 - 60%] increased damage if the enemy is Incapacitated or Vulnerable.\nStrength\nCritical Strike Damage Multiplier\nMaximum Life\nCritical Strike Chance\nPhysical Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "strength",
@@ -416,7 +416,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/ramaladni's_magnum_opus.png",
-    "tip": "Ramaladni's Magnum Opus\nMythic Unique 1h Sword\nAll Damage Multiplier\nMaximum Resource\nStrength\nMaximum Life\nDamage Over Time\nFire Damage\nSkills deal x [0.65%] increased damage per point of Fury you have, but 10% Maximum Fury Drains per second.\nBarbarian\nDropped By:\nButcher"
+    "tip": "Ramaladni's Magnum Opus\nMythic Unique 1h Sword\nStrength\nMaximum Resource\nWeapon Damage\nCritical Strike Damage Multiplier\nDamage Over Time\nSkills deal x [0.65%] increased damage per point of Fury you have, but 10% Maximum Fury Drains per second.\nBarbarian\nDropped By:\nButcher"
    },
    "affixes": [
     "weaponDamage",
@@ -531,32 +531,32 @@
    {
     "name": "Double Swing",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/double_swing.png",
-    "tip": "Double Swing\nRank 15\nCore\nDual Wield\nMartial\nFury Cost: 20\nLucky Hit: 30%\nSweep your weapons from opposite directions, dealing [383%] damage with each weapon. Enemies caught in the center are damaged by both.\nModifiers\nGains 20% chance to hit twice.\nIncreases this Skill's damage by x2% per enemy hit for 2 seconds, all stacks expire simultaneously and the duration cannot be refreshed.\nThe intial sweep also creates 1 Dust Devil that deals [97%] damage, the subsequent sweep creates 2.\nPhysical Damage\nRequires Dual Wielded weapons"
+    "tip": "Double Swing\nRank 15\nCore\nDual Wield\nMartial\nFury Cost: 20\nLucky Hit: 30%\nSweep your weapons from opposite directions, dealing [383%] damage with each weapon. Enemies caught in the center are damaged by both.\nModifiers\nGains 20% chance to hit twice.\nIncreases this Skill's damage by x2% per enemy hit for 2 seconds, all stacks expire simultaneously and the duration cannot be refreshed.\nEach sweep also hits 1 additional time dealing [288%] damage, and an extra 2 additional times while Berserking.\nPhysical Damage\nRequires Dual Wielded weapons"
    },
    {
     "name": "War Cry",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/war_cry.png",
-    "tip": "War Cry\nRank 15\nBrawling\nShout\nCombat\nCooldown: 25 seconds\nBellow a mighty war cry, increasing your damage dealt by x [18%] for 4 seconds.\nNearby allies gain half of War Cry's effects.\nModifiers\nWar Cry grants 2 stacks of Ferocity.\nWar Cry's duration is increased to 6 seconds.\nWar Cry's damage bonus is increased by 10% and allies now receive its full effect. You also gain Berserking for 4 seconds."
+    "tip": "War Cry\nRank 1\nBrawling\nShout\nCombat\nCooldown: 25 seconds\nBellow a mighty war cry, increasing your damage dealt by x [7.5%] for 4 seconds.\nNearby allies gain half of War Cry's effects.\nModifiers\nWar Cry grants 2 stacks of Ferocity.\nWar Cry's duration is increased to 6 seconds.\nWar Cry's damage bonus is increased by 10% and allies now receive its full effect. You also gain Berserking for 4 seconds."
    },
    {
     "name": "Challenging Shout",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/challenging_shout.png",
-    "tip": "Challenging Shout\nRank 4\nDefensive\nShout\nCombat\nCooldown: 25 seconds\nTaunt Nearby enemies and gain [22.4%] Damage Reduction for 8 seconds.\nModifiers\nChallenging Shout Weakens enemies.\nThe first 5 enemies Taunted by Challenging Shout take x20% increased damage from you.\nChallenging Shout's grants an additional 20% Damage Reduction that decays over its duration."
+    "tip": "Challenging Shout\nRank 15\nDefensive\nShout\nCombat\nCooldown: 25 seconds\nTaunt Nearby enemies and gain [28%] Damage Reduction for 8 seconds.\nModifiers\nChallenging Shout's duration is increased by 2 seconds.\nThe first 5 enemies Taunted by Challenging Shout take x20% increased damage from you.\nChallenging Shout's grants an additional 20% Damage Reduction that decays over its duration."
    },
    {
     "name": "Rallying Cry",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/rallying_cry.png",
-    "tip": "Rallying Cry\nRank 1\nDefensive\nShout\nCombat\nFury Cost: 35\nBellow a rallying cry, increasing your Movement Speed by x [20%] for 4 seconds.\nNearby allies gain half of Rallying Cry's effects.\nModifiers\nRallying Cry Fortifies you for 15% of your Maximum Life when cast.\nFor every 3 meters traveled while Rallying Cry is active, restore 2 Primary Resource to yourself and half to nearby allies.\nRallying Cry increases your Resource Generation by x40% and your Movement Speed by an additional x10%.\nPhysical Damage"
+    "tip": "Rallying Cry\nRank 15\nDefensive\nShout\nCombat\nFury Cost: 35\nBellow a rallying cry, increasing your Movement Speed by x [28%] for 4 seconds.\nNearby allies gain half of Rallying Cry's effects.\nModifiers\nRallying Cry Fortifies you for 15% of your Maximum Life when cast.\nRallying Cry's effectiveness is increased by 20% plus an additional 5% for each affected ally, up to 20%.\nRallying Cry increases your Resource Generation by x40% and your Movement Speed by an additional x10%.\nPhysical Damage"
    },
    {
     "name": "Wrath of the Berserker",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/wrath_of_the_berserker_full_throttle.png",
-    "tip": "Wrath of the Berserker\nRank 15\nUltimate\nCombat\nCooldown: 90 seconds\nExplode into rage, Knocking Back surrounding enemies while gaining x30% damage, Berserking, and Unstoppable for [14] seconds.\nModifiers\nWhile Wrath of the Berserker is active, your Berserking damage bonus is increased by x100%.\nThe duration of Wrath of the Berserker is increased by 12 seconds.\nWhile Wrath of the Berserker is active, you gain a Fire aura that deals [255%] damage and Burns for [26%] damage over 5 seconds. You gain +50% All Resistance."
+    "tip": "Wrath of the Berserker\nRank 15\nUltimate\nCombat\nCooldown: 90 seconds\nExplode into rage, Knocking Back surrounding enemies while gaining x30% damage, Berserking, and Unstoppable for [14] seconds.\nModifiers\nWhile Wrath of the Berserker is active, gain +20% Attack Speed and increase Fury Generation by x30%.\nThe duration of Wrath of the Berserker is increased by 12 seconds.\nWhile Wrath of the Berserker is active, [143] Fury spent increases its duration by 1 second, up to 5 seconds."
    },
    {
     "name": "Lunging Strike",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/lunging_strike.png",
-    "tip": "Lunging Strike\nRank 1\nBasic\nMobility\nMartial\nFury Generate: 12\nLucky Hit: 50%\nLunge forward and strike an enemy, dealing [90%] damage.\nModifiers\nLunging Strike generates 1 Fury for each enemy you lunge through.\nLunging Strike grants Berserking for 3 seconds when it Critically Strikes.\nLunging Strike gains +5% increased Critical Strike Chance.\nLunging Strike forms a Dust Devil that deals [22%] damage.\nPhysical Damage\nRequires any complete Arsenal weapon"
+    "tip": "Lunging Strike\nRank 1\nBasic\nMobility\nMartial\nFury Generate: 12\nLucky Hit: 50%\nLunge forward and strike an enemy, dealing [90%] damage.\nModifiers\nLunging Strike generates 1 Fury for each enemy you lunge through.\nLunging Strike heals you for 2% of your Maximum Life the first time it hits an enemy.\nLunging Strike deals x75% increased damage and an additional x5% increased damage for each target you lunge through, up to x100%.\nPhysical Damage\nRequires any complete Arsenal weapon"
    },
    {
     "name": "2h Mace",

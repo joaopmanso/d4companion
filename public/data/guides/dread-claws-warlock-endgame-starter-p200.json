@@ -5,9 +5,9 @@
  "build": "Dread Claws Warlock",
  "variant": "Starter (P200)",
  "url": "https://d4builds.gg/builds/dread-claws-warlock-endgame/?var=2",
- "updated": "November 26, 2026",
+ "updated": "November 27, 2026",
  "author": "",
- "checked": "2026-11-26",
+ "checked": "2026-11-28",
  "tier": "S",
  "short": "Dread Claws",
  "slots": {
@@ -55,7 +55,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
-    "tip": "Juggernaut's Aspect\nCodex • Every Class\nYou gain + [100 - 150%] Total Armor, but your Evade has 100% increased Cooldown.\nWillpower\nMaximum Life\nWrath Regeneration\nArmor\nMaximum Life\nShadow of Harash\n: Abyss Skill Damage\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+    "tip": "Juggernaut's Aspect\nCodex • Every Class\nYou gain + [100 - 150%] Total Armor, but your Evade has 100% increased Cooldown.\nWillpower\nMaximum Life\nWrath Regeneration\nArmor\nMaximum Life\nShadow of Harash\n: Damage Reduction while in Shadowform\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
     "willpower",
@@ -94,7 +94,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fists_of_fate.png",
-    "tip": "Fists of Fate\nHellfire Skills\nYour attacks randomly deal 1% to [250 - 300%] of their normal damage."
+    "tip": "Fists of Fate\nMythic Unique Gloves\nPrimary Core Stat\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nYour attacks randomly deal 1% to [390%] of their normal damage.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "willpower",
@@ -341,7 +341,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Duelist's Aspect\nCodex • Warlock\nWhile using a one-handed weapon, attacks increase your Weapon Damage by x [4.5 - 6.5%] stacking up to 10 times.\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Duelist's Aspect\nCodex • Warlock\nWhile using a one-handed weapon, attacks increase your Weapon Damage by x [4.5 - 6.5%] stacking up to 10 times.\nCritical Strike Chance\nShadow of Harash\n: Abyss Skill Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "willpower",
@@ -462,7 +462,7 @@
    {
     "name": "Sigil of Subversion",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/sigil_of_subversion.png",
-    "tip": "Sigil of Subversion\nRank 15\nSigil\nOccult\nAbyss\nCooldown: 10 seconds\nLucky Hit: 20%\nCreate a subversive ritual for 10 seconds that Hexes enemies.\nKilling 8 enemies or Demons within fuels the ritual to send forth shadow trails for [11.2] seconds that periodically grant you 1 stack of Shadowform every second while in them.\nYou can have up to 3 trails active at once.\nModifiers\nSigil of Subversion trails grant you x20% increased Movement Speed while on them.\nSigil of Subversion trails Slow enemies by 75%.\nSigil of Subversion becomes a Hellfire Skill and now creates lava trails that periodically deal [893%] damage. Enemies that die within the trails have a 35% chance to be charred into Brimstones which deal [510%] damage when they explode."
+    "tip": "Sigil of Subversion\nRank 1\nSigil\nOccult\nAbyss\nCooldown: 10 seconds\nLucky Hit: 20%\nCreate a subversive ritual for 10 seconds that Hexes enemies.\nKilling 8 enemies or Demons within fuels the ritual to send forth shadow trails for [8] seconds that periodically grant you 1 stack of Shadowform every second while in them.\nYou can have up to 3 trails active at once.\nModifiers\nSigil of Subversion trails grant you x20% increased Movement Speed while on them.\nSigil of Subversion trails Slow enemies by 75%.\nSigil of Subversion trails now last 50% longer and extend away when you near their ends. While within a trail your Shadowform loses no stacks while moving."
    },
    {
     "name": "Summon Laalish",
@@ -472,17 +472,17 @@
    {
     "name": "Metamorphosis",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/terror_demon.png",
-    "tip": "Metamorphosis\nRank 15\nUltimate\nDemonology\nHellfire\nArchfiend\nCooldown: 15 seconds\nTransform into a demon and gain:\nDemonform\nAll Archfiend Demonform Skill variants\nAn Ultimate Archfiend Basic attack that deals [166%] damage and generates 5 Dominance\nCast again while active to cancel.\nModifiers\nMetamorphosis does not replace any Skills and grants Volatility while active. Each Skill cast increases your Hellfire damage by x [8.4%] but Burns you for 8% Maximum Life over 3 seconds. Each Cast deals 5% increased Burning to you and Metamorphosis ends if you become Injured or cancel early.\nFire Damage"
+    "tip": "Metamorphosis\nRank 15\nUltimate\nDemonology\nHellfire\nArchfiend\nCooldown: 15 seconds\nTransform into a demon and gain:\nDemonform\nAll Archfiend Demonform Skill variants\nAn Ultimate Archfiend Basic attack that deals [166%] damage and generates 5 Dominance\nCast again while active to cancel.\nModifiers\nMetamorphosis increases your Greater Demon Skill damage by x1% for each 1500 bonus Maximum Life you have.\nMetamorphosis reduces your Dominance Costs by 20%.\nMetamorphosis becomes an Abyss Skill that does not replace any Skills and lasts for [21] seconds. Metamorphosis grants 4 Shadowform stacks every second and Abyss Skills do not break its Stealth while active.\nFire Damage"
    },
    {
     "name": "Dark Prison",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/chain_aura.png",
-    "tip": "Dark Prison\nRank 11\nDefensive\nOccult\nAbyss\nCooldown: 20 seconds\nLucky Hit: 20%\nCreate a shadowy totem for [11] seconds that chains enemies, Tethering them to the area and preventing them from escaping.\nModifiers\nHitting enemies within Dark Prison Fortifies you for 1% Maximum Life.\nDark Prison becomes a Hellfire Skill and now creates an aura of fire chains around you, reducing damage coming from outside by 45% and Slowing enemies within by 80%.\nEnemies killed within Dark Prison reduce its cooldown by 0.5 seconds.\nShadow Damage"
+    "tip": "Dark Prison\nRank 10\nDefensive\nOccult\nAbyss\nCooldown: 20 seconds\nLucky Hit: 20%\nCreate a shadowy totem for [10] seconds that chains enemies, Tethering them to the area and preventing them from escaping.\nModifiers\nEnemies within Dark Prison are Weakened.\nHitting enemies within Dark Prison Fortifies you for 1% Maximum Life.\nDark Prison becomes a Hellfire Skill and now creates an aura of fire chains around you, reducing damage coming from outside by 45% and Slowing enemies within by 80%.\nShadow Damage"
    },
    {
     "name": "Rampage-v2",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/abyssal_titan.png",
-    "tip": "Rampage\nRank 1\nArchfiend\nDemonology\nSummon\nGreater Demon\nDominance Cost: 15\nLucky Hit: 30%\nSummon a rampaging brute for 10 seconds that smashes wildly, dealing [64%] damage with a 5% chance per hit to Eviscerate enemies for [1280%] damage.\nModifiers\nCasting Rampage compels your Lesser Demon Skills to generate 1 Wrath per hit for 5 seconds.\nRampage has a 100% chance to trigger its Eviscerate, Volatility, or Knockdown hit effect when striking unaffected Elite enemies.\nRampage becomes a Hellfire Mobility leap attack that transforms you into Demonform, dealing [290%] damage with a 5% chance per hit to grant you Volatility for 10 seconds.\nPhysical Damage"
+    "tip": "Rampage\nRank 1\nArchfiend\nDemonology\nSummon\nGreater Demon\nDominance Cost: 15\nLucky Hit: 30%\nSummon a rampaging brute for 10 seconds that smashes wildly, dealing [64%] damage with a 5% chance per hit to Eviscerate enemies for [1280%] damage.\nModifiers\nCasting Rampage compels your Lesser Demon Skills to generate 1 Wrath per hit for 5 seconds.\nRampage now smashes your Lesser Demons to Fortify you for 2% Maximum Life.\nRampage becomes an Abyssal Recast Skill and summons a larger demon that deals x50% increased damage. Recast to command the demon to leap around the battlefield, dealing [288%] damage with a 15% chance per hit to Knock enemies Down for 3 seconds.\nPhysical Damage"
    }
   ],
   "prime": [],
@@ -505,7 +505,7 @@
    "1546,1665": 1,
    "1182,1636": 15,
    "1247,1638": 1,
-   "1387,1675": 1,
+   "1387,1787": 1,
    "1321,1825": 1,
    "609,1684": 1,
    "506,1558": 1,

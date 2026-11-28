@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/divine-lance-paladin-endgame/?var=0",
  "updated": "November 25, 2026",
  "author": "",
- "checked": "2026-11-26",
+ "checked": "2026-11-28",
  "tier": "A",
  "short": "Divine Lance",
  "slots": {
@@ -18,7 +18,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/crown_of_lucion.png",
-    "tip": "Crown of Lucion\nMythic Unique Helm\nPrimary Core Stat\nMaximum Life\nResistance to All Elements\nCooldown Reduction\nMaximum Life\nEach time you use a Skill with a Primary Resource Cost, gain x [9.75%] increased damage and Resource Cost is increased by +30% for 6 seconds, stacking up to 6 times.\nDropped By:\nAll Bosses, \nAstaroth"
+    "tip": "Crown of Lucion\nMythic Unique Helm\nPrimary Core Stat\nResource Cost Reduction\nResistance to All Elements\nCooldown Reduction\nMaximum Resolve Stacks\nEach time you use a Skill with a Primary Resource Cost, gain x [9.75%] increased damage and Resource Cost is increased by +30% for 6 seconds, stacking up to 6 times.\nDropped By:\nAll Bosses, \nAstaroth"
    },
    "affixes": [
     "strength",
@@ -92,7 +92,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of the Black Soulstone\nSoul Splinter\nJewelry:50 All Stats\nYour kills absorbs a soul for 10 seconds. Each soul increases your damage by x2.5%, but increases your damage taken by 1%. This effect can stack up to 200 times, but does not refresh."
+    "tip": "Aspect of Redirected Force\nCodex • Paladin\nGain increased Critical Strike Damage equal to x [40 - 60%] of your Block Chance. Blocking doubles this bonus for 10 seconds.\nAll Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\n+1 Set count to \nCathan's Righteous Will\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critChance",
@@ -434,7 +434,7 @@
    {
     "name": "Fanaticism Aura",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/fanaticism_aura.png",
-    "tip": "Fanaticism Aura\nRank 15\nAura\nZealot\nCooldown: 15 seconds\nPassive: Spending Faith emanates power from you, granting you and your allies + [7%] Attack Speed and + [2.8%] Critical Strike Chance for 3 seconds up to a maximum of 4 times.\nActive: Weaken all Nearby enemies for 4 seconds.\nModifiers\nFanaticism Aura's passive stacks 1 additional time.\nFanaticism Aura gains 15% more bonus from potency.\nFanaticism Aura Passive increases Critical Strike Damage by x [8.4%] for you and your allies.\nCritical Strikes trigger Fanaticism's Passive."
+    "tip": "Fanaticism Aura\nRank 15\nAura\nZealot\nCooldown: 15 seconds\nPassive: Spending Faith emanates power from you, granting you and your allies + [7%] Attack Speed and + [2.8%] Critical Strike Chance for 3 seconds up to a maximum of 4 times.\nActive: Weaken all Nearby enemies for 4 seconds.\nModifiers\nFanaticism Aura's passive stacks 1 additional time.\nFanaticism Aura gains 15% more bonus from potency.\nWeakened enemies who die within Fanaticism Aura's radius Heal you for 0.5% and Fortify for [1.4%] of your Maximum Life."
    },
    {
     "name": "Defiance Aura",
@@ -449,7 +449,7 @@
    {
     "name": "Aegis",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/aegis.png",
-    "tip": "Aegis\nRank 15\nValor\nDefensive\nJuggernaut\nCooldown: 20 seconds\nSurround yourself with shields of the Light, Taunting Close enemies and gaining [42%] Block Chance and 30% Armor for 4 seconds.\nModifiers\nCasting Aegis grants Unstoppable for 4 seconds.\nIncrease Aegis's duration by 4.\nAegis now applies Judgement instead of Taunting enemies.\nBlocking while Aegis is active applies Judgement to the attacker."
+    "tip": "Aegis\nRank 4\nValor\nDefensive\nJuggernaut\nCooldown: 20 seconds\nSurround yourself with shields of the Light, Taunting Close enemies and gaining [34%] Block Chance and 30% Armor for 4 seconds.\nModifiers\nCasting Aegis grants Unstoppable for 4 seconds.\nCasting Aegis increases your Block Damage Reduction by 15% while active.\nPassive: Gaining or spending Resolve has a 4% chance to trigger a free Aegis.\nCasting Aegis grants 8 stacks of Resolve."
    },
    {
     "name": "Zenith",

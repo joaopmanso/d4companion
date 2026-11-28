@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T16:36:36.535Z",
+ "updated": "2026-11-28T15:28:46.338Z",
  "classes": [
   {
    "name": "Barbarian",
@@ -110,15 +110,15 @@
      "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/"
     },
     {
-     "name": "Death Trap",
-     "className": "Rogue",
-     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/death_trap.png",
-     "url": "https://d4builds.gg/tierlist/null"
-    },
-    {
      "name": "Rapid Fire",
      "className": "Rogue",
      "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/rapid_fire.png",
+     "url": "https://d4builds.gg/tierlist/null"
+    },
+    {
+     "name": "Death Trap",
+     "className": "Rogue",
+     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/death_trap.png",
      "url": "https://d4builds.gg/tierlist/null"
     },
     {
@@ -200,15 +200,15 @@
      "url": "https://d4builds.gg/tierlist/null"
     },
     {
-     "name": "Pestilent Swarm",
-     "className": "Spiritborn",
-     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/counterattack_counterattack_of_the_swarm.png",
-     "url": "https://d4builds.gg/tierlist/null"
-    },
-    {
      "name": "Razor Wings",
      "className": "Spiritborn",
      "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/razor_wings.png",
+     "url": "https://d4builds.gg/tierlist/null"
+    },
+    {
+     "name": "Pestilent Swarm",
+     "className": "Spiritborn",
+     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/counterattack_counterattack_of_the_swarm.png",
      "url": "https://d4builds.gg/tierlist/null"
     },
     {
@@ -221,6 +221,12 @@
      "name": "Blazing Scream",
      "className": "Warlock",
      "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/blazing_scream.png",
+     "url": "https://d4builds.gg/tierlist/null"
+    },
+    {
+     "name": "Terror Swarm",
+     "className": "Warlock",
+     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/terror_swarm.png",
      "url": "https://d4builds.gg/tierlist/null"
     },
     {
@@ -635,18 +641,6 @@
    "updated": "November 26, 2026"
   },
   {
-   "id": "landslide-druid-endgame-standard-build",
-   "site": "d4builds",
-   "className": "Druid",
-   "build": "Landslide - Druid",
-   "short": "Landslide",
-   "tier": "A",
-   "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/landslide.png",
-   "variant": "Standard Build",
-   "url": "https://d4builds.gg/builds/landslide-druid-endgame/?var=0",
-   "updated": "September 18, 2026"
-  },
-  {
    "id": "lightning-storm-druid-endgame-standard-build",
    "site": "d4builds",
    "className": "Druid",
@@ -752,7 +746,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/grizzly_rage.png",
    "variant": "Standard Build",
    "url": "https://d4builds.gg/builds/boulder-druid-endgame/?var=0",
-   "updated": "September 15, 2026"
+   "updated": "November 28, 2026"
   },
   {
    "id": "cataclysm-druid-endgame-standard-build",
@@ -789,6 +783,18 @@
    "variant": "Standard Build",
    "url": "https://d4builds.gg/builds/lacerate-druid-endgame/?var=0",
    "updated": "October 17, 2026"
+  },
+  {
+   "id": "landslide-druid-endgame-standard-build",
+   "site": "d4builds",
+   "className": "Druid",
+   "build": "Landslide - Druid",
+   "short": "Landslide - Druid",
+   "tier": "",
+   "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/wolves.png",
+   "variant": "Standard Build",
+   "url": "https://d4builds.gg/builds/landslide-druid-endgame/?var=0",
+   "updated": "November 28, 2026"
   },
   {
    "id": "maul-druid-endgame-standard-build",
@@ -1415,6 +1421,18 @@
    "updated": "November 26, 2026"
   },
   {
+   "id": "dance-of-knives-rogue-endgame-lucion-full-dps-p300",
+   "site": "d4builds",
+   "className": "Rogue",
+   "build": "Shadow DoK Spin2Win Rogue",
+   "short": "Shadow Dance of Knives",
+   "tier": "A",
+   "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dance_of_knives.png",
+   "variant": "Lucion Full DPS (P300)",
+   "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/?var=1",
+   "updated": "November 28, 2026"
+  },
+  {
    "id": "dance-of-knives-rogue-endgame-starter",
    "site": "d4builds",
    "className": "Rogue",
@@ -1427,6 +1445,18 @@
    "updated": "November 26, 2026"
   },
   {
+   "id": "dance-of-knives-rogue-endgame-starter-p200",
+   "site": "d4builds",
+   "className": "Rogue",
+   "build": "Shadow DoK Spin2Win Rogue",
+   "short": "Shadow Dance of Knives",
+   "tier": "A",
+   "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dance_of_knives.png",
+   "variant": "Starter (P200)",
+   "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/?var=2",
+   "updated": "November 28, 2026"
+  },
+  {
    "id": "dance-of-knives-rogue-endgame-ultra-speed",
    "site": "d4builds",
    "className": "Rogue",
@@ -1437,6 +1467,18 @@
    "variant": "Ultra Speed",
    "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/?var=0",
    "updated": "November 26, 2026"
+  },
+  {
+   "id": "dance-of-knives-rogue-endgame-ultra-speed-p270",
+   "site": "d4builds",
+   "className": "Rogue",
+   "build": "Shadow DoK Spin2Win Rogue",
+   "short": "Shadow Dance of Knives",
+   "tier": "A",
+   "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dance_of_knives.png",
+   "variant": "Ultra Speed (P270)",
+   "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/?var=0",
+   "updated": "November 28, 2026"
   },
   {
    "id": "twisting-blades-rogue-endgame-standard-build",
@@ -1544,7 +1586,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/ball_lightning.png",
    "variant": "Endgame (P230)",
    "url": "https://d4builds.gg/builds/ball-lightning-sorcerer-endgame/?var=0",
-   "updated": "November 26, 2026"
+   "updated": "November 27, 2026"
   },
   {
    "id": "ball-lightning-sorcerer-endgame-starter-p200",
@@ -1556,7 +1598,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/ball_lightning.png",
    "variant": "Starter (P200)",
    "url": "https://d4builds.gg/builds/ball-lightning-sorcerer-endgame/?var=1",
-   "updated": "November 26, 2026"
+   "updated": "November 27, 2026"
   },
   {
    "id": "firewall-sorcerer-endgame-standard-build",
@@ -1580,7 +1622,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/meteor.png",
    "variant": "Standard Build",
    "url": "https://d4builds.gg/builds/meteor-sorcerer-endgame/?var=0",
-   "updated": "November 25, 2026"
+   "updated": "November 28, 2026"
   },
   {
    "id": "incinerate-sorcerer-endgame-standard-build",
@@ -1868,7 +1910,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dread_claws.png",
    "variant": "Molten Bomb (ultra Endgame)",
    "url": "https://d4builds.gg/builds/dread-claws-warlock-endgame/?var=1",
-   "updated": "November 26, 2026"
+   "updated": "November 27, 2026"
   },
   {
    "id": "dread-claws-warlock-endgame-starter-p200",
@@ -1880,7 +1922,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dread_claws.png",
    "variant": "Starter (P200)",
    "url": "https://d4builds.gg/builds/dread-claws-warlock-endgame/?var=2",
-   "updated": "November 26, 2026"
+   "updated": "November 27, 2026"
   },
   {
    "id": "dread-claws-warlock-endgame-x2-5-piece-p240",
@@ -1892,7 +1934,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dread_claws.png",
    "variant": "x2 5-Piece (P240)",
    "url": "https://d4builds.gg/builds/dread-claws-warlock-endgame/?var=0",
-   "updated": "November 26, 2026"
+   "updated": "November 27, 2026"
   },
   {
    "id": "75ab2cff-f838-42a1-a294-1543145ea43a-mythic",

@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/incinerate-sorcerer-endgame/?var=0",
  "updated": "November 27, 2026",
  "author": "",
- "checked": "2026-11-27",
+ "checked": "2026-11-28",
  "tier": "A",
  "short": "Incinerate",
  "slots": {
@@ -18,7 +18,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/crown_of_lucion.png",
-    "tip": "Crown of Lucion\nMythic Unique Helm\nPrimary Core Stat\nMaximum Life\nArmor\nCooldown Reduction\nMaximum Life\nRanks to Ball Lightning\nEach time you use a Skill with a Primary Resource Cost, gain x [9.75%] increased damage and Resource Cost is increased by +30% for 6 seconds, stacking up to 6 times.\nDropped By:\nAll Bosses, \nAstaroth"
+    "tip": "Crown of Lucion\nMythic Unique Helm\nPrimary Core Stat\nMaximum Life\nMaximum Resource\nCooldown Reduction\nMaximum Life\nRanks to Ball Lightning\nEach time you use a Skill with a Primary Resource Cost, gain x [9.75%] increased damage and Resource Cost is increased by +30% for 6 seconds, stacking up to 6 times.\nDropped By:\nAll Bosses, \nAstaroth"
    },
    "affixes": [
     "intelligence"
@@ -80,7 +80,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fists_of_fate.png",
-    "tip": "Fists of Fate\nPyromancy Skills\nYour attacks randomly deal 1% to [390%] of their normal damage."
+    "tip": "Fists of Fate\nMythic Unique Gloves\nPrimary Core Stat\nCritical Strike Chance\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Damage\nYour attacks randomly deal 1% to [390%] of their normal damage.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "intelligence",
@@ -106,7 +106,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/tibault's_will.png",
-    "tip": "Tibault's Will\nMythic Unique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nMana Regeneration\nMaximum Life\nYou deal x [26%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
+    "tip": "Tibault's Will\nMythic Unique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nMana Regeneration\nMaximum Life\nIntelligence\nYou deal x [26%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "intelligence",
@@ -161,7 +161,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/flamescar.png",
-    "tip": "Flamescar\nUnique Wand\nWeapon Damage\nRanks to Incinerate\nDamage Over Time Multiplier\nAll Damage Multiplier\nDamage Over Time\nIncinerate gains one final charge, irradiating the area around youj and increasing damage dealt by x [200 - 300%] but costing an additional 50 Mana per second.\nSorcerer\nDropped By:\nUrivar"
+    "tip": "Flamescar\nMythic Unique Wand\nWeapon Damage\nRanks to Incinerate\nCritical Strike Damage Multiplier\nIntelligence\nCritical Strike Chance\nIncinerate deals x [130%] increased damage. While at maximum Intensity, Incinerate's damage is dealt to surrounding enemies.\nSorcerer\nDropped By:\nUrivar"
    },
    "affixes": [
     "weaponDamage",
@@ -198,7 +198,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Inner Calm\nCodex • Every Class\nWhile standing still, deal up to x [50 - 75%] increased damage.\nIntelligence\nMaximum Life\nDamage Over Time Multiplier\nFire Damage Multiplier\nAttack Speed\nHabacalva's Cauldron\n: Fire Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Inner Calm\nCodex • Every Class\nWhile standing still, deal up to x [50 - 75%] increased damage.\nAttack Speed\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nCooldown Reduction\n+1 Set count to \nTal Rasha's Threefold Way\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [],
    "affixNames": [
@@ -225,7 +225,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Channeling\nCodex • Sorcerer\nWhile channeling a Skill, all damage is increased by x [50 - 70%].\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCooldown Reduction\nDamage Over Time\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Channeling\nCodex • Sorcerer\nWhile channeling a Skill, all damage is increased by x [50 - 70%].\n+1 Set count to \nCain's Wild Lightning\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [],
    "affixNames": [
@@ -279,7 +279,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Overwhelming Currents\nSorcerer\nShock Skill Critical Strikes frequently grant x [1.5 - 3%] Shock damage for 4 seconds. Stacks do not refresh the duration.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Overwhelming Currents\nSorcerer\nShock Skill Critical Strikes frequently grant x [1.5 - 3%] Shock damage for 4 seconds. Stacks do not refresh the duration.\nIntelligence\nCritical Strike Chance\nCritical Strike Damage Multiplier\nCooldown Reduction\nCritical Strike Chance\nCain's Wild Lightning\n: Lightning Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "intelligence",
@@ -394,7 +394,7 @@
    {
     "name": "Lightning Spear",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/lightning_spear.png",
-    "tip": "Lightning Spear\nRank 15\nConjuration\nShock\nSummon\nCooldown: 20 seconds\nLucky Hit: 5%\nSummon a spear of lightning that seeks out enemies for 6 seconds, dealing [306%] damage per hit.\nYou may have up to 12 Lightning Spears active at a time.\nModifiers\nWhen a Lightning Spear Critically Strikes, its duration is increased by 0.1 seconds.\nLightning Spear gains 10% increased Critical Strike Chance.\nLightning Spear arcs to 2 additional surrounding targets dealing [122%] damage. Critical Strikes greatly increase the range of the arcs.\nLightning Damage"
+    "tip": "Lightning Spear\nConjuration\nShock\nSummon\nCooldown: 20 seconds\nLucky Hit: 5%\nSummon a spear of lightning that seeks out enemies for 6 seconds, dealing [120%] damage per hit.\nYou may have up to 12 Lightning Spears active at a time.\nLightning Damage"
    },
    {
     "name": "Familiar",
@@ -404,32 +404,32 @@
    {
     "name": "Ice Blades",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/ice_blades.png",
-    "tip": "Ice Blades\nRank 15\nConjuration\nFrost\nSummon\nCooldown: 16 seconds\nLucky Hit: 15%\nConjure blades of ice for 6 seconds that rapidly slash enemies, dealing [196%] damage and making them Vulnerable.\nYou may have up to 3 Ice Blades active at a time.\nModifiers\nEvery 3rd slash from Ice Blades is an Ice Crack, dealing [587%] damage in a large cone.\nCold Damage"
+    "tip": "Ice Blades\nRank 1\nConjuration\nFrost\nSummon\nCooldown: 16 seconds\nLucky Hit: 15%\nConjure blades of ice for 6 seconds that rapidly slash enemies, dealing [77%] damage and making them Vulnerable.\nYou may have up to 3 Ice Blades active at a time.\nModifiers\nIce Blades' Cooldown is reduced by 0.5 seconds each time it attacks an enemy.\nIce Blades' duration is increased by 5 seconds.\nIce Blades is now cast at the target location and surrounds it with 3 Ice Blades.\nIce Blades Chill enemies for [10%] , but their Movement Speed is reduced by 50%.\nCold Damage"
    },
    {
     "name": "Unstable Currents",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/unstable_currents.png",
-    "tip": "Unstable Currents\nRank 15\nUltimate\nShock\nCooldown: 120 seconds\nLightning surges within you for [14] seconds. Whenever you Cast, trigger a random Skill:\nBall Lightning\nChain Lightning\nCharged Bolts\nLightning Spear\nModifiers\nUnstable Currents' Cooldown is reduced to 100 seconds.\nUnstable Currents now has a [35%] chance to trigger twice.\nLightning Damage"
+    "tip": "Unstable Currents\nRank 15\nUltimate\nShock\nCooldown: 120 seconds\nLightning surges within you for [14] seconds. Whenever you Cast, trigger a random Skill:\nBall Lightning\nChain Lightning\nCharged Bolts\nLightning Spear\nModifiers\nUnstable Currents' Cooldown is reduced to 100 seconds.\nUnstable Currents increases your Shock Skill damage by x20%.\nUnstable Currents now has a [35%] chance to trigger twice.\nLightning Damage"
    },
    {
     "name": "Hydra",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/hydra_frigid_hydra.png",
-    "tip": "Hydra\nEnchantment\nAfter spending 200 Mana, a 5-headed Hydra spawns for 10 seconds."
+    "tip": "Hydra\nRank 1\nConjuration\nPyromancy\nSummon\nMana Cost: 20\nLucky Hit: 5%\nSummon a 3-headed hydra for 10 seconds. Each head spits fire at enemies, dealing [35%] damage.\nYou may have up to 1 Hydra active at a time.\nModifiers\nHydra gains 1 head for every 2 Overpower you have on Cast.\nHydra reduces the Cooldown of a random Skill by 0.3 seconds whenever it attacks.\nHydra becomes a Frost Skill that deals [44%] Cold damage.\nHydra's attacks pierce enemies and Chill for 15%.\nFire Damage"
    },
    {
     "name": "Incinerate",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/incinerate_disintegration.png",
-    "tip": "Incinerate\nRank 15\nCore\nPyromancy\nChanneled\nCost: 25 Mana per second\nLucky Hit: 16%\nChannel a beam of fire, dealing [36%] damage and an additional [179%] Burning damage over 4 seconds.\nIncinerate's damage increases by x50% every second you channel it, up to x100%.\nModifiers\nIncinerate deals x25% increased damage while you are Healthy.\nIncinerate gains 20% chance to deal double damage while you have a stack of Overpower.\nIncinerate gains 2 additional beams and deals its Burning damage 50% faster, but its range is reduced.\nFire Damage"
+    "tip": "Incinerate\nRank 15\nCore\nPyromancy\nChanneled\nCost: 25 Mana per second\nLucky Hit: 16%\nChannel a beam of fire, dealing [36%] damage and an additional [179%] Burning damage over 4 seconds.\nWhile Channeling, Incinerate builds Intensity every second, increasing its damage dealt by x50% up to x100%. While at maximum Intensity, this bonus persists for 4 seconds after Channeling.\nModifiers\nIncinerate deals x25% increased damage while you are Healthy.\nIncinerate gains 20% chance to deal double damage while you have a stack of Overpower.\nIncinerate becomes a Shock Skill that deals Lighting damage.\nIncinerate's beam no longer penetrates enemies and now deals [357%] damage to the first enemy hit and an additional [357%] damage distributed to them and among up to 5 surrounding enemies.\nFire Damage"
    },
    {
     "name": "Teleport",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/teleport.png",
-    "tip": "Teleport\nRank 1\nDefensive\nShock\nMobility\nCooldown: 10 seconds\nLucky Hit: 65%\nTransform into lightning and surge to the target location, dealing [35%] damage around you upon arrival.\nModifiers\nTeleport Weakens enemies for 4 seconds.\nTeleport grants 2 stack of Ferocity if it hits an enemy.\nTeleport becomes a Pyromancy Skill that deals [60%] Fire damage.\nTeleport now only dashes you forward a short distance and will consume 1 stack of Overpower to refund its Cooldown.\nLightning Damage"
+    "tip": "Teleport\nRank 1\nDefensive\nShock\nMobility\nCooldown: 10 seconds\nLucky Hit: 65%\nTransform into lightning and surge to the target location, dealing [35%] damage around you upon arrival.\nModifiers\nTeleport increases your Movement Speed by +10% for 4 seconds and grants Unstoppable.\nTeleport grants 2 stack of Ferocity if it hits an enemy.\nTeleport becomes a Pyromancy Skill that deals [60%] Fire damage.\nTeleport now only dashes you forward a short distance and will consume 1 stack of Overpower to refund its Cooldown.\nLightning Damage"
    },
    {
     "name": "Hydra",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/hydra.png",
-    "tip": "Hydra\nEnchantment\nAfter spending 200 Mana, a 5-headed Hydra spawns for 10 seconds."
+    "tip": "Hydra\nRank 1\nConjuration\nPyromancy\nSummon\nMana Cost: 20\nLucky Hit: 5%\nSummon a 3-headed hydra for 10 seconds. Each head spits fire at enemies, dealing [35%] damage.\nYou may have up to 1 Hydra active at a time.\nModifiers\nHydra gains 1 head for every 2 Overpower you have on Cast.\nHydra reduces the Cooldown of a random Skill by 0.3 seconds whenever it attacks.\nHydra becomes a Frost Skill that deals [44%] Cold damage.\nHydra's attacks pierce enemies and Chill for 15%.\nFire Damage"
    }
   ],
   "prime": [],

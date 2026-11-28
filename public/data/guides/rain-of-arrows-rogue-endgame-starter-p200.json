@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/rain-of-arrows-rogue-endgame/?var=3",
  "updated": "November 26, 2026",
  "author": "",
- "checked": "2026-11-26",
+ "checked": "2026-11-28",
  "tier": "S",
  "short": "Rain of Arrows",
  "slots": {
@@ -18,7 +18,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/cowl_of_the_nameless.png",
-    "tip": "Cowl of the Nameless\nLucky Hit: Imbued Skills have up to a 40% chance to trigger a large explosion, dealing 75% of the damage dealt and applying the Imbuement effect to each enemy it hits with x [120 - 150%] Potency."
+    "tip": "Cowl of the Nameless\nMythic Unique Helm\nDexterity\nRanks to Imbuements Skills\nMaximum Life\nCooldown Reduction\nMaximum Life\nLucky Hit: Imbued Skills have up to a 40% chance to trigger a large explosion, dealing 75% of the damage dealt and applying the Imbuement effect to each enemy it hits with x [195%] Potency.\nRogue\nDropped By:\nButcher"
    },
    "affixes": [
     "dexterity",
@@ -54,7 +54,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
-    "tip": "Aspect of Debilitating Toxins\nCodex • Rogue\nYou gain [20 - 30%] Damage Reduction, and Poisoned enemies deal 15% less damage to you.\nDexterity\nMaximum Life\nArmor\nEnergy Regeneration\nMaximum Life\nCutthroat Skill Damage\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+    "tip": "Aspect of Debilitating Toxins\nCodex • Rogue\nYou gain [20 - 30%] Damage Reduction, and Poisoned enemies deal 15% less damage to you.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Life\nSpellbound Steel\n: Poison Damage\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
@@ -91,7 +91,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/gladiator's_triumph.png",
-    "tip": "Gladiator's Triumph\nUnique Gloves\nDexterity\nCritical Strike Chance\nCritical Strike Damage Multiplier\nCooldown Reduction\nCritical Strike Damage\nThe first direct damage you deal to an enemy is a guaranteed Critical Strike. When a Marksman Skill first Critically Strikes, it gains x [90 - 120%] increased damage, and you gain 1 Overpower. This can stack up to 4 over your Maximum Overpower.\nRogue\nDropped By:\nAstaroth"
+    "tip": "Gladiator's Triumph\nMythic Unique Gloves\nVulnerable Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage Multiplier\nCooldown Reduction\nCritical Strike Damage\nThe first direct damage you deal to an enemy is a guaranteed Critical Strike. When a Marksman Skill first Critically Strikes, it gains x [156%] increased damage, and you gain 1 Overpower. This can stack up to 4 over your Maximum Overpower.\nRogue\nDropped By:\nAstaroth"
    },
    "affixes": [
     "vulnDamage",
@@ -123,7 +123,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/shrouded_gift.png",
-    "tip": "Shrouded Gift\nUnique Pants\nDexterity\nMovement Speed\nMaximum Life\nResistance to All Elements\nMaximum Life\nWhenever you gain Stealth, you also gain Concealment. Gain [25 - 30%] Damage Reduction while Stealthed and for 8 seconds after breaking it.\nRogue\nDropped By:\nHarbinger of Hatred"
+    "tip": "Shrouded Gift\nMythic Unique Pants\nDexterity\nMovement Speed\nMaximum Life\nResistance to All Elements\nMaximum Life\nWhenever you gain Stealth, you also gain Concealment. Gain [39%] Damage Reduction while Stealthed and for 8 seconds after breaking it.\nRogue\nDropped By:\nHarbinger of Hatred"
    },
    "affixes": [
     "dexterity",
@@ -161,7 +161,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/beastfall_boots.png",
-    "tip": "Beastfall Boots\nMythic Unique Boots\nDexterity\nMaximum Resource\nMaximum Life\nMaximum Evade Charge\nEvade Cooldown Reduction\nWhen you Cast a non-Channeled Ultimate Skill, it Consumes all of your Energy and deals x [0.98%] increased damage per Energy Consumed.\n\nUsing a Cooldown restores 25 Energy.\nRogue\nDropped By:\nAndariel"
+    "tip": "Beastfall Boots\nMythic Unique Boots\nDexterity\nMaximum Resource\nMaximum Life\nMovement Speed\nMovement Speed\nWhen you Cast a non-Channeled Ultimate Skill, it Consumes all of your Energy and deals x [0.98%] increased damage per Energy Consumed.\n\nUsing a Cooldown restores 25 Energy.\nRogue\nDropped By:\nAndariel"
    },
    "affixes": [
     "dexterity",
@@ -192,7 +192,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Frozen Memories\nRogue\nCold damage deals x [30 - 45%] increased damage to Chilled enemies, this bonus is tripled against Frozen enemies.\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nDexterity\nMaximum Life\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Frozen Memories\nRogue\nCold damage deals x [30 - 45%] increased damage to Chilled enemies, this bonus is tripled against Frozen enemies.\nDexterity\nMaximum Life\nCritical Strike Damage Multiplier\nCold Damage Multiplier\nCritical Strike Chance\nLegacy of the Sightless\n: Ranks to Ultimate Skills\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
@@ -230,7 +230,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of the Mother\nSoul Splinter\nJewelry:4375 Physical Resistance\nYou are Unhindered. Touching enemies makes them Vulnerable for 10 seconds. After touching 250 enemies, you are Stunned for 4 seconds."
+    "tip": "Ferocious Aspect\nCodex • Rogue\nYour Maximum Ferocity stacks are increased by [4 - 6].\nAll Skills\nCritical Strike Chance\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCooldown Reduction\nEarthstriker's Aspect\n+1 Set count to \nLegacy of the Sightless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "ranksAll",
@@ -267,7 +267,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/resource.png",
-    "tip": "Splinter of the Black Soulstone\nSoul Splinter\nJewelry:50 All Stats\nYour kills absorbs a soul for 10 seconds. Each soul increases your damage by x2.5%, but increases your damage taken by 1%. This effect can stack up to 200 times, but does not refresh."
+    "tip": "Aspect of Aftermath\nCodex • Rogue\nCasting an Ultimate Skill generates [5 - 8] Energy per Skill Rank it has.\nVulnerable Damage Multiplier\nResource Generation\nCritical Strike Damage Multiplier\nCritical Strike Chance\nCooldown Reduction\n+1 Set count to \nNilfur's Narrow Eye\nRing, Amulet (+50%)"
    },
    "affixes": [
     "vulnDamage",
@@ -303,7 +303,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of Sin\nSoul Splinter\nJewelry:4375 Lightning Resistance\nYou gain +50% Maximum Health, but your Maximum Primary Resource is reduced by 30%."
+    "tip": "Aspect of the Expectant\nCodex • Every Class\nBasic Skills grant x [6 - 8%] increased damage for 4 seconds, stacking up to 10 times.\nResource Generation\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Chance\nCooldown Reduction\n+1 Set count to \nNilfur's Narrow Eye\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "resourceGen",
@@ -339,7 +339,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/etna's_lost_dagger.png",
-    "tip": "Etna's Lost Dagger\nUnique 1h Dagger\nDexterity\nRanks to Imbuements Skills\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nDeal 2 different types of Non-Physical damage increases the Potency of your Imbuement Skills by x [45 - 60%] and Non-Physical damage by x [45 - 60%] for 8 seconds.\n\nBasic Skills are now Imbueable.\nRogue\nDropped By:\nHarbinger of Hatred"
+    "tip": "Etna's Lost Dagger\nMythic Unique 1h Dagger\nWeapon Damage\nRanks to Imbuements Skills\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nDeal 2 different types of Non-Physical damage increases the Potency of your Imbuement Skills by x [78%] and Non-Physical damage by x [78%] for 8 seconds.\n\nBasic Skills are now Imbueable.\nRogue\nDropped By:\nHarbinger of Hatred"
    },
    "affixes": [
     "critDamage",
@@ -375,7 +375,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Imitated Imbuement\nRogue\nYour Shadow Clones and Shades also mimic the Imbuements applied to your Skills.\n\nCasting an Imbuement Skill increases your Non-physical damage by x [40 - 60%] for 9 seconds.\nDexterity\nMaximum Life\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Imitated Imbuement\nRogue\nYour Shadow Clones and Shades also mimic the Imbuements applied to your Skills.\n\nCasting an Imbuement Skill increases your Non-physical damage by x [40 - 60%] for 9 seconds.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nImbuement Potency\n+1 Set count to \nSpellbound Steel\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
@@ -424,7 +424,7 @@
   {
    "name": "Que",
    "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
-   "tip": "Que\nRare Rune of Invocation\nRequires: 300 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Druid's Earthen Bulwark, granting yourself a Barrier."
+   "tip": "Que\nRare Rune of Invocation\nRequires: 500 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Druid's Earthen Bulwark, granting yourself a Barrier."
   }
  ],
  "talisman": {
@@ -491,7 +491,7 @@
    {
     "name": "Rain of Arrows",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/rain_of_arrows.png",
-    "tip": "Rain of Arrows\nRank 15\nUltimate\nImbueable\nMarksman\nCooldown: 50 seconds\nLucky Hit: 12%\nArrows rain down over a large area dealing [1148%] damage and Immobilizing enemies hit for 3 seconds.\nModifiers\nRain of Arrows deals x20% increased damage and has a 25% chance to deal double damage.\nRain of Arrows' damage is increased by x10% for every stack of Ferocity you have when Casting Rain of Arrows.\nRain of Arrows also unleashes 5 Arrow Storms that target Nearby enemies, each dealing [230%] damage.\nPhysical Damage\nRequires a Ranged weapon"
+    "tip": "Rain of Arrows\nRank 15\nUltimate\nImbueable\nMarksman\nCooldown: 50 seconds\nLucky Hit: 12%\nArrows rain down over a large area dealing [1148%] damage and Immobilizing enemies hit for 3 seconds.\nModifiers\nRain of Arrows' Cooldown is reduced by 10 seconds.\nRain of Arrows' damage is increased by x4% for every stack of Ferocity you have when Casting Rain of Arrows.\nRain of Arrows now comes in from the sides in shorter waves and no longer Immobilizes, but instead deals [1607%] damage, Knocks Back enemies towards the center, and makes them Vulnerable for 4 seconds.\nPhysical Damage\nRequires a Ranged weapon"
    },
    {
     "name": "Puncture",
@@ -501,22 +501,22 @@
    {
     "name": "Concealment",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/concealment.png",
-    "tip": "Concealment\nRank 6\nSubterfuge\nCooldown: 16 seconds\nVanish from sight, gaining an advanced form of Stealth for 5 seconds that will not be removed by taking damage.\nConcealment also makes you Unstoppable, grants + [36%] Movement Speed, and Unhindered for its duration.\nUsing an attack Skill during Concealment will break Concealment.\nModifiers\nEntering Concealment Fortifies you for [23.8%] of your Maximum Life over 5 seconds. Breaking Concealment Knocks Down Close enemies for 2 seconds."
+    "tip": "Concealment\nRank 8\nSubterfuge\nCooldown: 16 seconds\nVanish from sight, gaining an advanced form of Stealth for 5 seconds that will not be removed by taking damage.\nConcealment also makes you Unstoppable, grants + [38%] Movement Speed, and Unhindered for its duration.\nUsing an attack Skill during Concealment will break Concealment.\nModifiers\nCasting Concealment grants 4 stacks of Overpower. After breaking Concealment, you gain + [12.5%] increased Critical Strike Chance for the next 6 seconds."
    },
    {
     "name": "Dark Shroud",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dark_shroud.png",
-    "tip": "Dark Shroud\nRank 15\nSubterfuge\nCooldown: 20 seconds\nSurround yourself with up to 5 protective shadows. Gain + [13.6%] Resistance to All per active shadow. If you have the maximum amount of shadows, direct damage is reduced by 20%. Each time you take direct damage, a shadow is consumed.\nModifiers\nEach active Dark Shroud shadow grants you x5% Movement Speed.\nDark Shroud shadows have a 15% chance to not be consumed.\nCasting Dark Shroud increases your Dodge Chance by 50% for 2 seconds. While you have at least 1 active shadow from Dark Shroud, gain [15.9%] Dodge Chance."
+    "tip": "Dark Shroud\nRank 1\nSubterfuge\nCooldown: 20 seconds\nSurround yourself with up to 5 protective shadows. Gain + [8%] Resistance to All per active shadow. If you have the maximum amount of shadows, direct damage is reduced by 20%. Each time you take direct damage, a shadow is consumed.\nModifiers\nEach active Dark Shroud shadow grants you x5% Movement Speed.\nDark Shroud shadows have a 15% chance to not be consumed.\nDark Shroud no longer grants Resistance to All Elements, but instead grants you x [15%] increased Energy Regeneration per shadow."
    },
    {
     "name": "Cold Imbuement",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/cold_imbuement.png",
-    "tip": "Cold Imbuement\nRank 15\nImbuement\nCooldown: 20 seconds\nLucky Hit: 33%\nImbue your weapons with frigid energies for 6 seconds. While Imbued, your Imbueable Skills deal Cold damage, Chill enemies for [103%] per hit, and Weaken enemies for 4 seconds.\nModifiers\nCold Imbued Skills grant 4 Energy when hitting an enemy for the first time.\nWhen Cold Imbuement Chills an enemy, you have a 25% chance to gain 1 stack of Resolve.\nCold Imbued Skills cause enemies to become Vulnerable for 4 seconds. Cold Imbuement's Duration is increased by x [128%]."
+    "tip": "Cold Imbuement\nRank 15\nImbuement\nCooldown: 20 seconds\nLucky Hit: 33%\nImbue your weapons with frigid energies for 6 seconds. While Imbued, your Imbueable Skills deal Cold damage, Chill enemies for [103%] per hit, and Weaken enemies for 4 seconds.\nModifiers\nWhen Cold Imbuement Chills an enemy, Cold Imbuement's Cooldown is reduced by 0.5 seconds.\nWhen Cold Imbuement Chills an enemy, you have a 25% chance to gain 1 stack of Resolve.\nLucky Hit: Cold Imbued Skills have up to a 50% chance to encase you in a Barrier for [7.6%] of your Maximum Life, up to [76%] , for 6 seconds. This Barrier reduces your Energy costs by 20%."
    },
    {
     "name": "Shadow Step",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/shadow_step.png",
-    "tip": "Shadow Step\nRank 1\nAgility\nImbueable\nCutthroat\nMobility\nCooldown: 9 seconds\nLucky Hit: 100%\nQuickly move through the shadows to stab your victim from behind for [80%] damage and Execute them. Gain 15% increased Movement Speed for 4 seconds afterwards.\nModifiers\nCasting Shadow Step reduces its Cooldown by 3 seconds.\nCasting Shadow Step grants Unstoppable for 2 seconds.\nShadow Step no longer requires a target, and it leaves a decoy at your starting location that Taunts Nearby enemies and explodes after 2 seconds, dealing [72%] Shadow damage.\n\nShadow Step's Cooldown is increased to 12 seconds.\nPhysical Damage\nRequires Dual Wielded weapons"
+    "tip": "Shadow Step\nRank 3\nAgility\nImbueable\nCutthroat\nMobility\nCooldown: 9 seconds\nLucky Hit: 100%\nQuickly move through the shadows to stab your victim from behind for [96%] damage and Execute them. Gain 15% increased Movement Speed for 4 seconds afterwards.\nModifiers\nCasting Shadow Step reduces its Cooldown by 3 seconds.\nCasting Shadow Step grants Unstoppable for 2 seconds.\nPhysical Damage\nRequires Dual Wielded weapons"
    },
    {
     "name": "Preparation",

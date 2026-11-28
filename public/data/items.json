@@ -43,7 +43,7 @@
    "kind": "mythic",
    "type": "Ring",
    "slot": "ring",
-   "tip": "",
+   "tip": "Argent Veil\nMythic Unique Ring\nStrength\nRanks to Core Skills\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCooldown Reduction\nArbiter's Evade triggers a random equipped non-Channeled Core Skill for every 2 meters traveled.\n\nCore Skills deal x [19.5%] increased damage during Arbiter's Evade and for 4 seconds after.\nPaladin\nDropped By:\nAndariel",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/argent_veil.png",
    "classes": [
     "Paladin"
@@ -53,9 +53,9 @@
    "name": "Arioc's Needle",
    "rarity": "mythic",
    "kind": "mythic",
-   "type": "Weapon",
+   "type": "Polearm",
    "slot": "weapon",
-   "tip": "",
+   "tip": "Arioc's Needle\nMythic Unique Polearm\nAttack Speed\nDamage Over Time Multiplier\nWeapon Damage\nStrength\nDamage Over Time\nPhysical Damage\nGain x [65%] Deadly Strike Chance. Your Deadly Strikes deal x [130%] increased damage.",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/arioc's_needle.png",
    "classes": [
     "Barbarian"
@@ -79,7 +79,7 @@
    "kind": "mythic",
    "type": "1h Dagger",
    "slot": "weapon",
-   "tip": "Asheara's Khanjar\nMythic Unique 1h Dagger\nWeapon Damage\nMaximum Life\nCritical Strike Damage Multiplier\nDexterity\nCritical Strike Chance\nHits with this weapon increase your Attack Speed by + [6.5%] and damage by x [21.71%] for 4 seconds, up to + [19.5%] and x [65%] respectively.\nRogue\nDropped By:\nAstaroth",
+   "tip": "Asheara's Khanjar\nMythic Unique 1h Dagger\nWeapon Damage\nMaximum Life\nDexterity\nDamage Over Time Multiplier\nImbuement Potency\nHits with this weapon increase your Attack Speed by + [6.5%] and damage by x [21.71%] for 4 seconds, up to + [19.5%] and x [65%] respectively.\nRogue\nDropped By:\nAstaroth",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/asheara's_khanjar.png",
    "classes": [
     "Rogue"
@@ -127,9 +127,10 @@
    "kind": "unique",
    "type": "Amulet",
    "slot": "amulet",
-   "tip": "",
+   "tip": "Banished Lord's Talisman\nUnique Amulet\nPrimary Core Stat\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nExploiter's Aspect\nAfter you spend 275 of your Primary Resource, gain 4 stacks of Overpower. Consuming Overpower increases your Critical Strike damage by x [80 - 100%] for 8 seconds.\nDropped By:\nAll Bosses",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/banished_lord's_talisman.png",
    "classes": [
+    "Druid",
     "Necromancer",
     "Rogue"
    ]
@@ -152,7 +153,7 @@
    "kind": "mythic",
    "type": "Boots",
    "slot": "boots",
-   "tip": "Beastfall Boots\nMythic Unique Boots\nDexterity\nMaximum Resource\nMaximum Life\nMaximum Evade Charge\nEvade Cooldown Reduction\nWhen you Cast a non-Channeled Ultimate Skill, it Consumes all of your Energy and deals x [0.98%] increased damage per Energy Consumed.\n\nUsing a Cooldown restores 25 Energy.\nRogue\nDropped By:\nAndariel",
+   "tip": "Beastfall Boots\nMythic Unique Boots\nDexterity\nMaximum Resource\nMaximum Life\nMovement Speed\nMovement Speed\nWhen you Cast a non-Channeled Ultimate Skill, it Consumes all of your Energy and deals x [0.98%] increased damage per Energy Consumed.\n\nUsing a Cooldown restores 25 Energy.\nRogue\nDropped By:\nAndariel",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/beastfall_boots.png",
    "classes": [
     "Rogue"
@@ -188,7 +189,7 @@
    "kind": "mythic",
    "type": "Amulet",
    "slot": "amulet",
-   "tip": "",
+   "tip": "Blood-Mad Idol\nMythic Unique Amulet\nPrimary Core Stat\nVulnerable Damage Multiplier\nAll Skills\nCritical Strike Damage Multiplier\nMaximum Resolve Stacks\nUndying Aspect\nYou are always Berserking but take x200% increased damage as Burning over 8 seconds. While Burning, Berserking grants an additional x [195%] increased damage.\nDropped By:\nAll Bosses",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/blood-mad_idol.png",
    "classes": [
     "Necromancer",
@@ -275,7 +276,7 @@
    "kind": "mythic",
    "type": "Helm",
    "slot": "helm",
-   "tip": "",
+   "tip": "Cowl of the Nameless\nMythic Unique Helm\nDexterity\nRanks to Imbuements Skills\nMaximum Life\nCooldown Reduction\nMaximum Life\nLucky Hit: Imbued Skills have up to a 40% chance to trigger a large explosion, dealing 75% of the damage dealt and applying the Imbuement effect to each enemy it hits with x [195%] Potency.\nRogue\nDropped By:\nButcher",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/cowl_of_the_nameless.png",
    "classes": [
     "Rogue"
@@ -314,7 +315,7 @@
    "kind": "mythic",
    "type": "Gloves",
    "slot": "gloves",
-   "tip": "Dark Howl\nUnique Gloves\nWillpower\nAll Damage Multiplier\nVulnerable Damage Multiplier\nDamage Over Time Multiplier\nDamage Over Time\nDebilitating Roar is now a Werewolf Skill. In addition, Debilitating Roar increases your damage by x [60 - 80%] while in Werewolf form for the duration.\nDruid\nDropped By:\nUrivar",
+   "tip": "Dark Howl\nMythic Unique Gloves\nPhysical Damage Multiplier\nCritical Strike Chance\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Damage\nDebilitating Roar is now a Werewolf Skill. In addition, Debilitating Roar increases your damage by x [104%] while in Werewolf form for the duration.\nDruid\nDropped By:\nUrivar",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/dark_howl.png",
    "classes": [
     "Druid"
@@ -326,7 +327,7 @@
    "kind": "mythic",
    "type": "Gloves",
    "slot": "gloves",
-   "tip": "Dawnfire\nMythic Unique Gloves\nStrength\nAll Damage Multiplier\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nHoly Light Aura Potency\nHoly Light's passive now deals [X] Fire Damage every second in a small area around you. Each time an enemies dies within this aura, it increases its damage by +15% and burn area by +10% for 20 seconds, up to 10 times.\n\nActivating Holy Light Aura refreshes this duration.\nPaladin\nDropped By:\nAndariel",
+   "tip": "Dawnfire\nMythic Unique Gloves\nStrength\nHoly Damage Multiplier\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nHoly Light Aura Potency\nHoly Light's passive now deals [X] Fire Damage every second in a small area around you. Each time an enemies dies within this aura, it increases its damage by +15% and burn area by +10% for 20 seconds, up to 10 times.\n\nActivating Holy Light Aura refreshes this duration.\nPaladin\nDropped By:\nAndariel",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/dawnfire.png",
    "classes": [
     "Paladin"
@@ -374,7 +375,7 @@
    "kind": "unique",
    "type": "Amulet",
    "slot": "amulet",
-   "tip": "",
+   "tip": "Dolmen Stone\nUnique Amulet\nWillpower\nRanks to Boulder\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nOvercharged Aspect\nBoulder is now a Core Skill that costs 60 Spirit. It deals x [146 - 175%] increased damage and explodes when it expires.\nDruid\nDropped By:\nUrivar",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/dolmen_stone.png",
    "classes": [
     "Druid"
@@ -477,7 +478,7 @@
    "kind": "mythic",
    "type": "Boots",
    "slot": "boots",
-   "tip": "Esu's Heirloom\nMythic Unique Boots\nIntelligence\nMovement Speed\nMaximum Life\nMana Regeneration\nMovement Speed\nYour Critical Strike Chance is increased by [52%] of your Movement Speed bonus.\nSorcerer\nDropped By:\nAstaroth",
+   "tip": "Esu's Heirloom\nMythic Unique Boots\nIntelligence\nMovement Speed\nMaximum Life\nBall Lightning\nMovement Speed\nYour Critical Strike Chance is increased by [52%] of your Movement Speed bonus.\nSorcerer\nDropped By:\nAstaroth",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/esu's_heirloom.png",
    "classes": [
     "Sorcerer"
@@ -489,7 +490,7 @@
    "kind": "mythic",
    "type": "1h Dagger",
    "slot": "weapon",
-   "tip": "Etna's Lost Dagger\nUnique 1h Dagger\nDexterity\nRanks to Imbuements Skills\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nDeal 2 different types of Non-Physical damage increases the Potency of your Imbuement Skills by x [45 - 60%] and Non-Physical damage by x [45 - 60%] for 8 seconds.\n\nBasic Skills are now Imbueable.\nRogue\nDropped By:\nHarbinger of Hatred",
+   "tip": "Etna's Lost Dagger\nMythic Unique 1h Dagger\nWeapon Damage\nRanks to Imbuements Skills\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nDeal 2 different types of Non-Physical damage increases the Potency of your Imbuement Skills by x [78%] and Non-Physical damage by x [78%] for 8 seconds.\n\nBasic Skills are now Imbueable.\nRogue\nDropped By:\nHarbinger of Hatred",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/etna's_lost_dagger.png",
    "classes": [
     "Rogue"
@@ -525,7 +526,7 @@
    "kind": "mythic",
    "type": "Gloves",
    "slot": "gloves",
-   "tip": "Fist of the Iron Rose\nUnique Gloves\nDexterity\nAll Damage Multiplier\nVulnerable Damage Multiplier\nDexterity\nImbuement Potency\nDamage a Close enemy with Marksman or Cutthroat Skills each grant a +15% Attack Speed bonus for 8 seconds.\n\nWhile both Attack Speed bonuses are active, you deal x [45 - 60%] increased damage to Close enemies.\nRogue\nDropped By:\nButcher",
+   "tip": "Fist of the Iron Rose\nMythic Unique Gloves\nDexterity\nAll Damage Multiplier\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nImbuement Potency\nDamage a Close enemy with Marksman or Cutthroat Skills each grant a +15% Attack Speed bonus for 8 seconds.\n\nWhile both Attack Speed bonuses are active, you deal x [78%] increased damage to Close enemies.\nRogue\nDropped By:\nButcher",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fist_of_the_iron_rose.png",
    "classes": [
     "Rogue"
@@ -537,7 +538,7 @@
    "kind": "mythic",
    "type": "Gloves",
    "slot": "gloves",
-   "tip": "Fists of Fate\nMythic Unique Gloves\nPrimary Core Stat\nVulnerable Damage Multiplier\nDamage Over Time Multiplier\nCooldown Reduction\nDamage Over Time\nYour attacks randomly deal 1% to [390%] of their normal damage.\nDropped By:\nAll Bosses",
+   "tip": "Fists of Fate\nUnique Gloves\nPrimary Core Stat\nAll Damage Multiplier\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nDamage Per Overpower Stack\nYour attacks randomly deal 1% to [250 - 300%] of their normal damage.\nDropped By:\nAll Bosses",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fists_of_fate.png",
    "classes": [
     "Barbarian",
@@ -554,7 +555,7 @@
    "kind": "mythic",
    "type": "Wand",
    "slot": "weapon",
-   "tip": "Flamescar\nUnique Wand\nWeapon Damage\nRanks to Incinerate\nDamage Over Time Multiplier\nAll Damage Multiplier\nDamage Over Time\nIncinerate gains one final charge, irradiating the area around youj and increasing damage dealt by x [200 - 300%] but costing an additional 50 Mana per second.\nSorcerer\nDropped By:\nUrivar",
+   "tip": "Flamescar\nMythic Unique Wand\nWeapon Damage\nRanks to Incinerate\nCritical Strike Damage Multiplier\nIntelligence\nCritical Strike Chance\nIncinerate deals x [130%] increased damage. While at maximum Intensity, Incinerate's damage is dealt to surrounding enemies.\nSorcerer\nDropped By:\nUrivar",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/flamescar.png",
    "classes": [
     "Sorcerer"
@@ -578,7 +579,7 @@
    "kind": "mythic",
    "type": "Chest Armor",
    "slot": "chest",
-   "tip": "Fleshwrit Carapace\nUnique Chest Armor\nWillpower\nArmor\nMaximum Life\nResistance to All Elements\nMaximum Life\nSigil Skills deal x [70 - 90%] increased damage. Active Sigils gain 1 kill every second and unused kills are saved when they expire.\nWarlock\nDropped By:\nLord Zir",
+   "tip": "Fleshwrit Carapace\nMythic Unique Chest Armor\nWillpower\nArmor\nSigil Skills deal x [117%] increased damage. Active Sigils gain 1 kill every second and unused kills are saved when they expire.\nWarlock\nDropped By:\nLord Zir",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fleshwrit_carapace.png",
    "classes": [
     "Warlock"
@@ -674,7 +675,7 @@
    "kind": "mythic",
    "type": "Gloves",
    "slot": "gloves",
-   "tip": "Gladiator's Triumph\nUnique Gloves\nDexterity\nCritical Strike Chance\nCritical Strike Damage Multiplier\nCooldown Reduction\nCritical Strike Damage\nThe first direct damage you deal to an enemy is a guaranteed Critical Strike. When a Marksman Skill first Critically Strikes, it gains x [90 - 120%] increased damage, and you gain 1 Overpower. This can stack up to 4 over your Maximum Overpower.\nRogue\nDropped By:\nAstaroth",
+   "tip": "Gladiator's Triumph\nMythic Unique Gloves\nVulnerable Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage Multiplier\nCooldown Reduction\nCritical Strike Damage\nThe first direct damage you deal to an enemy is a guaranteed Critical Strike. When a Marksman Skill first Critically Strikes, it gains x [156%] increased damage, and you gain 1 Overpower. This can stack up to 4 over your Maximum Overpower.\nRogue\nDropped By:\nAstaroth",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/gladiator's_triumph.png",
    "classes": [
     "Rogue"
@@ -701,7 +702,7 @@
    "kind": "unique",
    "type": "Gloves",
    "slot": "gloves",
-   "tip": "Gohr's Devastating Grips\nUnique Gloves\nCritical Strike Chance\nRanks to Whirlwind\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nWhirlwind deals x [75 - 90%] increased damage and pulls enemies to you every 2 seconds.\nBarbarian\nDropped By:\nGrigoire",
+   "tip": "Gohr's Devastating Grips\nUnique Gloves\nStrength\nRanks to Whirlwind\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nWhirlwind deals x [75 - 90%] increased damage and pulls enemies to you every 2 seconds.\nBarbarian\nDropped By:\nGrigoire",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/gohr's_devastating_grips.png",
    "classes": [
     "Barbarian"
@@ -751,7 +752,7 @@
    "kind": "mythic",
    "type": "Gloves",
    "slot": "gloves",
-   "tip": "Hands of the Worldbreaker\nMythic Unique Gloves\nFire Damage Multiplier\nAttack Speed\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nDamage Per Overpower Stack\nApocalypse deals up to x [455%] increased damage when cast in Sigil of Chaos based on the number of kills the Sigil has stored. \n\nApocalypse is now also a Sigil Skill.\nWarlock\nDropped By:\nGrigoire",
+   "tip": "Hands of the Worldbreaker\nMythic Unique Gloves\nWillpower\nAttack Speed\nApocalypse deals up to x [390%] increased damage when you cast it inside of Sigil of Chaos based on the number of kills the Sigil has stored. \n\nApocalypse is now also a Sigil Skill.\nWarlock\nDropped By:\nGrigoire",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/hands_of_the_worldbreaker.png",
    "classes": [
     "Warlock"
@@ -776,7 +777,7 @@
    "kind": "mythic",
    "type": "Helm",
    "slot": "helm",
-   "tip": "Harmony of Ebewaka\nMythic Unique Helm\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Resolve Stacks\nAccording to your secondary Spirit Hall choice, your Skills are all additionally Jaguar, Eagle, Gorilla, or Centipede Skills.\n\nYour Skills deal x [39%] increased damage per Spirit type they have.\nSpiritborn\nDropped By:\nBartuc",
+   "tip": "Harmony of Ebewaka\nMythic Unique Helm\nDexterity\nMaximum Life\nMaximum Resource\nResource Generation\nMaximum Life\nAccording to your secondary Spirit Hall choice, your Skills are all additionally Jaguar, Eagle, Gorilla, or Centipede Skills.\n\nYour Skills deal x [32.5%] increased damage per Spirit type they have.\nSpiritborn\nDropped By:\nBartuc",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/harmony_of_ebewaka.png",
    "classes": [
     "Spiritborn"
@@ -841,7 +842,7 @@
    "kind": "mythic",
    "type": "1h Mace",
    "slot": "weapon",
-   "tip": "Herald's Morningstar\nUnique 1h Mace\nWeapon Damage\nRanks to Blessed Hammer\nCritical Strike Damage Multiplier\nAll Damage Multipler\nCritical Strike Chance\nBlessed Hammer deals x [80 - 100%] increased damage.\n\nLucky Hit: Up to a 20% chance to spawn a base Blessed Hammer on the target hit.\nPaladin\nDropped By:\nUrivar",
+   "tip": "Herald's Morningstar\nMythic Unique 1h Mace\nWeapon Damage\nRanks to Blessed Hammer\nCritical Strike Damage Multiplier\nAll Damage Multipler\nCritical Strike Chance\nBlessed Hammer deals x [130%] increased damage.\n\nLucky Hit: Up to a 20% chance to spawn a base Blessed Hammer on the target hit.\nPaladin\nDropped By:\nUrivar",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/herald's_morningstar.png",
    "classes": [
     "Paladin"
@@ -853,7 +854,7 @@
    "kind": "mythic",
    "type": "Gloves",
    "slot": "gloves",
-   "tip": "Hesha e Kesungi\nUnique Gloves\nDexterity\nRanks to Gorilla Skills\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nThe Protector can be invoked at range and Pulls inward with its smashes. Enemies in its area take x [50 - 60%] increased damage from your Gorilla Skills, doubled while they are Knocked Down or a Boss.\nSpiritborn\nDropped By:\nButcher",
+   "tip": "Hesha e Kesungi\nMythic Unique Gloves\nDexterity\nRanks to Gorilla Skills\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Damage\nThe Protector can be invoked at range and Pulls inward with its smashes. Enemies in its area take x [78%] increased damage from your Gorilla Skills, doubled while they are Knocked Down or a Boss.\nSpiritborn\nDropped By:\nButcher",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/hesha_e_kesungi.png",
    "classes": [
     "Spiritborn"
@@ -889,7 +890,7 @@
    "kind": "mythic",
    "type": "Totem",
    "slot": "offhand",
-   "tip": "Ifeh's Dire Totem\nUnique Totem\nWeapon Damage\nPoison Damage Multiplier\nDamage Over Time Multiplier\nCooldown Reduction\nAttack Speed\nGrizzly Rage is now a Werewolf Skill and Shapeshifts you into a Dire Werewolf. Dire Werewolves gain x [100 - 125%] Critical Strike Damage, x [100 - 125%] bonus Poisoning damage and Spirit Cost Reduction instead of Armor. In addition, kills Heal you for 5% of your Maximum Life.\nDruid\nDropped By:\nHarbinger of Hatred",
+   "tip": "Ifeh's Dire Totem\nMythic Unique Totem\nWillpower\nAll Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage Multiplier\nCritical Strike Chance\nGrizzly Rage is now a Werewolf Skill and Shapeshifts you into a Dire Werewolf. Dire Werewolves gain x [162.5%] Critical Strike Damage, x [162.5%] bonus Poisoning damage and Spirit Cost Reduction instead of Armor. In addition, kills Heal you for 5% of your Maximum Life.\nDruid\nDropped By:\nHarbinger of Hatred",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/ifeh's_dire_totem.png",
    "classes": [
     "Druid"
@@ -966,7 +967,7 @@
    "kind": "mythic",
    "type": "Chest Armor",
    "slot": "chest",
-   "tip": "Jacinth Shell\nMythic Unique Chest Armor\nDexterity\nVigor per Second\nMaximum Life\nArmor\nMaximum Life\nEach of your active Cooldowns grants x [9.1%] Damage Reduction, and each second, they drain 10% of your Maximum Vigor from you to reduce their durations by 1.5 seconds.\nSpiritborn\nDropped By:\nAndariel",
+   "tip": "Jacinth Shell\nMythic Unique Chest Armor\nDexterity\nVigor per Second\nMaximum Life\nArmor\nMaximum Life\nEach of your active Cooldowns grants x [11.7%] Damage Reduction, and each second, they drain 10% of your Maximum Vigor from you to reduce their durations by 1.5 seconds.\nSpiritborn\nDropped By:\nAndariel",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/jacinth_shell.png",
    "classes": [
     "Spiritborn"
@@ -1094,7 +1095,7 @@
    "kind": "mythic",
    "type": "Amulet",
    "slot": "amulet",
-   "tip": "",
+   "tip": "Malefic Crescent\nMythic Unique Amulet\nWillpower\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nPhysical Resistance\nCritical Strike Damage\nExploiter's Aspect\nBlood Howl is automatically cast when you Shapeshift into a Werewolf and every 4 seconds while in Werewolf form. In addition, you gain x [78%] bonus damage for 4 seconds whenever Blood Howl is triggered.\nDruid\nDropped By:\nBeast in Ice",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/malefic_crescent.png",
    "classes": [
     "Druid"
@@ -1130,7 +1131,7 @@
    "kind": "mythic",
    "type": "Amulet",
    "slot": "amulet",
-   "tip": "Melted Heart of Selig\nMythic Unique Amulet\nMaximum Resource\n25% Resource Generation\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nResource Generation\nEarthstriker's Aspect\nDamage is dealt to your Primary Resource before Life and damage taken this way is drastically reduced.\n\nYour Primary Resource is increased by [58 - 77%] but Maximum Life is reduced by 75%.",
+   "tip": "Melted Heart of Selig\nMythic Unique Amulet\nStrength\n25% Resource Generation\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nAspect of Anger Management\n+1 Set count to \nBerserker's Crucible\nDamage is dealt to your Primary Resource before Life and damage taken this way is drastically reduced.\n\nYour Primary Resource is increased by [58 - 77%] but Maximum Life is reduced by 75%.",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/melted_heart_of_selig.png",
    "classes": [
     "Barbarian",
@@ -1292,7 +1293,7 @@
    "kind": "mythic",
    "type": "Chest Armor",
    "slot": "chest",
-   "tip": "Rage of Harrogath\nMythic Unique Chest Armor\nStrength\nDamage Over Time Multiplier\nFury Regeneration\nMaximum Resource\nMaximum Life\nInflicting Damage Over Time on an enemy has up to a [78%] chance to reduce the Cooldowns of your Skills by 0.5 seconds.\nBarbarian\nDropped By:\nDuriel",
+   "tip": "Rage of Harrogath\nMythic Unique Chest Armor\nStrength\nDamage Over Time Multiplier\nMaximum Life\nMaximum Resource\nMaximum Life\nInflicting Damage Over Time on an enemy has up to a [78%] chance to reduce the Cooldowns of your Skills by 0.5 seconds.\nBarbarian\nDropped By:\nDuriel",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/rage_of_harrogath.png",
    "classes": [
     "Barbarian"
@@ -1340,7 +1341,7 @@
    "kind": "mythic",
    "type": "1h Sword",
    "slot": "weapon",
-   "tip": "Ramaladni's Magnum Opus\nMythic Unique 1h Sword\nAll Damage Multiplier\nMaximum Resource\nStrength\nMaximum Life\nDamage Over Time\nFire Damage\nSkills deal x [0.65%] increased damage per point of Fury you have, but 10% Maximum Fury Drains per second.\nBarbarian\nDropped By:\nButcher",
+   "tip": "Ramaladni's Magnum Opus\nMythic Unique 1h Sword\nStrength\nMaximum Resource\nWeapon Damage\nCritical Strike Damage Multiplier\nDamage Over Time\nSkills deal x [0.65%] increased damage per point of Fury you have, but 10% Maximum Fury Drains per second.\nBarbarian\nDropped By:\nButcher",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/ramaladni's_magnum_opus.png",
    "classes": [
     "Barbarian"
@@ -1352,7 +1353,7 @@
    "kind": "mythic",
    "type": "Chest Armor",
    "slot": "chest",
-   "tip": "",
+   "tip": "Razorplate\nMythic Unique Chest Armor\nThorns (x4)\nFaith Regeneration\nResistance to All Elements\nMaximum Life\nThorns has a 30% chance to deal x [325%] increased damage.\nDropped By:\nAll Bosses, \nDuriel",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/razorplate.png",
    "classes": [
     "Paladin"
@@ -1364,7 +1365,7 @@
    "kind": "mythic",
    "type": "1h Sword",
    "slot": "weapon",
-   "tip": "Red Sermon\nMythic Unique 1h Sword\nWeapon Damage\nRanks to Zeal\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nCritical Strike Chance\nZeal deals x [156%] increased damage and gains the Death or Glory Variant for free.\nPaladin\nDropped By:\nButcher",
+   "tip": "Red Sermon\nMythic Unique 1h Sword\nStrength\nRanks to Zeal\nCritical Strike Damage Multiplier\nMaximum Life\nCritical Strike Chance\nZeal deals x [208%] increased damage and gains the Death or Glory Variant for free.\nPaladin\nDropped By:\nButcher",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/red_sermon.png",
    "classes": [
     "Paladin"
@@ -1455,7 +1456,7 @@
    "kind": "mythic",
    "type": "Quarterstaff",
    "slot": "weapon",
-   "tip": "Rod of Kepeleke\nMythic Unique Quarterstaff\nWeapon Damage\nRanks to Core Skills\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nCritical Strike Damage\nYour Core Skills are now additionally Basic Skills and free to cast.\n\nWhen cast at Maximum Vigor, your Core Skills Consume all Vigor to cast at their largest Size, and become guaranteed Critical Strikes, with x [1.56%] increased Critical Strike Damage for each point of Vigor spent this way.\nSpiritborn\nDropped By:\nAstaroth",
+   "tip": "Rod of Kepeleke\nMythic Unique Quarterstaff\nWeapon Damage\nRanks to Core Skills\nMaximum Life\nCritical Strike Damage Multiplier\nAttack Speed\nYour Core Skills are now additionally Basic Skills and free to cast.\n\nWhen cast at Maximum Vigor, your Core Skills Consume all Vigor to cast at their largest Size, and become guaranteed Critical Strikes, with x [1.56%] increased Critical Strike Damage for each point of Vigor spent this way.\nSpiritborn\nDropped By:\nAstaroth",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/rod_of_kepeleke.png",
    "classes": [
     "Spiritborn"
@@ -1539,7 +1540,7 @@
    "kind": "mythic",
    "type": "Gloves",
    "slot": "gloves",
-   "tip": "Sea Lord's Fine Gloves\nUnique Gloves\nDexterity\nAttack Speed\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nTraps Arm Faster\nCasting or Channeling a Cutthroat Skill grants a stack of Momentum, up to 10. Casting a Marksman Skill removes a stack of Momentum.\n\nFor each stack of Momentum, you gain:\n- [2.5 - 3%] Maximum Energy\n- x [2.5 - 3%] Energy Regeneration\n- x [5 - 6%] Increased Damage\nRogue\nDropped By:\nDuriel",
+   "tip": "Sea Lord's Fine Gloves\nMythic Unique Gloves\nDexterity\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nImbuement Potency\nCasting or Channeling a Cutthroat Skill grants a stack of Momentum, up to 10. Casting a Marksman Skill removes a stack of Momentum.\n\nFor each stack of Momentum, you gain:\n- [3.9%] Maximum Energy\n- x [3.9%] Energy Regeneration\n- x [7.8%] Increased Damage\nRogue\nDropped By:\nDuriel",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/sea_lord's_fine_gloves.png",
    "classes": [
     "Rogue"
@@ -1614,7 +1615,7 @@
    "kind": "mythic",
    "type": "Pants",
    "slot": "pants",
-   "tip": "Shrouded Gift\nUnique Pants\nDexterity\nMovement Speed\nMaximum Life\nResistance to All Elements\nMaximum Life\nWhenever you gain Stealth, you also gain Concealment. Gain [25 - 30%] Damage Reduction while Stealthed and for 8 seconds after breaking it.\nRogue\nDropped By:\nHarbinger of Hatred",
+   "tip": "Shrouded Gift\nMythic Unique Pants\nDexterity\nMovement Speed\nMaximum Life\nResistance to All Elements\nMaximum Life\nWhenever you gain Stealth, you also gain Concealment. Gain [39%] Damage Reduction while Stealthed and for 8 seconds after breaking it.\nRogue\nDropped By:\nHarbinger of Hatred",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/shrouded_gift.png",
    "classes": [
     "Rogue"
@@ -1849,10 +1850,10 @@
   {
    "name": "The Basilisk",
    "rarity": "mythic",
-   "kind": "mythic",
+   "kind": "unique",
    "type": "Staff",
    "slot": "weapon",
-   "tip": "The Basilisk\nMythic Unique Staff\nWeapon Damage\nCritical Strike Damage Multiplier\nMaximum Life\nWillpower\nCritical Strike Chance\nPetrified enemies have a + [130%] increased chance to be Critically Struck and take x [117%] increased damage. Additionally, Earth Skills Petrify Healthy enemies for 3 seconds.\nDruid\nDropped By:\nGrigoire",
+   "tip": "The Basilisk\nUnique Staff\nWeapon Damage\nCritical Strike Damage Multiplier\nMaximum Life\nWillpower\nAttack Speed\nPetrified enemies have a + [80 - 100%] increased chance to be Critically Struck and take x [60 - 90%] increased damage. Additionally, Earth Skills Petrify Healthy enemies for 3 seconds.\nDruid\nDropped By:\nGrigoire",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/the_basilisk.png",
    "classes": [
     "Druid"
@@ -1886,9 +1887,9 @@
    "name": "The Furnace",
    "rarity": "mythic",
    "kind": "mythic",
-   "type": "Weapon",
+   "type": "2h Mace",
    "slot": "weapon",
-   "tip": "",
+   "tip": "The Furnace\nMythic Unique 2h Mace\nFury On Kill\nStrength\nAll Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Chance\nYou deal x [260%] more damage to Elites.",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/the_furnace.png",
    "classes": [
     "Barbarian"
@@ -1912,7 +1913,7 @@
    "kind": "mythic",
    "type": "2h Sword",
    "slot": "weapon",
-   "tip": "The Grandfather\nMythic Unique 2h Sword\nIndestructible\nStrength\nCritcal Strike Chance\nCritical Strike Damage Multiplier\nMaximum Life\nAttack Speed\nPhysical Damage\nIncreases your Critical Strike Damage by x120%.",
+   "tip": "The Grandfather\nMythic Unique 2h Sword\nIndestructible\nStrength\nCritcal Strike Chance\nCritical Strike Damage Multiplier\nMaximum Life\nCritical Strike Chance\nPhysical Damage\nIncreases your Critical Strike Damage by x120%.",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/the_grandfather.png",
    "classes": [
     "Barbarian",
@@ -2021,7 +2022,7 @@
    "kind": "mythic",
    "type": "Pants",
    "slot": "pants",
-   "tip": "Tibault's Will\nMythic Unique Pants\nStrength\nArmor\nFury Regeneration\nResistance to All Elements\nArmor\nYou deal x [26%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses",
+   "tip": "Tibault's Will\nMythic Unique Pants\nStrength\nMaximum Life\nFury Regeneration\nResistance to All Elements\nMaximum Life\nYou deal x [26%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/tibault's_will.png",
    "classes": [
     "Barbarian",
@@ -2040,7 +2041,7 @@
    "kind": "mythic",
    "type": "Helm",
    "slot": "helm",
-   "tip": "Tuskhelm of Joritz the Mighty\nUnique Helm\nStrength\nCooldown Reduction\nMaximum Resource\nMaximum Life\nMaximum Life\nWhen you gain Berserking while already Berserk, you become more enraged granting x [40 - 50%] increased damage, 6 Fury per second, and 10% Cooldown Reduction.\nBarbarian\nDropped By:\nBartuc",
+   "tip": "Tuskhelm of Joritz the Mighty\nMythic Unique Helm\nStrength\nCooldown Reduction\nMaximum Resource\nMaximum Life\nMaximum Life\nWhen you gain Berserking while already Berserk, you become more enraged granting x [65%] increased damage, 6 Fury per second, and 10% Cooldown Reduction.\nBarbarian\nDropped By:\nBartuc",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/tuskhelm_of_joritz_the_mighty.png",
    "classes": [
     "Barbarian"
@@ -2052,7 +2053,7 @@
    "kind": "unique",
    "type": "Gloves",
    "slot": "gloves",
-   "tip": "Twin Strikes\nMythic Unique Gloves\nStrength\nRanks to Double Swing\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nDouble Swing's initial sweep deals x [78%] increased damage and applies Vulnerable. Subsequent swings deals x [156%] increased damage and grants Berserking for 3 seconds.\nBarbarian\nDropped By:\nLord Zir",
+   "tip": "Twin Strikes\nUnique Gloves\nCritical Strike Chance\nRanks to Double Swing\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nDouble Swing's initial sweep deals x [45 - 60%] increased damage and applies Vulnerable. Subsequent swings deals x [90 - 120%] increased damage and grants Berserking for 3 seconds.\nBarbarian\nDropped By:\nLord Zir",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/twin_strikes.png",
    "classes": [
     "Barbarian"
@@ -2101,7 +2102,7 @@
    "kind": "mythic",
    "type": "Shield",
    "slot": "offhand",
-   "tip": "Ward of the White Dove\nMythic Unique Shield\n20% Block Chance\n100% Main Hand Weapon Damage\nStrength\nRanks to Blessed Hammer\nDamage Reduction\nCooldown Reduction\nMaximum Resolve Stacks\nBlessed Shield deals x [128.7%] increased damage. Casting another Skill makes your next 3 Blessed Shields double this bonus and cost 7 less Faith to Cast.\nPaladin\nDropped By:\nDuriel",
+   "tip": "Ward of the White Dove\nMythic Unique Shield\n20% Block Chance\n100% Main Hand Weapon Damage\nStrength\nCritical Strike Chance\nDamage Reduction\nCooldown Reduction\nCritical Strike Chance\nBlessed Shield deals x [128.7%] increased damage. Casting another Skill makes your next 3 Blessed Shields double this bonus and cost 7 less Faith to Cast.\nPaladin\nDropped By:\nDuriel",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/ward_of_the_white_dove.png",
    "classes": [
     "Paladin"
@@ -2125,7 +2126,7 @@
    "kind": "unique",
    "type": "Ring",
    "slot": "ring",
-   "tip": "",
+   "tip": "Wendigo Brand\nUnique Ring\nPrimary Core Stat\nMaximum Life\nEvery 15 enemies killed in the last 50-60 seconds increases your damage by x2%, and Armor by 1%.\nDropped By:\nAll Bosses",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/wendigo_brand.png",
    "classes": [
     "Warlock"
@@ -2159,7 +2160,7 @@
  "aspects": [
   {
    "name": "Archdruid's Aspect",
-   "tip": "Archdruid's Aspect\nCodex • Druid\nGain an additional passive bonus for each Druid form:\n\n- Human: x [45 - 60%] increased damage to Distant enemies.\n- Werewolf: x [45 - 60%] increased Critical Strike Damage to Close enemies.\n- Werebear: x [45 - 60%] increased damage while you have Resolve\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nLightning Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Archdruid's Aspect\nCodex • Druid\nGain an additional passive bonus for each Druid form:\n\n- Human: x [45 - 60%] increased damage to Distant enemies.\n- Werewolf: x [45 - 60%] increased Critical Strike Damage to Close enemies.\n- Werebear: x [45 - 60%] increased damage while you have Resolve\nWillpower\nCritical Strike Damage Multiplier\nMaximum Life\nPhysical Damage Multiplier\nCritical Strike Chance\nRush of the Red Wolf Moon\n: Werewolf Skill Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Druid"
    ]
@@ -2178,6 +2179,13 @@
    "tip": "Aspect of Adaptability\nEvery Class\nBasic Skills generate [15 - 25] additional Primary Resource, once per Skill.\nWillpower\nMaximum Life\nAttack Speed\nDamage Over Time Multiplier\nDamage Over Time\nRing, Amulet (+50%)",
    "classes": [
     "Warlock"
+   ]
+  },
+  {
+   "name": "Aspect of Aftermath",
+   "tip": "Aspect of Aftermath\nCodex • Rogue\nCasting an Ultimate Skill generates [5 - 8] Energy per Skill Rank it has.\nVulnerable Damage Multiplier\nResource Generation\nCritical Strike Damage Multiplier\nCritical Strike Chance\nCooldown Reduction\n+1 Set count to \nNilfur's Narrow Eye\nRing, Amulet (+50%)",
+   "classes": [
+    "Rogue"
    ]
   },
   {
@@ -2267,6 +2275,13 @@
    ]
   },
   {
+   "name": "Aspect of Calamity",
+   "tip": "Aspect of Calamity\nCodex • Warlock\nHex increases your Critical Strike Chance against an enemy by + [10 - 20%] per stack.\n+1 Set count to \nRite of the Nameless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "classes": [
+    "Warlock"
+   ]
+  },
+  {
    "name": "Aspect of Cauterization",
    "tip": "Aspect of Cauterization\nCodex • Warlock\nTaking Direct Damage while you have Volatility has a 75% chance to either strike you for an additional 3% of your Maximum Life as Fire damage or Fortify you for [3 - 6%] of your Maximum Life.\nHellfire Skills\nResistance to All Elements\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
    "classes": [
@@ -2282,7 +2297,7 @@
   },
   {
    "name": "Aspect of Channeling",
-   "tip": "Aspect of Channeling\nCodex • Barbarian\nWhile channeling a Skill, all damage is increased by x [50 - 70%].\nStrength\nMaximum Life\nWeapon Damage\nCritical Strike Damage Multiplier\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Aspect of Channeling\nCodex • Barbarian\nWhile channeling a Skill, all damage is increased by x [50 - 70%].\nStrength\nMaximum Life\nWeapon Damage\nCritical Strike Damage Multiplier\nCritical Strike Chance\nSescheron's Fury\n: Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Barbarian",
     "Druid",
@@ -2350,7 +2365,7 @@
   },
   {
    "name": "Aspect of Deeper Shadows",
-   "tip": "Aspect of Deeper Shadows\nCodex • Warlock\nMaximum Shadowform stacks increased by [2 - 6]. Gain +50% Shadow Resistance.\nWillpower\nMaximum Life\nProfane Sentinel\nMovement Speed\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
+   "tip": "Aspect of Deeper Shadows\nCodex • Warlock\nMaximum Shadowform stacks increased by [2 - 6]. Your Shadow Resistance is increased by 50%.\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
    "classes": [
     "Warlock"
    ]
@@ -2364,8 +2379,9 @@
   },
   {
    "name": "Aspect of Disobedience",
-   "tip": "Aspect of Disobedience\nCodex • Every Class\nYour Damage over Time grants you [1 - 1.5%] Damage Reduction for 2 seconds, stacking up to 30 times.\nDexterity\nArmor\nMaximum Life\nResistance to All Elements\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)",
+   "tip": "Aspect of Disobedience\nCodex • Every Class\nYour Damage over Time grants you [1 - 1.5%] Damage Reduction for 2 seconds, stacking up to 30 times.\nStrength\nFlay\nFury Regeneration\nMaximum Life\nMaximum Life\nBerserker's Crucible\n: Damage Reduction while Berserking\nHelm, Chest, Pants, Shield, Amulet (+50%)",
    "classes": [
+    "Barbarian",
     "Rogue",
     "Warlock"
    ]
@@ -2403,7 +2419,7 @@
   },
   {
    "name": "Aspect of Encircling Blades",
-   "tip": "Aspect of Encircling Blades\nCodex • Rogue\nCutthroat Skills deal x [40 - 55%] increased damage. This bonus increases to x [51 - 70%] against Injured enemies.\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nVulnerable Damage Multiplier\nDexterity\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Aspect of Encircling Blades\nCodex • Rogue\nCutthroat Skills deal x [40 - 55%] increased damage. This bonus increases to x [51 - 70%] against Injured enemies.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nImbuement Potency\n+1 Set count to \nWay of the Blurring Blade\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Rogue"
    ]
@@ -2486,8 +2502,10 @@
   },
   {
    "name": "Aspect of Heavenly Strength",
-   "tip": "Aspect of Heavenly Strength\nNecromancer\nWhile wielding a Two Handed Weapon, gain [20 - 30%] Damage Reduction.\nIntelligence\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)",
+   "tip": "Aspect of Heavenly Strength\nBarbarian\nWhile wielding a Two Handed Weapon, gain [20 - 30%] Damage Reduction.\nAll Skills\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nEarthstriker's Aspect\n+1 Set count to \nBerserker's Crucible\nHelm, Chest, Pants, Shield, Amulet (+50%)",
    "classes": [
+    "Barbarian",
+    "Druid",
     "Necromancer",
     "Paladin",
     "Rogue",
@@ -2517,7 +2535,7 @@
   },
   {
    "name": "Aspect of Imitated Imbuement",
-   "tip": "Aspect of Imitated Imbuement\nRogue\nYour Shadow Clones and Shades also mimic the Imbuements applied to your Skills.\n\nCasting an Imbuement Skill increases your Non-physical damage by x [40 - 60%] for 9 seconds.\nDexterity\nMaximum Life\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Aspect of Imitated Imbuement\nRogue\nYour Shadow Clones and Shades also mimic the Imbuements applied to your Skills.\n\nCasting an Imbuement Skill increases your Non-physical damage by x [40 - 60%] for 9 seconds.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nImbuement Potency\n+1 Set count to \nSpellbound Steel\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Rogue"
    ]
@@ -2577,6 +2595,13 @@
    ]
   },
   {
+   "name": "Aspect of Lapa's Scripture",
+   "tip": "Aspect of Lapa's Scripture\nPaladin\nLosing Resolve grants you [X - X] Thorns for 10 seconds. Stacks up to 20 times.\nWeapon Damage\nStrength\nCritical Strike Damage Multiplier\nAll Damage Multipler\nCritical Strike Chance\nCathan's Righteous Will\n: Juggernaut Skill Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "classes": [
+    "Paladin"
+   ]
+  },
+  {
    "name": "Aspect of Lava",
    "tip": "Aspect of Lava\nCodex • Warlock\nBrimstone explode into lava pools, dealing [260 - 340%] of their damage over 5 seconds. Standing in lava pools grants you Volatility.\nFire Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
@@ -2598,6 +2623,13 @@
    ]
   },
   {
+   "name": "Aspect of Malice",
+   "tip": "Aspect of Malice\nCodex • Rogue\nYou deal x [40 - 55%] increased damage to Vulnerable enemies, and x [15 - 20%] increased damage to Knocked Down enemies.\nAll Skills\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDamage Over Time Multiplier\nImbuement Potency\nEarthstriker's Aspect\n+1 Set count to \nLegacy of the Sightless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "classes": [
+    "Rogue"
+   ]
+  },
+  {
    "name": "Aspect of Mending Obscurity",
    "tip": "Aspect of Mending Obscurity\nCodex • Rogue\nWhen entering Stealth and every second while Stealthed, you Heal for [10.5 - 15%] of your Maximum Life. Breaking Stealth Fortifies you for [7 - 10%] of your Maximum Life.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
    "classes": [
@@ -2613,7 +2645,7 @@
   },
   {
    "name": "Aspect of Metamorphosis",
-   "tip": "Aspect of Metamorphosis\nEvery Class\nEvade transforms you into a cloud of bats, dealing [X] Physical damage and inflicting Vampiric Curse to enemies in your path. Evade's Cooldown is increased by [10 - 4] seconds.\nDexterity\nMaximum Life\nMovement Speed\nAttacks Reduce Evade's Cooldown\nEvade Cooldown Reduction\nBoots, Amulet (+50%)",
+   "tip": "Aspect of Metamorphosis\nEvery Class\nEvade transforms you into a cloud of bats, dealing [X] Physical damage and inflicting Vampiric Curse to enemies in your path. Evade's Cooldown is increased by [10 - 4] seconds.\nDexterity\nAttacks Reduce Evade's Cooldown\nMaximum Life\nResistance to All Elements\nEvade Cooldown Reduction\nBoots, Amulet (+50%)",
    "classes": [
     "Spiritborn"
    ]
@@ -2634,7 +2666,7 @@
   },
   {
    "name": "Aspect of Overwhelming Currents",
-   "tip": "Aspect of Overwhelming Currents\nSorcerer\nShock Skill Critical Strikes frequently grant x [1.5 - 3%] Shock damage for 4 seconds. Stacks do not refresh the duration.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Aspect of Overwhelming Currents\nSorcerer\nShock Skill Critical Strikes frequently grant x [1.5 - 3%] Shock damage for 4 seconds. Stacks do not refresh the duration.\nIntelligence\nCritical Strike Chance\nCritical Strike Damage Multiplier\nCooldown Reduction\nCritical Strike Chance\nCain's Wild Lightning\n: Lightning Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Sorcerer"
    ]
@@ -2648,14 +2680,14 @@
   },
   {
    "name": "Aspect of Plains Power",
-   "tip": "Aspect of Plains Power\nSpiritborn\nLucky Hit: Up to a +25% chance to create a Mystic Circle for 10 seconds.\n\nCasting a Jaguar Skill in Mystic Circles empowers them to refresh Ferocity's duration and increase your damage by x [8 - 12%] per stack while you remain within.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Aspect of Plains Power\nSpiritborn\nLucky Hit: Up to a +25% chance to create a Mystic Circle for 10 seconds.\n\nCasting a Jaguar Skill in Mystic Circles empowers them to refresh Ferocity's duration and increase your damage by x [8 - 12%] per stack while you remain within.\nWeapon Damage\nDexterity\nMaximum Life\nCritical Strike Damage Multiplier\nCritical Strike Chance\nMaximum Ferocity\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Spiritborn"
    ]
   },
   {
    "name": "Aspect of Rallying Reversal",
-   "tip": "Aspect of Rallying Reversal\nCodex • Every Class\nWhen you Crowd Control an enemy or apply any Stagger to a Boss, gain 1 Ferocity and [10 - 15%] Damage Reduction for 4 seconds.\nStrength\nMaximum Life\nMaximum Evade Charge\nFaith Regeneration\nEvade Cooldown Reduction\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
+   "tip": "Aspect of Rallying Reversal\nCodex • Every Class\nWhen you Crowd Control an enemy or apply any Stagger to a Boss, gain 1 Ferocity and [10 - 15%] Damage Reduction for 4 seconds.\nStrength\nMaximum Life\nMaximum Evade Charge\nFaith Regeneration\nEvade Cooldown Reduction\nHeaven's Radiant Fire\n: Maximum Life\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
    "classes": [
     "Paladin",
     "Warlock"
@@ -2668,6 +2700,14 @@
     "Druid",
     "Necromancer",
     "Warlock"
+   ]
+  },
+  {
+   "name": "Aspect of Redirected Force",
+   "tip": "Aspect of Redirected Force\nCodex • Paladin\nGain increased Critical Strike Damage equal to x [40 - 60%] of your Block Chance. Blocking doubles this bonus for 10 seconds.\nAll Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\n+1 Set count to \nCathan's Righteous Will\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "classes": [
+    "Paladin",
+    "Spiritborn"
    ]
   },
   {
@@ -2700,7 +2740,7 @@
   },
   {
    "name": "Aspect of Siphoning Strikes",
-   "tip": "Aspect of Siphoning Strikes\nCodex • Rogue\nLucky Hit: Cutthroat Skills have up to a [45 - 65%] chance to Heal you for 3% of your Maximum Life.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
+   "tip": "Aspect of Siphoning Strikes\nCodex • Rogue\nLucky Hit: Cutthroat Skills have up to a [45 - 65%] chance to Heal you for 3% of your Maximum Life.\nDexterity\nMovement Speed\nMaximum Life\nResistance to All Elements\nMovement Speed\nSpellbound Steel\n: Poison Damage\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
    "classes": [
     "Rogue"
    ]
@@ -2714,21 +2754,21 @@
   },
   {
    "name": "Aspect of Splintering Energy",
-   "tip": "Aspect of Splintering Energy\nCodex • Sorcerer\nYour Shock Skills deal x [120 - 180%] increased damage, but this bonus is reduced by 10% per subsequent hit.\nAll Damage Multiplier\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Skills\nResource Cost Reduction\nAspect of Shredding Blades\n+1 Set count to \nTal Rasha's Threefold Way\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Aspect of Splintering Energy\nCodex • Sorcerer\nYour Shock Skills deal x [120 - 180%] increased damage, but this bonus is reduced by 10% per subsequent hit.\nIntelligence\nMaximum Life\nLife On Hit\nCritical Strike Damage Multiplier\nAttack Speed\nTal Rasha's Threefold Way\n: Mana when a Mastery Skill is Triggered\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Sorcerer"
    ]
   },
   {
    "name": "Aspect of Supremacy",
-   "tip": "Aspect of Supremacy\nCodex • Spiritborn\nEnemies you kill while an Ultimate Skill is active grants a stack of Supremacy, each increasing your damage by x [6 - 9%] , up to x [60 - 90%]. When an Ultimate Skill ends, you gain 5 stacks of Supremacy up to 15, but you begin to lose one stack every second.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nDamage Over Time\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Aspect of Supremacy\nCodex • Spiritborn\nEnemies you kill while an Ultimate Skill is active grants a stack of Supremacy, each increasing your damage by x [6 - 9%] , up to x [60 - 90%]. When an Ultimate Skill ends, you gain 5 stacks of Supremacy up to 15, but you begin to lose one stack every second.\nMaximum Ferocity\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Spiritborn"
    ]
   },
   {
    "name": "Aspect of the Arbiter's Zephyr",
-   "tip": "Aspect of the Arbiter's Zephyr\nPaladin\nArbiter's evade cooldown is reduced by [1 - 3] Seconds.\nStrength\nMaximum Life\nMaximum Evade Charge\nFaith Regeneration\nEvade Cooldown Reduction\nBoots, Amulet (+50%)",
+   "tip": "Aspect of the Arbiter's Zephyr\nPaladin\nArbiter's evade cooldown is reduced by [1 - 3] Seconds.\nStrength\nMaximum Life\nMovement Speed\nResistance to All Elements\nMovement Speed\nBoots, Amulet (+50%)",
    "classes": [
     "Paladin"
    ]
@@ -2742,7 +2782,7 @@
   },
   {
    "name": "Aspect of the Expectant",
-   "tip": "Aspect of the Expectant\nCodex • Every Class\nBasic Skills grant x [6 - 8%] increased damage for 4 seconds, stacking up to 10 times.\nStrength\nCritical Strike Damage Multiplier\nWeapon Damage\nMaximum Life\nAttack Speed\nPhysical Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Aspect of the Expectant\nCodex • Every Class\nBasic Skills grant x [6 - 8%] increased damage for 4 seconds, stacking up to 10 times.\nStrength\nWeapon Damage\nMaximum Life\nCritical Strike Damage Multiplier\nCritical Strike Damage\nSescheron's Fury\n: Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Barbarian",
     "Rogue"
@@ -2791,6 +2831,13 @@
    ]
   },
   {
+   "name": "Aspect of the Juggernaut's Covenant",
+   "tip": "Aspect of the Juggernaut's Covenant\nPaladin\nConsuming Resolve stacks with Juggernaut Oath grants an additional x [60 - 100%] damage.\nCritical Strike Chance\nCooldown Reduction\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCooldown Reduction\n+1 Set count to \nCathan's Righteous Will\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "classes": [
+    "Paladin"
+   ]
+  },
+  {
    "name": "Aspect of the Moonrise",
    "tip": "Aspect of the Moonrise\nEvery Class\nDamaging an enemy with a Basic Skill grants you +4% Attack Speed for 10 seconds, stacking up to 5 times. Upon reaching maximum stacks, you enter a Vampiric Bloodrage, gaining x [60 - 80%] Basic Skill damage and 15% Movement Speed for 10 seconds.\nVulnerable Damage Multiplier\nPhysical Damage Multiplier\nAll Skills\nDamage Over Time Multiplier\nCooldown Reduction\nAspect of Anger Management\n+1 Set count to \nBerserker's Crucible\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
@@ -2831,7 +2878,7 @@
   },
   {
    "name": "Aspect of the Warpath",
-   "tip": "Aspect of the Warpath\nCodex • Barbarian\nWhile you have Overpower charges, your Bludgeoning weapon attacks deal x [40 - 60%] increased damage.\nAll Damage Multiplier\nStrength\nCritical Strike Damage Multiplier\nMaximum Life\nAttack Speed\nPhysical Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Aspect of the Warpath\nCodex • Barbarian\nWhile you have Overpower charges, your Bludgeoning weapon attacks deal x [40 - 60%] increased damage.\nWeapon Damage\nStrength\nMaximum Life\nCritical Strike Damage Multiplier\nCritical Strike Damage\nDamage Reduction while Berserking\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Barbarian"
    ]
@@ -2872,8 +2919,15 @@
    ]
   },
   {
+   "name": "Aspect of Utmost Glory",
+   "tip": "Aspect of Utmost Glory\nPaladin\nWhile Healthy your Skills deal x [20 - 35%] increased damage. Double this bonus against Weakened enemies.\nVulnerable Damage Multiplier\nAll Damage Multiplier\nAll Skills\nCritical Strike Damage Multiplier\nCooldown Reduction\nAspect of the Disciple\n+1 Set count to \nLight's Epiphany\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "classes": [
+    "Paladin"
+   ]
+  },
+  {
    "name": "Aspect of Walloping",
-   "tip": "Aspect of Walloping\nCodex • Barbarian\nYour Skills using Bludgeoning weapons deal x [40 - 60%] increased damage if the enemy is Incapacitated or Vulnerable.\nStrength\nMaximum Life\nWeapon Damage\nCritical Strike Damage Multiplier\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Aspect of Walloping\nCodex • Barbarian\nYour Skills using Bludgeoning weapons deal x [40 - 60%] increased damage if the enemy is Incapacitated or Vulnerable.\nStrength\nCritical Strike Damage Multiplier\nMaximum Life\nCritical Strike Chance\nPhysical Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Barbarian"
    ]
@@ -2939,7 +2993,7 @@
   },
   {
    "name": "Crushing Aspect",
-   "tip": "Crushing Aspect\nCodex • Barbarian\nWhile Fortified, you deal x [45 - 65%] increased damage.\nDamage Over Time Multiplier\nAll Damage Multiplier\nStrength\nMaximum Life\nDamage Over Time\nFire Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Crushing Aspect\nCodex • Barbarian\nWhile Fortified, you deal x [45 - 65%] increased damage.\nPhysical Damage Multiplier\nAll Skills\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nAspect of Anger Management\n+1 Set count to \nBerserker's Crucible\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Barbarian",
     "Druid",
@@ -2951,7 +3005,7 @@
   },
   {
    "name": "Duelist's Aspect",
-   "tip": "Duelist's Aspect\nCodex • Barbarian\nWhile using a one-handed weapon, attacks increase your Weapon Damage by x [4.5 - 6.5%] stacking up to 10 times. This bonus is lost when swapping weapons.\nWeapon Damage\nStrength\nAll Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Duelist's Aspect\nCodex • Barbarian\nWhile using a one-handed weapon, attacks increase your Weapon Damage by x [4.5 - 6.5%] stacking up to 10 times. This bonus is lost when swapping weapons.\nCooldown Reduction\nResource Generation\nVulnerable Damage Multiplier\nDamage Over Time Multiplier\nCooldown Reduction\n+1 Set count to \nBloodletter's Flow\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Barbarian",
     "Paladin",
@@ -2962,7 +3016,7 @@
   },
   {
    "name": "Earthstriker's Aspect",
-   "tip": "Earthstriker's Aspect\nCodex • Barbarian\nGain 1 Overpower stack each time you swap weapons. You deal x [15.5 - 20.5%] increased damage while you have Overpower.\nStrength\nMovement Speed\nFury Regeneration\nShadow Resistance\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
+   "tip": "Earthstriker's Aspect\nCodex • Barbarian\nGain 1 Overpower stack each time you swap weapons. You deal x [15.5 - 20.5%] increased damage while you have Overpower.\nStrength\nMovement Speed\nFury Regeneration\nMaximum Life\nEvade Cooldown Reduction\nDamage Reduction while Berserking\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
    "classes": [
     "Barbarian",
     "Rogue"
@@ -2970,8 +3024,9 @@
   },
   {
    "name": "Edgemaster's Aspect",
-   "tip": "Edgemaster's Aspect\nCodex • Every Class\nSkills deal up to x [40 - 60%] increased damage based on your available Primary Resource when cast, receiving the maximum benefit while you have full Primary Resource.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nAttack Speed\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Edgemaster's Aspect\nCodex • Every Class\nSkills deal up to x [40 - 60%] increased damage based on your available Primary Resource when cast, receiving the maximum benefit while you have full Primary Resource.\nCooldown Reduction\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\n+1 Set count to \nSescheron's Fury\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
+    "Barbarian",
     "Paladin",
     "Warlock"
    ]
@@ -3000,8 +3055,9 @@
   },
   {
    "name": "Ferocious Aspect",
-   "tip": "Ferocious Aspect\nCodex • Spiritborn\nYour Maximum Ferocity stacks are increased by [4 - 6].\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nMaximum Resource\nMaximum Resolve Stacks\nAspect of Interdiction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Ferocious Aspect\nCodex • Rogue\nYour Maximum Ferocity stacks are increased by [4 - 6].\nAll Skills\nCritical Strike Chance\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCooldown Reduction\nEarthstriker's Aspect\n+1 Set count to \nLegacy of the Sightless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
+    "Rogue",
     "Spiritborn"
    ]
   },
@@ -3015,7 +3071,7 @@
   },
   {
    "name": "Heavy Hitting Aspect",
-   "tip": "Heavy Hitting Aspect\nCodex • Barbarian\nYour skills that create Iron Shrapnel, Earthquakes, or Dust Devil deal x [40 - 60%] increased damage.\nStrength\nMaximum Life\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Heavy Hitting Aspect\nCodex • Barbarian\nYour skills that create Iron Shrapnel, Earthquakes, or Dust Devil deal x [40 - 60%] increased damage.\nCritical Strike Damage Multiplier\nCritical Strike Chance\nVulnerable Damage Multiplier\nCooldown Reduction\nCooldown Reduction\n+1 Set count to \nBerserker's Crucible\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Barbarian"
    ]
@@ -3038,7 +3094,7 @@
   },
   {
    "name": "Juggernaut's Aspect",
-   "tip": "Juggernaut's Aspect\nCodex • Every Class\nYou gain + [100 - 150%] Total Armor, but your Evade has 100% increased Cooldown.\nStrength\nMaximum Resource\nMaximum Life\nFury per Second\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)",
+   "tip": "Juggernaut's Aspect\nCodex • Every Class\nYou gain + [100 - 150%] Total Armor, but your Evade has 100% increased Cooldown.\nStrength\nMaximum Life\nFury Regeneration\nResistance to All Elements\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)",
    "classes": [
     "Barbarian",
     "Paladin",
@@ -3047,7 +3103,7 @@
   },
   {
    "name": "Lingering Aspect",
-   "tip": "Lingering Aspect\nCodex • Sorcerer\nYour Mastery Skills deal x [30 - 40%] increased damage every second they are active.\nMaximum Resource\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nFire Damage Multiplier\nCooldown Reduction\nAspect of Shredding Blades\n+1 Set count to \nHabacalva's Cauldron\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Lingering Aspect\nCodex • Sorcerer\nYour Mastery Skills deal x [30 - 40%] increased damage every second they are active.\nLightning Damage Multiplier\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Skills\nCooldown Reduction\nAspect of Shredding Blades\n+1 Set count to \nTal Rasha's Threefold Way\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Sorcerer"
    ]
@@ -3096,7 +3152,7 @@
   },
   {
    "name": "Overcharged Aspect",
-   "tip": "Overcharged Aspect\nCodex • Druid\nYour Storm Skill damage makes enemies Vulnerable for 4 seconds. You deal x [15 - 20%] increased damage to Vulnerable enemies.\nWillpower\nMaximum Life\nSpirit Regeneration\nMovement Speed\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
+   "tip": "Overcharged Aspect\nCodex • Druid\nYour Storm Skill damage makes enemies Vulnerable for 4 seconds. You deal x [15 - 20%] increased damage to Vulnerable enemies.\nWillpower\nMaximum Life\nArmor\nMovement Speed\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
    "classes": [
     "Druid"
    ]
@@ -3167,8 +3223,9 @@
   },
   {
    "name": "Snowveiled Aspect",
-   "tip": "Snowveiled Aspect\nCodex • Sorcerer\nWhile you have a Barrier, gain [20 - 30%] Damage Reduction.\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)",
+   "tip": "Snowveiled Aspect\nCodex • Druid\nWhile you have a Barrier, gain [20 - 30%] Damage Reduction.\nWillpower\nMaximum Life\nArmor\nResource Generation\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)",
    "classes": [
+    "Druid",
     "Sorcerer"
    ]
   },
@@ -3181,7 +3238,7 @@
   },
   {
    "name": "Storm Splitter's Aspect",
-   "tip": "Storm Splitter's Aspect\nCodex • Sorcerer\nYour non-Channeled Shock Skills deal x [30 - 45%] increased damage and have a 15% chance to trigger themselves on Cast.\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDamage Over Time Multiplier\nCooldown Reduction\nDamage Over Time\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Storm Splitter's Aspect\nCodex • Sorcerer\nYour non-Channeled Shock Skills deal x [30 - 45%] increased damage and have a 15% chance to trigger themselves on Cast.\nIntelligence\nCritical Strike Chance\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Damage\nTal Rasha's Threefold Way\n: Mana when a Mastery Skill is Triggered\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Sorcerer"
    ]
@@ -3255,8 +3312,11 @@
   },
   {
    "name": "Writhing Aspect",
-   "tip": "Writhing Aspect\nCodex • Rogue\nEnemies take [6 - 9%] increased Damage Over Time for every second they've been affected by a Damage Over Time, up to 10 seconds.\nDamage Over Time Multiplier\nAll Damage Multiplier\nDexterity\nMaximum Life\nImbuement Potency\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "tip": "Writhing Aspect\nCodex • Barbarian\nEnemies take [6 - 9%] increased Damage Over Time for every second they've been affected by a Damage Over Time, up to 10 seconds.\nResource Generation\nVulnerable Damage Multiplier\nCooldown Reduction\nDamage Over Time Multiplier\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\n+1 Set count to \nBloodletter's Flow\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
+    "Barbarian",
+    "Druid",
+    "Necromancer",
     "Rogue",
     "Sorcerer",
     "Spiritborn"
@@ -3528,7 +3588,7 @@
    "set": "Song of the Old Mountain",
    "mythic": false,
    "unique": false,
-   "tip": "Phoba of the Old Mountain\nNature Magic Skills\nLucky Hit: Chance to Freeze\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x15% for 4 seconds. Enemies become Fossilized at 4 stacks, Petrifying them for 3 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 200% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
+   "tip": "Phoba of the Old Mountain\nNature Magic Skills\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x20% for 4 seconds. Enemies become Fossilized at 3 stacks, Petrifying them for 5 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 300% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
   },
   "Azurewrath": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
@@ -3633,14 +3693,14 @@
    "set": "Might of the Den Mother",
    "mythic": false,
    "unique": false,
-   "tip": "Fer of the Den Mother\nMaximum Resource\nRank to Companion Skills\nMight of the Den Mother\nPhoba of the Den Mother\nFer of the Den Mother\nMlor of the Den Mother\nLinta of the Den Mother\nBerú of the Den Mother\nMight of the Den Mother\n(2) Set: Taking or dealing damage in Werebear form grants 1 stack of Stoicism, (2 while Berserking) which increases your damage by 4%. Stacks up to 20 times and lasts forever. Stacks are removed when taking direct damage.\n(3) Set: Increases your Damage Reduction while in Werebear form by 25% and an additional +10% while Berserking.\n(5) Set: At 40 stacks of Stoicism, you explode in a feral Rampage for 10 seconds. While Rampaging, you grow larger allowing your Werebear Skills to deal x225% bonus damage. In addition, Rampaging allows you to move Unhindered through enemies Knocking them Down. Rampaging lasts forever while you are above 15 stacks."
+   "tip": "Fer of the Den Mother\nNature Magic Skills\nMight of the Den Mother\nPhoba of the Den Mother\nFer of the Den Mother\nMlor of the Den Mother\nLinta of the Den Mother\nBerú of the Den Mother\nMight of the Den Mother\n(2) Set: Taking or dealing damage in Werebear form grants 1 stack of Stoicism, (2 while Berserking) which increases your damage by 4%. Stacks up to 20 times and lasts forever. Stacks are removed when taking direct damage.\n(3) Set: Increases your Damage Reduction while in Werebear form by 25% and an additional +10% while Berserking.\n(5) Set: At 40 stacks of Stoicism, you explode in a feral Rampage for 10 seconds. While Rampaging, you grow larger allowing your Werebear Skills to deal x225% bonus damage. In addition, Rampaging allows you to move Unhindered through enemies Knocking them Down. Rampaging lasts forever while you are above 15 stacks."
   },
   "Berú of the Den Mother": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/might_of_the_den_mother.png",
    "set": "Might of the Den Mother",
    "mythic": false,
    "unique": false,
-   "tip": "Berú of the Den Mother\nNature Magic Skills\nAll Stats\nMight of the Den Mother\nPhoba of the Den Mother\nFer of the Den Mother\nMlor of the Den Mother\nLinta of the Den Mother\nBerú of the Den Mother\nMight of the Den Mother\n(2) Set: Taking or dealing damage in Werebear form grants 1 stack of Stoicism, (2 while Berserking) which increases your damage by 4%. Stacks up to 20 times and lasts forever. Stacks are removed when taking direct damage.\n(3) Set: Increases your Damage Reduction while in Werebear form by 25% and an additional +10% while Berserking.\n(5) Set: At 40 stacks of Stoicism, you explode in a feral Rampage for 10 seconds. While Rampaging, you grow larger allowing your Werebear Skills to deal x225% bonus damage. In addition, Rampaging allows you to move Unhindered through enemies Knocking them Down. Rampaging lasts forever while you are above 15 stacks."
+   "tip": "Berú of the Den Mother\nNature Magic Skills\nMight of the Den Mother\nPhoba of the Den Mother\nFer of the Den Mother\nMlor of the Den Mother\nLinta of the Den Mother\nBerú of the Den Mother\nMight of the Den Mother\n(2) Set: Taking or dealing damage in Werebear form grants 1 stack of Stoicism, (2 while Berserking) which increases your damage by 4%. Stacks up to 20 times and lasts forever. Stacks are removed when taking direct damage.\n(3) Set: Increases your Damage Reduction while in Werebear form by 25% and an additional +10% while Berserking.\n(5) Set: At 40 stacks of Stoicism, you explode in a feral Rampage for 10 seconds. While Rampaging, you grow larger allowing your Werebear Skills to deal x225% bonus damage. In addition, Rampaging allows you to move Unhindered through enemies Knocking them Down. Rampaging lasts forever while you are above 15 stacks."
   },
   "Godslayer Crown": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",

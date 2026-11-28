@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/leap-trample-druid-endgame/?var=1",
  "updated": "November 26, 2026",
  "author": "",
- "checked": "2026-11-27",
+ "checked": "2026-11-28",
  "tier": "S",
  "short": "Leap Trample",
  "slots": {
@@ -92,7 +92,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/dark_howl.png",
-    "tip": "Dark Howl\nUnique Gloves\nWillpower\nAll Damage Multiplier\nVulnerable Damage Multiplier\nDamage Over Time Multiplier\nDamage Over Time\nDebilitating Roar is now a Werewolf Skill. In addition, Debilitating Roar increases your damage by x [60 - 80%] while in Werewolf form for the duration.\nDruid\nDropped By:\nUrivar"
+    "tip": "Dark Howl\nMythic Unique Gloves\nPhysical Damage Multiplier\nCritical Strike Chance\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Damage\nDebilitating Roar is now a Werewolf Skill. In addition, Debilitating Roar increases your damage by x [104%] while in Werewolf form for the duration.\nDruid\nDropped By:\nUrivar"
    },
    "affixes": [
     "critChance",
@@ -161,7 +161,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
-    "tip": "Aspect of Anger Management\nCodex • Druid\nWhile above 50 Primary Resource, deal x [15 - 20%] increased damage and gain Berserking, but lose 3 Primary Resource Regeneration.\nWillpower\nArmor\nMaximum Life\nRanks to Defensive Skills\nMaximum Resolve Stacks\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
+    "tip": "Aspect of Anger Management\nCodex • Druid\nWhile above 50 Primary Resource, deal x [15 - 20%] increased damage and gain Berserking, but lose 3 Primary Resource Regeneration.\nWillpower\nMaximum Life\nMovement Speed\nTrample\nMovement Speed\nSong of the Old Mountain\n: Enemies are Petrified for +3 seconds.\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
    },
    "affixes": [
     "willpower",
@@ -192,7 +192,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Archdruid's Aspect\nCodex • Druid\nGain an additional passive bonus for each Druid form:\n\n- Human: x [45 - 60%] increased damage to Distant enemies.\n- Werewolf: x [45 - 60%] increased Critical Strike Damage to Close enemies.\n- Werebear: x [45 - 60%] increased damage while you have Resolve\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nLightning Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Archdruid's Aspect\nCodex • Druid\nGain an additional passive bonus for each Druid form:\n\n- Human: x [45 - 60%] increased damage to Distant enemies.\n- Werewolf: x [45 - 60%] increased Critical Strike Damage to Close enemies.\n- Werebear: x [45 - 60%] increased damage while you have Resolve\nWillpower\nCritical Strike Damage Multiplier\nMaximum Life\nPhysical Damage Multiplier\nCritical Strike Chance\nRush of the Red Wolf Moon\n: Werewolf Skill Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "willpower",
@@ -228,7 +228,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/malefic_crescent.png",
-    "tip": "Splinter of the Black Soulstone\nSoul Splinter\nJewelry:50 All Stats\nYour kills absorbs a soul for 10 seconds. Each soul increases your damage by x2.5%, but increases your damage taken by 1%. This effect can stack up to 200 times, but does not refresh."
+    "tip": "Malefic Crescent\nMythic Unique Amulet\nWillpower\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nPhysical Resistance\nCritical Strike Damage\nExploiter's Aspect\nBlood Howl is automatically cast when you Shapeshift into a Werewolf and every 4 seconds while in Werewolf form. In addition, you gain x [78%] bonus damage for 4 seconds whenever Blood Howl is triggered.\nDruid\nDropped By:\nBeast in Ice"
    },
    "affixes": [
     "willpower",
@@ -301,7 +301,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Crushing Aspect\nCodex • Druid\nWhile Fortified, you deal x [45 - 65%] increased damage.\nWeapon Damage\nCritical Strike Damage Multiplier\nMaximum Life\nWillpower\nCritical Strike Chance\nLightning Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Crushing Aspect\nCodex • Druid\nWhile Fortified, you deal x [45 - 65%] increased damage.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nPhysical Resistance\nCritical Strike Damage\n+1 Set count to \nRush of the Red Wolf Moon\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critChance",
@@ -337,7 +337,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/ifeh's_dire_totem.png",
-    "tip": "Ifeh's Dire Totem\nUnique Totem\nWeapon Damage\nPoison Damage Multiplier\nDamage Over Time Multiplier\nCooldown Reduction\nAttack Speed\nGrizzly Rage is now a Werewolf Skill and Shapeshifts you into a Dire Werewolf. Dire Werewolves gain x [100 - 125%] Critical Strike Damage, x [100 - 125%] bonus Poisoning damage and Spirit Cost Reduction instead of Armor. In addition, kills Heal you for 5% of your Maximum Life.\nDruid\nDropped By:\nHarbinger of Hatred"
+    "tip": "Ifeh's Dire Totem\nMythic Unique Totem\nWillpower\nAll Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage Multiplier\nCritical Strike Chance\nGrizzly Rage is now a Werewolf Skill and Shapeshifts you into a Dire Werewolf. Dire Werewolves gain x [162.5%] Critical Strike Damage, x [162.5%] bonus Poisoning damage and Spirit Cost Reduction instead of Armor. In addition, kills Heal you for 5% of your Maximum Life.\nDruid\nDropped By:\nHarbinger of Hatred"
    },
    "affixes": [
     "willpower",
@@ -385,7 +385,7 @@
   {
    "name": "Que",
    "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
-   "tip": "Que\nRare Rune of Invocation\nRequires: 300 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Druid's Earthen Bulwark, granting yourself a Barrier."
+   "tip": "Que\nRare Rune of Invocation\nRequires: 500 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Druid's Earthen Bulwark, granting yourself a Barrier."
   }
  ],
  "talisman": {
@@ -457,27 +457,27 @@
    {
     "name": "Cyclone Armor",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/cyclone_armor.png",
-    "tip": "Cyclone Armor\nRank 15\nDefensive\nStorm\nNature Magic\nCooldown: 10.2 seconds\nLucky Hit: 25%\nPassive: Powerful winds surround you, granting a [23.6%] bonus to All Resistances.\nActive: The winds rapidly expand, Knocking Back enemies and dealing [146%] damage.\nModifiers\nActive: Cyclone Armor's radius is increased by 50%.\nPassive: Gain an additional +20% bonus to All Resistances.\nThe active winds are reversed pulling enemies towards you instead. In addition, the area of effect is increased by x30%.\nPhysical Damage"
+    "tip": "Cyclone Armor\nRank 1\nDefensive\nStorm\nNature Magic\nCooldown: 10.2 seconds\nLucky Hit: 25%\nPassive: Powerful winds surround you, granting a [10%] bonus to All Resistances.\nActive: The winds rapidly expand, Knocking Back enemies and dealing [30%] damage.\nModifiers\nActive: Cyclone Armor's radius is increased by 50%.\nPassive: Gain an additional +20% bonus to All Resistances.\nThe active winds are reversed pulling enemies towards you instead. In addition, the area of effect is increased by x30%.\nPhysical Damage"
    },
    {
     "name": "Debilitating Roar",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/debilitating_roar.png",
-    "tip": "Debilitating Roar\nRank 2\nDefensive\nWerebear\nShapeshifting\nShout\nCooldown: 18.7 seconds\nShapeshift into a Werebear and bellow a mighty roar reducing Nearby enemies' damage dealt by 25% for [3.8] seconds.\nModifiers\nIncrease the duration of Debilitating Roar by 1 second or 3 seconds if you are Fortified.\nReduce the Cooldown of Debilitating Roar by 8 seconds.\nDebilitating Roar immediately grants 1 stack of Resolve and an additional 1 stack every second for the duration."
+    "tip": "Debilitating Roar\nRank 14\nDefensive\nWerebear\nShapeshifting\nShout\nCooldown: 18.7 seconds\nShapeshift into a Werebear and bellow a mighty roar reducing Nearby enemies' damage dealt by 25% for [8.6] seconds.\nModifiers\nDebilitating Roar grants 2 stacks of Overpower.\nDebilitating Roar grants you and your allies 20% bonus Maximum Life for the duration.\nDebilitating Roar immediately grants 1 stack of Resolve and an additional 1 stack every second for the duration."
    },
    {
     "name": "Grizzly Rage",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/grizzly_rage.png",
-    "tip": "Grizzly Rage\nRank 1\nUltimate\nWerebear\nShapeshifting\nCooldown: 102.01 seconds\nShapeshift into a Dire Werebear for [20] seconds becoming Berserk and gaining +20% bonus Armor.\nModifiers\nReduces the cooldown of Grizzly Rage by 20 seconds.\nGrizzly Rage grants 100% Fortify when cast.\nYour damage is increased by x5% (max. x200%) each time you take or deal damage with a skill while Grizzly Rage is active."
+    "tip": "Grizzly Rage\nRank 15\nUltimate\nWerebear\nShapeshifting\nCooldown: 100 seconds\nShapeshift into a Dire Werebear for [22.5] seconds becoming Berserk and gaining +20% bonus Armor.\nModifiers\nReduces the cooldown of Grizzly Rage by 20 seconds.\nGrizzly Rage grants 8 stacks of Resolve when cast.\nYour damage is increased by x5% (max. x200%) each time you take or deal damage with a skill while Grizzly Rage is active."
    },
    {
     "name": "Lightning Storm",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/lightning_storm.png",
-    "tip": "Lightning Storm\nRank 15\nCore\nNature Magic\nHuman\nStorm\nChanneled\nSpirit Cost: 15 per period\nLucky Hit: 15%\nConjure a growing lightning storm that deals [166%] damage per strike. The number of strikes increase the longer the storm is channeled up to a maximum of 10 strikes at once. Lighting Storm may grow up to 5 times.\nThe size of your Lightning Storm is preserved for 4 seconds after channeling.\nModifiers\nLightning Storm's gains x10% bonus damage. This bonus is increased to x25% if the target is Vulnerable.\nLightning Storm always grows from a baseline of 2 strikes.\nLightning Storm can be toggled passively and travels with you. Lightning Storm deals [232%] damage and will be maintained as long as you have enough Spirit. Cast Lightning Storm again to cancel this effect.\nLightning Damage"
+    "tip": "Lightning Storm\nRank 1\nCore\nNature Magic\nHuman\nStorm\nChanneled\nSpirit Cost: 15 per period\nLucky Hit: 15%\nConjure a growing lightning storm that deals [65%] damage per strike. The number of strikes increase the longer the storm is channeled up to a maximum of 10 strikes at once. Lighting Storm may grow up to 5 times.\nThe size of your Lightning Storm is preserved for 4 seconds after channeling.\nModifiers\nGain 1 additional Lightning Strike. Furthermore, each stack of Ferocity also grants 1 additional Lightning Strike, up to a maximum of 4 additional strikes.\nThe size of your Lightning Storm is preserved for an additional 4 seconds after channeling. In addition, you gain a x10% Movement Speed bonus while Lightning Storm's size is preserved.\nLightning Storm can be toggled passively and travels with you. Lightning Storm deals [91%] damage and will be maintained as long as you have enough Spirit. Cast Lightning Storm again to cancel this effect.\nLightning Damage"
    },
    {
     "name": "Hurricane",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/hurricane.png",
-    "tip": "Hurricane\nRank 3\nWrath\nStorm\nNature Magic\nVersatile\nCooldown: 17 seconds\nLucky Hit: 17%\nForm a hurricane around you that deals [432%] damage to surrounding enemies over 6 seconds.\nModifiers\nMovement Speed is increased by x10% while Hurricane is active.\nEnemies affected by Hurricane are Weakened.\nHurricane has no cooldown and deals x100% bonus damage. Hurricane costs 15 Spirit per second while active. Cast Hurricane again to toggle the effect off.\nHurricane becomes a Core Skill.\nPhysical Damage"
+    "tip": "Hurricane\nRank 1\nWrath\nStorm\nNature Magic\nVersatile\nCooldown: 17 seconds\nLucky Hit: 17%\nForm a hurricane around you that deals [360%] damage to surrounding enemies over 6 seconds.\nModifiers\nMovement Speed is increased by x10% while Hurricane is active.\nEnemies affected by Hurricane are Weakened.\nHurricane has no cooldown and deals x100% bonus damage. Hurricane costs 15 Spirit per second while active. Cast Hurricane again to toggle the effect off.\nHurricane becomes a Core Skill.\nPhysical Damage"
    }
   ],
   "prime": [],

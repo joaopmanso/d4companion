@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/stinger-spiritborn-endgame/?var=0",
  "updated": "November 27, 2026",
  "author": "",
- "checked": "2026-11-27",
+ "checked": "2026-11-28",
  "tier": "A",
  "short": "Stinger",
  "slots": {
@@ -18,7 +18,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/harmony_of_ebewaka.png",
-    "tip": "Harmony of Ebewaka\nMythic Unique Helm\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Resolve Stacks\nAccording to your secondary Spirit Hall choice, your Skills are all additionally Jaguar, Eagle, Gorilla, or Centipede Skills.\n\nYour Skills deal x [39%] increased damage per Spirit type they have.\nSpiritborn\nDropped By:\nBartuc"
+    "tip": "Harmony of Ebewaka\nMythic Unique Helm\nDexterity\nMaximum Life\nMaximum Resource\nResource Generation\nMaximum Life\nAccording to your secondary Spirit Hall choice, your Skills are all additionally Jaguar, Eagle, Gorilla, or Centipede Skills.\n\nYour Skills deal x [32.5%] increased damage per Spirit type they have.\nSpiritborn\nDropped By:\nBartuc"
    },
    "affixes": [
     "dexterity",
@@ -54,7 +54,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
-    "tip": "Aspect of Glynn's Anvil\nSpiritborn\nYour maximum Resolve is increased by 2 and you gain [3 - 4%] Damage Reduction per Resolve up to x40%.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Resolve Stacks\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+    "tip": "Aspect of Glynn's Anvil\nSpiritborn\nYour maximum Resolve is increased by 2 and you gain [3 - 4%] Damage Reduction per Resolve up to x40%.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Resolve Stacks\nMaximum Ferocity\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
@@ -85,7 +85,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/hesha_e_kesungi.png",
-    "tip": "Hesha e Kesungi\nUnique Gloves\nDexterity\nRanks to Gorilla Skills\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nThe Protector can be invoked at range and Pulls inward with its smashes. Enemies in its area take x [50 - 60%] increased damage from your Gorilla Skills, doubled while they are Knocked Down or a Boss.\nSpiritborn\nDropped By:\nButcher"
+    "tip": "Hesha e Kesungi\nMythic Unique Gloves\nDexterity\nRanks to Gorilla Skills\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Damage\nThe Protector can be invoked at range and Pulls inward with its smashes. Enemies in its area take x [78%] increased damage from your Gorilla Skills, doubled while they are Knocked Down or a Boss.\nSpiritborn\nDropped By:\nButcher"
    },
    "affixes": [
     "dexterity",
@@ -117,7 +117,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/tibault's_will.png",
-    "tip": "Tibault's Will\nUnique Pants\nPrimary Core Stat\nMaximum Life\nBasic Skills\nResistance to All Elements\nMaximum Resolve Stacks\nYou deal x [15 - 20%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
+    "tip": "Tibault's Will\nMythic Unique Pants\nPrimary Core Stat\nMaximum Life\nBasic Skills\nArmor\nMaximum Life\nYou deal x [26%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "dexterity",
@@ -155,7 +155,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/mobility.png",
-    "tip": "Aspect of Metamorphosis\nEvery Class\nEvade transforms you into a cloud of bats, dealing [X] Physical damage and inflicting Vampiric Curse to enemies in your path. Evade's Cooldown is increased by [10 - 4] seconds.\nDexterity\nMaximum Life\nMovement Speed\nAttacks Reduce Evade's Cooldown\nEvade Cooldown Reduction\nBoots, Amulet (+50%)"
+    "tip": "Aspect of Metamorphosis\nEvery Class\nEvade transforms you into a cloud of bats, dealing [X] Physical damage and inflicting Vampiric Curse to enemies in your path. Evade's Cooldown is increased by [10 - 4] seconds.\nDexterity\nAttacks Reduce Evade's Cooldown\nMaximum Life\nResistance to All Elements\nEvade Cooldown Reduction\nBoots, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
@@ -186,7 +186,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/rod_of_kepeleke.png",
-    "tip": "Rod of Kepeleke\nMythic Unique Quarterstaff\nWeapon Damage\nRanks to Core Skills\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nCritical Strike Damage\nYour Core Skills are now additionally Basic Skills and free to cast.\n\nWhen cast at Maximum Vigor, your Core Skills Consume all Vigor to cast at their largest Size, and become guaranteed Critical Strikes, with x [1.56%] increased Critical Strike Damage for each point of Vigor spent this way.\nSpiritborn\nDropped By:\nAstaroth"
+    "tip": "Rod of Kepeleke\nMythic Unique Quarterstaff\nWeapon Damage\nRanks to Core Skills\nMaximum Life\nCritical Strike Damage Multiplier\nAttack Speed\nYour Core Skills are now additionally Basic Skills and free to cast.\n\nWhen cast at Maximum Vigor, your Core Skills Consume all Vigor to cast at their largest Size, and become guaranteed Critical Strikes, with x [1.56%] increased Critical Strike Damage for each point of Vigor spent this way.\nSpiritborn\nDropped By:\nAstaroth"
    },
    "affixes": [
     "weaponDamage",
@@ -223,7 +223,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Supremacy\nCodex • Spiritborn\nEnemies you kill while an Ultimate Skill is active grants a stack of Supremacy, each increasing your damage by x [6 - 9%] , up to x [60 - 90%]. When an Ultimate Skill ends, you gain 5 stacks of Supremacy up to 15, but you begin to lose one stack every second.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nDamage Over Time\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Supremacy\nCodex • Spiritborn\nEnemies you kill while an Ultimate Skill is active grants a stack of Supremacy, each increasing your damage by x [6 - 9%] , up to x [60 - 90%]. When an Ultimate Skill ends, you gain 5 stacks of Supremacy up to 15, but you begin to lose one stack every second.\nMaximum Ferocity\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "vulnDamage",
@@ -258,7 +258,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of Pain\nSoul Splinter\nJewelry:4375 Poison Resistance\nYou gain 25% Damage Reduction, but you lose 30% Movement Speed."
+    "tip": "Aspect of Redirected Force\nCodex • Spiritborn\nGain increased Critical Strike Damage equal to x [40 - 60%] of your Block Chance. Blocking doubles this bonus for 10 seconds.\nCritical Strike Chance\nCooldown Reduction\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nResource Cost Reduction\n+1 Set count to \nBliss of the Multitude\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critChance",
@@ -289,7 +289,7 @@
     "kind": "mythic",
     "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/ring_of_starless_skies.png",
-    "tip": "Splinter of Pain\nSoul Splinter\nJewelry:4375 Poison Resistance\nYou gain 25% Damage Reduction, but you lose 30% Movement Speed."
+    "tip": "Ring of Starless Skies\nMythic Unique Ring\n151 Primary Core Stat\n18.75% Attack Speed\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nResource Cost Reduction\nSpending your Primary Resource reduces the Resource cost of your Skills and increases your damage by x10% for 3 seconds, up to x50%."
    },
    "affixes": [
     "dexterity",
@@ -333,7 +333,7 @@
   {
    "name": "Que",
    "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
-   "tip": "Que\nRare Rune of Invocation\nRequires: 300 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Druid's Earthen Bulwark, granting yourself a Barrier."
+   "tip": "Que\nRare Rune of Invocation\nRequires: 500 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Druid's Earthen Bulwark, granting yourself a Barrier."
   }
  ],
  "talisman": {
@@ -399,32 +399,32 @@
    {
     "name": "Stinger",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/stinger_nimbostratal_strike.png",
-    "tip": "Stinger\nRank 15\nCore\nCentipede\nVigor Cost: 30\nLucky Hit: 20%\nStrike a small area, dealing [357%] damage to enemies within as well as all surrounding Poisoned enemies.\nModifiers\nIf Stinger strikes a Vulnerable enemy it Heals you for 10% of your Maximum Life. If you are Healthy it makes enemies Vulnerable for 3 seconds.\nStinger deals 25% more damage to Weakened enemies.\nStinger becomes an Eagle Skill that deals Lightning damage.\nStinger strikes a small area, dealing [459%] damage and creating a Spirit Storm that Sparks enemies for [510%] damage. Your other Spirit Storms also deal [510%] damage.\nPoison Damage"
+    "tip": "Stinger\nRank 15\nCore\nCentipede\nVigor Cost: 30\nLucky Hit: 20%\nStrike a small area, dealing [319%] damage to enemies within as well as all surrounding Poisoned enemies.\nModifiers\nIf Stinger strikes a Vulnerable enemy it Heals you for 10% of your Maximum Life. If you are Healthy it makes enemies Vulnerable for 3 seconds.\nStinger deals 20% more damage to Weakened enemies.\nStinger becomes an Eagle Skill that deals Lightning damage.\nStinger strikes a small area, dealing [459%] damage and creating a Spirit Storm that Sparks enemies for [510%] damage. Your other Spirit Storms also deal [510%] damage.\nPoison Damage"
    },
    {
     "name": "Counterattack",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/counterattack.png",
-    "tip": "Counterattack\nRank 15\nDefensive\nJaguar\nIncarnate\nCharges: 2\nCharge Cooldown: 20 seconds\nLucky Hit: 30%\nPassive: Gain [14%] Dodge Chance and automatically retaliate against Close enemies for [204%] damage when you Dodge their attacks.\nActive: Dodge all direct attacks for 3 seconds per cast, up to 6 seconds.\nModifiers\nCounterattack's Cooldown is reduced by 0.5 seconds per stack of Ferocity you have.\nCounterattack deals x30% increased damage.\nCounterattack becomes a Centipede Skill that deals Poison damage.\nPassive: Your Pestilent Swarms Weaken enemies.\nActive: Send out 3 Pestilent Swarms that deal [191%] damage each second for 3 seconds.\nFire Damage"
+    "tip": "Counterattack\nRank 1\nDefensive\nJaguar\nIncarnate\nCharges: 2\nCharge Cooldown: 20 seconds\nLucky Hit: 30%\nPassive: Gain [10%] Dodge Chance and automatically retaliate against Close enemies for [80%] damage when you Dodge their attacks.\nActive: Dodge all direct attacks for 3 seconds per cast, up to 6 seconds.\nModifiers\nCounterattack's Cooldown is reduced by 0.5 seconds per stack of Ferocity you have.\nCounterattack's duration is increased by 1 second.\nCounterattack's Passive now also retaliates against all Close enemies for [100%] damage when you Dodge any attack.\nFire Damage"
    },
    {
     "name": "Ravager",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/ravager.png",
-    "tip": "Ravager\nRank 15\nFocus\nJaguar\nIncarnate\nCooldown: 25 seconds\nLucky Hit: 30%\nPassive: Minimum Ferocity increased by [2].\nActive: Unleash a savage roar, causing each of your attacks to trigger an additional [102%] damage strike per enemy over 6 seconds.\nModifiers\nRavager's duration is increased by 2 seconds.\nRavager's Passive also increases your Maximum Ferocity by 2.\nRavager's Passive gains: Whenever a Skill comes off Cooldown, deal [204%] damage to Close enemies.\nWhile Ravager is active, gain 25% Cooldown Rate.\nFire Damage"
+    "tip": "Ravager\nRank 1\nFocus\nJaguar\nIncarnate\nCooldown: 25 seconds\nLucky Hit: 30%\nPassive: Minimum Ferocity increased by [1].\nActive: Unleash a savage roar, causing each of your attacks to trigger an additional [40%] damage strike per enemy over 6 seconds.\nModifiers\nRavager's duration is increased by 2 seconds.\nRavager's Passive also increases your Maximum Ferocity by 2.\nRavager's Passive gains: Whenever a Skill comes off Cooldown, deal [80%] damage to Close enemies.\nWhile Ravager is active, gain 25% Cooldown Rate.\nFire Damage"
    },
    {
     "name": "The Protector",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/the_protector.png",
-    "tip": "The Protector\nRank 15\nUltimate\nGorilla\nCooldown: 45 seconds\nLucky Hit: 15%\nThe Gorilla Spirit protects an area for 6 seconds, continuously smashing surrounding enemies for [357%] damage and granting you Barrier for 10% of your Maximum Life every 1.5 seconds.\nModifiers\nThe Protector grants an additional 10% of your Maximum Life in Barrier.\nThe Protector grants 2 Resolve when it smashes.\nThe Protector's area persists for an additional 6 seconds and Slows enemies and Small Missiles by 80%. While inside, you are Unstoppable.\nPhysical Damage"
+    "tip": "The Protector\nRank 14\nUltimate\nGorilla\nCooldown: 45 seconds\nLucky Hit: 15%\nThe Gorilla Spirit protects an area for 6 seconds, continuously smashing surrounding enemies for [336%] damage and granting you Barrier for 10% of your Maximum Life every 1.5 seconds.\nModifiers\nThe Protector grants an additional 10% of your Maximum Life in Barrier.\nThe Protector grants 2 Resolve when it smashes.\nThe Protector's area persists for an additional 6 seconds and Slows enemies and Small Missiles by 80%. While inside, you are Unstoppable.\nPhysical Damage"
    },
    {
     "name": "Scourge",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/scourge.png",
-    "tip": "Scourge\nRank 15\nDefensive\nCentipede\nCooldown: 12 seconds\nLucky Hit: 10%\nCall forth a wave of insects that bite enemies, Fearing and Slowing them by 70% for 3 seconds while applying [255%] Poisoning damage over 6 seconds.\nModifiers\nScourge also Weakens enemies for 6 seconds.\nEnemies affected by Scourge are Vulnerable.\nScourge grants you 15% Damage Reduction and continuously affects enemies around you for 4.5 seconds.\nPoison Damage"
+    "tip": "Scourge\nRank 15\nDefensive\nCentipede\nCooldown: 12 seconds\nLucky Hit: 10%\nCall forth a wave of insects that bite enemies, Fearing and Slowing them by 70% for 3 seconds while applying [255%] Poisoning damage over 6 seconds.\nModifiers\nScourge also Weakens enemies for 6 seconds.\nLucky Hit: Hitting an enemy affected by Scourge has up to a 30% chance to Heal you for 5% of your Maximum Life.\nScourge grants you 15% Damage Reduction and continuously affects enemies around you for 4.5 seconds.\nPoison Damage"
    },
    {
     "name": "Thunderspike",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/thunderspike.png",
-    "tip": "Thunderspike\nRank 1\nBasic\nEagle\nGenerate Vigor: 9\nLucky Hit: 22%\nQuickly jab forward with a piercing strike dealing [45%] damage.\nYour 3rd attack pierces further, dealing [90%] damage.\nModifiers\nThunderspike generates 7 additional Vigor if you have moved in the last 2 seconds.\nWhen you Evade, you attack with Thunderspike along the way for 100% of normal damage.\nLightning Damage"
+    "tip": "Thunderspike\nRank 1\nBasic\nEagle\nGenerate Vigor: 9\nLucky Hit: 22%\nQuickly jab forward with a piercing strike dealing [45%] damage.\nYour 3rd attack pierces further, dealing [90%] damage.\nModifiers\nThunderspike generates 7 additional Vigor if you have moved in the last 2 seconds.\nThunderspike's increases your Movement Speed by x15% for 5 seconds.\nWhen you Evade, you attack with Thunderspike along the way for 100% of normal damage.\nLightning Damage"
    }
   ],
   "prime": [],
