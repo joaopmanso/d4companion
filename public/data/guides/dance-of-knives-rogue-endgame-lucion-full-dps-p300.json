@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/?var=1",
  "updated": "November 28, 2026",
  "author": "",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "tier": "A",
  "short": "Shadow Dance of Knives",
  "slots": {
@@ -219,11 +219,11 @@
   "amulet": {
    "name": "Amulet",
    "item": {
-    "name": "Aspect of Imitated Imbuement",
+    "name": "Aspect of Malice",
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Imitated Imbuement\nRogue\nYour Shadow Clones and Shades also mimic the Imbuements applied to your Skills.\n\nCasting an Imbuement Skill increases your Non-physical damage by x [40 - 60%] for 9 seconds.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nImbuement Potency\n+1 Set count to \nSpellbound Steel\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Malice\nCodex • Rogue\nYou deal x [40 - 55%] increased damage to Vulnerable enemies, and x [15 - 20%] increased damage to Knocked Down enemies.\nAll Skills\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDamage Over Time Multiplier\nImbuement Potency\nEarthstriker's Aspect\n+1 Set count to \nLegacy of the Sightless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critChance",
@@ -250,11 +250,11 @@
   "ring1": {
    "name": "Ring 1",
    "item": {
-    "name": "Breakneck Bandit's Aspect",
-    "kind": "aspect",
+    "name": "Aspect of Imitated Imbuement",
+    "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Breakneck Bandit's Aspect\nCodex • Rogue\nLucky Hit: Cutthroat Skills have up to a 50% chance to Execute enemies.\n\nCutthroat Skills deal x [40 - 55%] increased damage.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nImbuement Potency\n+1 Set count to \nWay of the Blurring Blade\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Imitated Imbuement\nRogue\nYour Shadow Clones and Shades also mimic the Imbuements applied to your Skills.\n\nCasting an Imbuement Skill increases your Non-physical damage by x [40 - 60%] for 9 seconds.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nImbuement Potency\n+1 Set count to \nSpellbound Steel\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critChance",

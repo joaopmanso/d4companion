@@ -17594,7 +17594,9 @@
   "Skullbreaker's Aspect": "Splinter of the Mother\nSoul Splinter\nJewelry:4375 Physical Resistance\nYou are Unhindered. Touching enemies makes them Vulnerable for 10 seconds. After touching 250 enemies, you are Stunned for 4 seconds.",
   "Moni": "Moni\nMagic Rune of Ritual\nGain: 100 Offering\nCast 2 Mobility or Macabre Skills.",
   "Leap": "Leap\nRank 1\nBrawling\nMobility\nMartial\nFury Generate: 15\nCooldown: 17 seconds\nLucky Hit: 66%\nLeap forward and then slam down, dealing [55%] damage and Slowing surrounding enemies by 70% for 3 seconds.\nModifiers\nLeap now generates 20 Fury.\nLeap deals x20% increased damage and Knocks Down enemies for 1 second.\nLeap Summons 3 Ancients that Leap at a random enemy and deal [14%] damage.\nPhysical Damage\nRequires any complete Arsenal weapon",
-  "2h Sword": "2h Sword\n+20% of direct damage you deal is inflicted as Bleeding damage over 5 seconds.\nYou deal x15% increased Bleeding damage."
+  "2h Sword": "2h Sword\n+20% of direct damage you deal is inflicted as Bleeding damage over 5 seconds.\nYou deal x15% increased Bleeding damage.",
+  "Cut to the Bone Aspect": "Cut to the Bone Aspect\nCodex • Barbarian\nYour Damage Over Time effects deal x [40 - 60%] increased damage to Vulnerable enemies.\nVulnerable Damage Multiplier\nStrength\nCooldown Reduction\nDamage Over Time Multiplier\nCooldown Reduction\n+1 Set count to \nBloodletter's Flow\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+  "Linta of the Bloodletter": "Linta of the Bloodletter\nCore Skills\nBloodletter's Flow\nPhoba of the Bloodletter\nFer of the Bloodletter\nMlor of the Bloodletter\nLinta of the Bloodletter\nBerú of the Bloodletter\nBloodletter's Flow\n(2) Set: Your Bleeding effects last x80% longer and make enemies Vulnerable.\n(3) Set: Gain 30% Maximum Life and 500 Life on Hit.\n(5) Set: Casting a skill that applies Bleeding to enemies has 10% chance to Rupture them for x200% increased damage. Enemies take x200% increased Bleeding damage."
  },
  "catalog": {
   "items": {
@@ -17621,8 +17623,8 @@
    },
    "Chainscourged Mail": {
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/chainscourged_mail.png",
-    "rarity": "mythic",
-    "kind": "mythic",
+    "rarity": "unique",
+    "kind": "unique",
     "slot": "Pants",
     "tip": "Chainscourged Mail\nMythic Unique Pants\nStrength\nRanks to Brawling Skills\nFury Regeneration\nResistance to All Elements\nMaximum Life\nCasting a damaging Brawling Skill disables it afterwards. When all of these Skills that are on your Action Bar are disabled, they become re-enabled with their Cooldowns refreshed. Brawling Skills you Cast deal x [130%] increased damage for each disabled Skill.\nBarbarian\nDropped By:\nButcher"
    },
@@ -17658,7 +17660,7 @@
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
     "rarity": "legendary",
     "kind": "aspect",
-    "slot": "Ring 1",
+    "slot": "Dual-Wield Weapon 1",
     "tip": "Splinter of the Black Soulstone\nSoul Splinter\nJewelry:50 All Stats\nYour kills absorbs a soul for 10 seconds. Each soul increases your damage by x2.5%, but increases your damage taken by 1%. This effect can stack up to 200 times, but does not refresh."
    },
    "Writhing Aspect": {
@@ -17715,7 +17717,7 @@
     "rarity": "legendary",
     "kind": "legendary",
     "slot": "Boots",
-    "tip": "Aspect of Anger Management\nCodex • Barbarian\nWhile above 50 Primary Resource, deal x [15 - 20%] increased damage and gain Berserking, but lose 3 Primary Resource Regeneration.\nStrength\nMovement Speed\nFury Regeneration\nMaximum Life\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
+    "tip": "Aspect of Anger Management\nCodex • Barbarian\nWhile above 50 Primary Resource, deal x [15 - 20%] increased damage and gain Berserking, but lose 3 Primary Resource Regeneration.\nStrength\nMaximum Life\nMovement Speed\nMaximum Evade Charge\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
    },
    "Aspect of Channeling": {
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
@@ -17868,8 +17870,8 @@
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/ring_of_the_ravenous.png",
     "rarity": "mythic",
     "kind": "mythic",
-    "slot": "Ring 2",
-    "tip": "Splinter of Anguish\nSoul Splinter\nJewelry:4375 Fire Resistance\nYou gain +20% Critical Strike Chance and Attack Speed, but your Primary Resource Costs are increased by 30%."
+    "slot": "Ring 1",
+    "tip": "Splinter of Sin\nSoul Splinter\nJewelry:4375 Lightning Resistance\nYou gain +50% Maximum Health, but your Maximum Primary Resource is reduced by 30%."
    },
    "Arreat's Bearing": {
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/arreat's_bearing.png",
@@ -17952,7 +17954,7 @@
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
     "rarity": "legendary",
     "kind": "aspect",
-    "slot": "Ring 2",
+    "slot": "Bludgeoning Weapon",
     "tip": "Splinter of the Mother\nSoul Splinter\nJewelry:4375 Physical Resistance\nYou are Unhindered. Touching enemies makes them Vulnerable for 10 seconds. After touching 250 enemies, you are Stunned for 4 seconds."
    },
    "Aspect of Inner Calm": {
@@ -18003,6 +18005,13 @@
     "kind": "mythic",
     "slot": "Chest Armor",
     "tip": "Squirt's Blouse\nMythic Unique Chest Armor\nPrimary Core Stat\nFury Regeneration\nMaximum Life\nMaximum Resource\nMaximum Life\nMaximum Resource\nWhile not taking Damage, you take up to 50% and deal up to x [65%] more damage. This bonus is reset upon losing Life."
+   },
+   "Cut to the Bone Aspect": {
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "rarity": "legendary",
+    "kind": "aspect",
+    "slot": "Ring 2",
+    "tip": "Cut to the Bone Aspect\nCodex • Barbarian\nYour Damage Over Time effects deal x [40 - 60%] increased damage to Vulnerable enemies.\nVulnerable Damage Multiplier\nStrength\nCooldown Reduction\nDamage Over Time Multiplier\nCooldown Reduction\n+1 Set count to \nBloodletter's Flow\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    }
   },
   "charms": {
@@ -18222,6 +18231,13 @@
     "mythic": false,
     "unique": false,
     "tip": "Berú of the Bloodletter\nMartial Skill\nBloodletter's Flow\nPhoba of the Bloodletter\nFer of the Bloodletter\nMlor of the Bloodletter\nLinta of the Bloodletter\nBerú of the Bloodletter\nBloodletter's Flow\n(2) Set: Your Bleeding effects last x80% longer and make enemies Vulnerable.\n(3) Set: Gain 30% Maximum Life and 500 Life on Hit.\n(5) Set: Casting a skill that applies Bleeding to enemies has 10% chance to Rupture them for x200% increased damage. Enemies take x200% increased Bleeding damage."
+   },
+   "Linta of the Bloodletter": {
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/bloodletter's_flow.png",
+    "set": "Bloodletter'S Flow",
+    "mythic": false,
+    "unique": false,
+    "tip": "Linta of the Bloodletter\nCore Skills\nBloodletter's Flow\nPhoba of the Bloodletter\nFer of the Bloodletter\nMlor of the Bloodletter\nLinta of the Bloodletter\nBerú of the Bloodletter\nBloodletter's Flow\n(2) Set: Your Bleeding effects last x80% longer and make enemies Vulnerable.\n(3) Set: Gain 30% Maximum Life and 500 Life on Hit.\n(5) Set: Casting a skill that applies Bleeding to enemies has 10% chance to Rupture them for x200% increased damage. Enemies take x200% increased Bleeding damage."
    }
   },
   "seals": {

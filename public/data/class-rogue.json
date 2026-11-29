@@ -16101,7 +16101,8 @@
   "Nightstalker's Aspect": "Nightstalker's Aspect\nCodex • Rogue\nShade Skills deal x [40 - 60%] increased damage and gain a 50% chance to spawn an additional Shade.\nAll Damage Multipler\nCritical Strike Chance\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
   "The Umbracrux": "The Umbracrux\nUnique 1h Dagger\nWeapon Damage\nDexterity\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nCritical Strike Chance\nYour Subterfuge Skills create an attackable Shade Totem for [6 - 8] seconds. Any base damage it takes is replicated onto surrounding enemies at 50% effectiveness.\n\nThis effect is treated as a Trap Skill. You may only have 1 Shade Totem active at a time.\nRogue\nDropped By:\nLord Zir",
   "The Maestro": "The Maestro\nUnique 1h Dagger\nWeapon Damage\nRanks to Twisting Blades\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nTwisting Blades impales an extra set of blades into its target, dealing x [45 - 60%] increased damage and creating additional blades that return to you.\nRogue\nDropped By:\nGrigoire",
-  "Twisting Blades": "Twisting Blades\nRank 15\nCore\nImbueable\nCutthroat\nEnergy Cost: 30\nLucky Hit: 33%\nImpale an enemy with your blades, dealing [107%] damage. After 1.5 seconds the blades return to you, piercing enemies for [250%] damage.\nModifiers\nTwisting Blades' initial impale Executes enemies. Twisting Blades' return damage is also increased by x20%.\nTwisting Blades deals x20% increased damage to Crowd Controlled or Weakened enemies.\nTwisting Blades now cleaves and spirals outward around you for a short time after they return, dealing [99%] damage per hit.\nPhysical Damage\nRequires Dual Wielded weapons"
+  "Twisting Blades": "Twisting Blades\nRank 15\nCore\nImbueable\nCutthroat\nEnergy Cost: 30\nLucky Hit: 33%\nImpale an enemy with your blades, dealing [107%] damage. After 1.5 seconds the blades return to you, piercing enemies for [250%] damage.\nModifiers\nTwisting Blades' initial impale Executes enemies. Twisting Blades' return damage is also increased by x20%.\nTwisting Blades deals x20% increased damage to Crowd Controlled or Weakened enemies.\nTwisting Blades now cleaves and spirals outward around you for a short time after they return, dealing [99%] damage per hit.\nPhysical Damage\nRequires Dual Wielded weapons",
+  "Banished Lord's Talisman": "Banished Lord's Talisman\nCutthroat Skills\nAfter you spend 275 of your Primary Resource, gain 4 stacks of Overpower. Consuming Overpower increases your Critical Strike damage by x [87.1%] for 8 seconds."
  },
  "catalog": {
   "items": {
@@ -16699,6 +16700,13 @@
     "kind": "aspect",
     "slot": "Ring 1",
     "tip": "Breakneck Bandit's Aspect\nCodex • Rogue\nLucky Hit: Cutthroat Skills have up to a 50% chance to Execute enemies.\n\nCutthroat Skills deal x [40 - 55%] increased damage.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nImbuement Potency\n+1 Set count to \nWay of the Blurring Blade\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "Fists of Fate": {
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fists_of_fate.png",
+    "rarity": "mythic",
+    "kind": "mythic",
+    "slot": "Gloves",
+    "tip": "Fists of Fate\nImbuement Skills\nYour attacks randomly deal 1% to [250 - 300%] of their normal damage."
    }
   },
   "charms": {
@@ -16918,6 +16926,13 @@
     "mythic": false,
     "unique": false,
     "tip": "Fer of the Blurring Blade\nCutthroat Skills\nWay of the Blurring Blade\nPhoba of the Blurring Blade\nFer of the Blurring Blade\nMlor of the Blurring Blade\nLinta of the Blurring Blade\nBerú of the Blurring Blade\nWay of the Blurring Blade\n(2) Set: Cutthroat Skills deal x60% increased damage. Stabbing an enemy in the back with a Cutthroat Skill deals x10% increased Critical Strike Damage.\n(3) Set: Casting an Agility Skill grants you 30% Damage Reduction for 8 seconds and Slows Nearby enemy Small Missiles by 80% for 4 seconds.\n(5) Set: After stabbing an enemy in the back or Critically Striking an enemy, your senses heighten, allowing all your hits to count as backstabs and granting x40% increased Cast Speed and x250% increased damage for 4 seconds. Cutthroat Skill backstabs have a 10% chance to make your next Agility Skill free to Cast, up to a maximum of 3."
+   },
+   "Banished Lord's Talisman": {
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
+    "set": "",
+    "mythic": true,
+    "unique": false,
+    "tip": "Banished Lord's Talisman\nCutthroat Skills\nAfter you spend 275 of your Primary Resource, gain 4 stacks of Overpower. Consuming Overpower increases your Critical Strike damage by x [87.1%] for 8 seconds."
    }
   },
   "seals": {

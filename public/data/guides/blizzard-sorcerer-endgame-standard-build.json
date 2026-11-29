@@ -5,31 +5,32 @@
  "build": "Blizzard - Sorcerer",
  "variant": "Standard Build",
  "url": "https://d4builds.gg/builds/blizzard-sorcerer-endgame/?var=0",
- "updated": "September 19, 2026",
+ "updated": "November 29, 2026",
  "author": "",
- "checked": "2026-11-14",
- "tier": "B",
- "short": "Blizzard",
+ "checked": "2026-11-29",
+ "tier": "",
+ "short": "Blizzard - Sorcerer",
  "slots": {
   "helm": {
    "name": "Helm",
    "item": {
-    "name": "Leoric's Crown",
+    "name": "Crown of Lucion",
     "kind": "unique",
     "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/leoric's_crown.png",
-    "tip": "Leoric's Crown\nUnique Helm\nPrimary Core Stat\nMaximum Life\nResource Generation\nCooldown Reduction\nMaximum Life\nThis item counts as Jewelery and increases the effect of any gem socketed into the helm by x [75 - 100%]."
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/crown_of_lucion.png",
+    "tip": "Crown of Lucion\nMythic Unique Helm\nPrimary Core Stat\nMaximum Life\nMaximum Resource\nCooldown Reduction\nMaximum Life\nRanks to Ball Lightning\nEach time you use a Skill with a Primary Resource Cost, gain x [9.75%] increased damage and Resource Cost is increased by +30% for 6 seconds, stacking up to 6 times.\nDropped By:\nAll Bosses, \nAstaroth"
    },
    "affixes": [
     "intelligence",
-    "armor",
+    "life",
     "cdr"
    ],
    "affixNames": [
     "Primary Core Stat",
-    "Stat 2",
-    "Armor",
-    "Cooldown Reduction"
+    "Resource Cost Reduction",
+    "Maximum Life",
+    "Cooldown Reduction",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -39,34 +40,34 @@
    ],
    "aspects": [],
    "sockets": [
-    "Splinter of Hellfire",
-    "Splinter of Pain"
+    "Topaz",
+    "Topaz"
    ],
    "socketArt": {
-    "Splinter of Hellfire": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_hellfire.png",
-    "Splinter of Pain": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_pain.png"
+    "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
    }
   },
   "chest": {
    "name": "Chest Armor",
    "item": {
-    "name": "Raiment of the Sea",
+    "name": "Raiment of the Infinite",
     "kind": "mythic",
     "rarity": "mythic",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/raiment_of_the_sea.png",
-    "tip": "Raiment of the Sea\nMythic Unique Chest Armor\nIntelligence\nRanks to Blizzard\nMaximum Life\nArmor\nMaximum Life\nBlizzard's effects linger on enemies for an additional [156%] of its duration.\nSorcerer\nDropped By:\nVarshan"
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/raiment_of_the_infinite.png",
+    "tip": "Raiment of the Infinite\nMythic Unique Chest Armor\nIntelligence\nMaximum Life\nMaximum Resource\nArmor\nMaximum Life\nTeleport pulls Close enemies to you and you gain [65%] Damage Reduction for 8 seconds.\nSorcerer\nDropped By:\nBartuc"
    },
    "affixes": [
     "intelligence",
-    "ranks:blizzard",
     "life",
+    "resAll",
     "armor"
    ],
    "affixNames": [
     "Intelligence",
-    "Ranks To Blizzard",
     "Maximum Life",
-    "Armor"
+    "Resistance To All Elements",
+    "Armor",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -87,23 +88,30 @@
   "gloves": {
    "name": "Gloves",
    "item": {
-    "name": "Storm Splitter's Aspect",
+    "name": "Blasting Aspect",
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Storm Splitter's Aspect\nCodex • Sorcerer\nYour non-Channeled Shock Skills deal x [30 - 45%] increased damage and have a 15% chance to trigger themselves on Cast.\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDamage Over Time Multiplier\nCooldown Reduction\nDamage Over Time\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Blasting Aspect\nCodex • Sorcerer\nIce Spikes and Meteorites deal x [80 - 100%] increased damage and have +50% increased size.\nIntelligence\nCritical Strike Chance\nCritical Strike Damage Multiplier\nMaximum Resource\nCritical Strike Chance\nTal Rasha's Threefold Way\n: Maximum Mana\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "vulnDamage",
-    "cdr"
+    "critDamage",
+    "intelligence"
    ],
    "affixNames": [
     "Vulnerable Damage Multiplier",
     "All Damage Multiplier",
-    "Damage Over Time Multiplier",
-    "Cooldown Reduction"
+    "Critical Strike Damage Multiplier",
+    "Intelligence",
+    "Horadric Affix"
    ],
-   "tempers": [],
+   "tempers": [
+    [
+     "critDamage",
+     "Worldly Finesse (Offensive)"
+    ]
+   ],
    "aspects": [],
    "sockets": [],
    "socketArt": {}
@@ -115,19 +123,19 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/tibault's_will.png",
-    "tip": "Tibault's Will\nMythic Unique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nMana Regeneration\nMaximum Life\nYou deal x [26%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
+    "tip": "Tibault's Will\nMythic Unique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nMana Regeneration\nMaximum Life\nIntelligence\nYou deal x [26%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "intelligence",
     "life",
-    "armor",
-    "resAll"
+    "armor"
    ],
    "affixNames": [
     "Primary Core Stat",
     "Maximum Life",
     "Armor",
-    "Resistance To All Elements"
+    "Mana Regeneration",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -138,32 +146,34 @@
    "aspects": [],
    "sockets": [
     "Igni",
-    "Kry"
+    "Lac"
    ],
    "socketArt": {
     "Igni": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
-    "Kry": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
+    "Lac": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
    }
   },
   "boots": {
    "name": "Boots",
    "item": {
-    "name": "Great Storm Aspect",
-    "kind": "aspect",
-    "rarity": "legendary",
-    "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
-    "tip": "Great Storm Aspect\nCodex • Sorcerer\nLucky Hit: Lightning damage has up to a 15% chance to grant a stack of Ferocity.\n\nYou gain [10 - 15%] Damage Reduction while you have Ferocity.\nIntelligence\nMovement Speed\nBlizzard\nResistance to All Elements\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
+    "name": "Esu's Heirloom",
+    "kind": "unique",
+    "rarity": "unique",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/esu's_heirloom.png",
+    "tip": "Esu's Heirloom\nMythic Unique Boots\nIntelligence\nMovement Speed\nMaximum Life\nBall Lightning\nMovement Speed\nYour Critical Strike Chance is increased by [52%] of your Movement Speed bonus.\nSorcerer\nDropped By:\nAstaroth"
    },
    "affixes": [
     "intelligence",
     "movementSpeed",
-    "resAll"
+    "ranks:mastery-skills",
+    "life"
    ],
    "affixNames": [
     "Intelligence",
     "Movement Speed",
-    "Blizzard",
-    "Resistance To All Elements"
+    "Mastery Skills",
+    "Maximum Life",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -175,53 +185,68 @@
    "sockets": [],
    "socketArt": {}
   },
-  "2h-weapon": {
-   "name": "2H Weapon",
+  "weapon": {
+   "name": "Weapon",
    "item": {
-    "name": "Aspect of Splintering Energy",
-    "kind": "legendary",
+    "name": "Sunderfrost Aspect",
+    "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Splintering Energy\nCodex • Sorcerer\nYour Shock Skills deal x [120 - 180%] increased damage, but this bonus is reduced by 10% per subsequent hit.\nAll Damage Multiplier\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Skills\nResource Cost Reduction\nAspect of Shredding Blades\n+1 Set count to \nTal Rasha's Threefold Way\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Sunderfrost Aspect\nCodex • Sorcerer\nYour Frost damage is increased by [50 - 75%] against Vulnerable enemies.\nCritical Strike Damage Multiplier\nMaximum Life\nWeapon Damage\nIntelligence\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
-   "affixes": [],
-   "affixNames": [],
-   "tempers": [],
+   "affixes": [
+    "critDamage",
+    "life",
+    "weaponDamage",
+    "intelligence"
+   ],
+   "affixNames": [
+    "Weapon Type",
+    "Critical Strike Damage Multiplier",
+    "Maximum Life",
+    "Weapon Damage",
+    "Intelligence",
+    "Horadric Affix"
+   ],
+   "tempers": [
+    [
+     "critChance",
+     "Worldly Destruction (Weapons)"
+    ]
+   ],
    "aspects": [],
    "sockets": [
-    "Topaz",
+    "Sapphire",
     "Topaz"
    ],
    "socketArt": {
+    "Sapphire": "https://sunderarmor.com/DIABLO4/Gems/grand-sapphire.png",
     "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
    }
   },
   "amulet": {
    "name": "Amulet",
    "item": {
-    "name": "Aspect of Elemental Constellation",
+    "name": "Aspect of Merciless Cold",
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Elemental Constellation\nSorcerer\nWhile you have an equal number of Frost, Pyromancy, and Shock Skills equipped, you deal [45 - 60%] increased damage.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nAttack Speed\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Merciless Cold\nCodex • Sorcerer\nYour Cold direct damage causes enemies to take [10 - 15%] increased Cold damage for 4 seconds, stacking up to 10 times.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCooldown Reduction\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
+    "critDamage",
     "vulnDamage",
-    "cdr"
+    "intelligence"
    ],
    "affixNames": [
-    "Damage Over Time Multiplier",
+    "Critical Strike Damage Multiplier",
     "Vulnerable Damage Multiplier",
-    "Cooldown Reduction",
+    "Intelligence",
     "All Damage Multiplier",
-    "Aspect Of Shredding Blades"
+    "Aspect Of Biting Cold",
+    "+1 Set Count To Breath Of The Frozen Sea"
    ],
-   "tempers": [
-    [
-     "cdr",
-     "Worldly Stability (Resource)"
-    ]
-   ],
+   "tempers": [],
    "aspects": [],
    "sockets": [
     "Splinter of the Black Soulstone"
@@ -233,21 +258,24 @@
   "ring1": {
    "name": "Ring 1",
    "item": {
-    "name": "Aspect of Elemental Attunement",
-    "kind": "legendary",
-    "rarity": "legendary",
-    "art": "https://sunderarmor.com/DIABLO4/Codex/1/resource.png",
-    "tip": "Aspect of Elemental Attunement\nCodex • Sorcerer\nLucky Hit: Up to a 20% chance to reduce the Cooldown of one of your Defensive Skills by [8 - 10] seconds.\nAttack Speed\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nCooldown Reduction\n+1 Set count to \nTal Rasha's Threefold Way\nRing, Amulet (+50%)"
+    "name": "Blue Rose",
+    "kind": "unique",
+    "rarity": "unique",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/blue_rose.png",
+    "tip": "Splinter of the Black Soulstone\nSoul Splinter\nJewelry:50 All Stats\nYour kills absorbs a soul for 10 seconds. Each soul increases your damage by x2.5%, but increases your damage taken by 1%. This effect can stack up to 200 times, but does not refresh."
    },
    "affixes": [
-    "vulnDamage",
+    "intelligence",
+    "ranks:frost-skills",
+    "critDamage",
     "cdr"
    ],
    "affixNames": [
-    "All Damage Multiplier",
-    "Vulnerable Damage Multiplier",
-    "Damage Over Time Multiplier",
-    "Cooldown Reduction"
+    "Intelligence",
+    "Ranks To Frost Skills",
+    "Critical Strike Damage Multiplier",
+    "Cooldown Reduction",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -266,21 +294,24 @@
   "ring2": {
    "name": "Ring 2",
    "item": {
-    "name": "Thundergod's Blessing",
-    "kind": "unique",
-    "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/thundergod's_blessing.png",
-    "tip": "Splinter of the Mother\nSoul Splinter\nJewelry:4375 Physical Resistance\nYou are Unhindered. Touching enemies makes them Vulnerable for 10 seconds. After touching 250 enemies, you are Stunned for 4 seconds."
+    "name": "Lingering Aspect",
+    "kind": "aspect",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Lingering Aspect\nCodex • Sorcerer\nYour Mastery Skills deal x [30 - 40%] increased damage every second they are active.\nLightning Damage Multiplier\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Skills\nCooldown Reduction\nAspect of Shredding Blades\n+1 Set count to \nTal Rasha's Threefold Way\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "vulnDamage",
+    "critDamage",
+    "intelligence",
     "cdr"
    ],
    "affixNames": [
     "Vulnerable Damage Multiplier",
-    "Lightning Damage Multiplier",
-    "Damage Over Time Multiplier",
-    "Cooldown Reduction"
+    "Critical Strike Damage Multiplier",
+    "Intelligence",
+    "Cooldown Reduction",
+    "+1 Set Count To Tal Rasha's Threefold Way"
    ],
    "tempers": [
     [
@@ -294,6 +325,42 @@
    ],
    "socketArt": {
     "Splinter of the Mother": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_the_mother.png"
+   }
+  },
+  "offhand": {
+   "name": "Offhand",
+   "item": {
+    "name": "Aspect of the Frozen Wake",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Aspect of the Frozen Wake\nSorcerer\nForming an Ice Spike increases their damage by x [3 - 4%] for 2 seconds, stacking up to 30 times.\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nCritical Strike Chance\nCooldown Reduction\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "affixes": [
+    "critDamage",
+    "weaponDamage",
+    "cdr",
+    "intelligence"
+   ],
+   "affixNames": [
+    "Critical Strike Damage Multiplier",
+    "Weapon Damage",
+    "Cooldown Reduction",
+    "Intelligence",
+    "Horadric Affix"
+   ],
+   "tempers": [
+    [
+     "critChance",
+     "Worldly Destruction (Weapons)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Sapphire"
+   ],
+   "socketArt": {
+    "Sapphire": "https://sunderarmor.com/DIABLO4/Gems/grand-sapphire.png"
    }
   }
  },
@@ -314,101 +381,105 @@
    "tip": "Igni\nLegendary Rune of Ritual\nGain: 25 Offering\nStores offering every 0.3 seconds. Cast a non-Basic Skill to gain the stored offering. (Up to 500 Offering)."
   },
   {
-   "name": "Kry",
+   "name": "Lac",
    "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
-   "tip": "Kry\nMagic Rune of Invocation\nRequires: 300 Offering (Overflow: Increased size)\nCooldown: 3 seconds\nInvoke the Spiritborn's Vortex, dealing damage and Pulling In enemies."
+   "tip": "Lac\nRare Rune of Invocation\nRequires: 600 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Barbarian's Challenging Shout Skill, taunting enemies and reducing your damage taken for 3 seconds."
   }
  ],
  "talisman": {
-  "seal": null,
+  "seal": {
+   "name": "Seal of the Diamond Mind",
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal.png",
+   "affix": "",
+   "tip": "Seal of the Diamond Mind of the Diamond Mind\nReduces the number of Charms needed for Set bonuses by 1 (to a minimum of 2)"
+  },
   "charms": [
    {
-    "name": "Fer of Wild Lightning",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/cain's_wild_lightning.png",
-    "set": "Cain'S Wild Lightning",
+    "name": "Berú of the Threefold",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/tal_rasha's_threefold_way.png",
+    "set": "Tal Rasha'S Threefold Way",
     "mythic": false,
-    "affix": "Shock Skills",
-    "tip": "Fer of Wild Lightning\nShock Skills\nCain's Wild Lightning\nPhoba of Wild Lightning\nFer of Wild Lightning\nMlor of Wild Lightning\nLinta of Wild Lightning\nBerú of Wild Lightning\nCain's Wild Lightning\n(2) Set: Shock Skills gain Wild Strikes, increasing their damage by a random amount between x1% and x125%.\n(3) Set: When Wild Strikes grants its maximum damage bonus, trigger a Lightning Bolt that repeats the damage and Stuns enemies for 1 second.\n(5) Set: Wild Strike's maximum damage bonus is increased to x750%, and now rolls its bonus an additional time, using the higher result. If one roll is maximum, trigger 2 Lightning Bolts."
+    "affix": "Frost Skills",
+    "tip": "Berú of the Threefold\nFrost Skills\nTal Rasha's Threefold Way\nPhoba of the Threefold\nFer of the Threefold\nMlor of the Threefold\nLinta of the Threefold\nBerú of the Threefold\nTal Rasha's Threefold Way\n(2) Set: Once per Cast, damaging enemies draws on Tal Rasha's power, triggering a Mastery Skill, each element has a 6 second Cooldown: - Frost Skills trigger Blizzard - Pyromancy Skills trigger Meteor - Shock Skills trigger Ball Lightning\n(3) Set: Casts and damage grant 30% All Resistances per element for 12 seconds.\n(5) Set: Tal Rasha's power now unleashes all Mastery Skills and grants a different element x100% increased damage for 12 seconds, stacking up to 2 times."
    },
    {
-    "name": "Linta of Wild Lightning",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/cain's_wild_lightning.png",
-    "set": "Cain'S Wild Lightning",
+    "name": "Fer of the Threefold",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/tal_rasha's_threefold_way.png",
+    "set": "Tal Rasha'S Threefold Way",
     "mythic": false,
-    "affix": "Shock Skills",
-    "tip": "Linta of Wild Lightning\nShock Skills\nCain's Wild Lightning\nPhoba of Wild Lightning\nFer of Wild Lightning\nMlor of Wild Lightning\nLinta of Wild Lightning\nBerú of Wild Lightning\nCain's Wild Lightning\n(2) Set: Shock Skills gain Wild Strikes, increasing their damage by a random amount between x1% and x125%.\n(3) Set: When Wild Strikes grants its maximum damage bonus, trigger a Lightning Bolt that repeats the damage and Stuns enemies for 1 second.\n(5) Set: Wild Strike's maximum damage bonus is increased to x750%, and now rolls its bonus an additional time, using the higher result. If one roll is maximum, trigger 2 Lightning Bolts."
+    "affix": "Frost Skills",
+    "tip": "Fer of the Threefold\nFrost Skills\nTal Rasha's Threefold Way\nPhoba of the Threefold\nFer of the Threefold\nMlor of the Threefold\nLinta of the Threefold\nBerú of the Threefold\nTal Rasha's Threefold Way\n(2) Set: Once per Cast, damaging enemies draws on Tal Rasha's power, triggering a Mastery Skill, each element has a 6 second Cooldown: - Frost Skills trigger Blizzard - Pyromancy Skills trigger Meteor - Shock Skills trigger Ball Lightning\n(3) Set: Casts and damage grant 30% All Resistances per element for 12 seconds.\n(5) Set: Tal Rasha's power now unleashes all Mastery Skills and grants a different element x100% increased damage for 12 seconds, stacking up to 2 times."
    },
    {
-    "name": "Blood-Mad Idol",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
+    "name": "Linta of the Threefold",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/tal_rasha's_threefold_way.png",
+    "set": "Tal Rasha'S Threefold Way",
+    "mythic": false,
+    "affix": "Frost Skills",
+    "tip": "Linta of the Threefold\nFrost Skills\nTal Rasha's Threefold Way\nPhoba of the Threefold\nFer of the Threefold\nMlor of the Threefold\nLinta of the Threefold\nBerú of the Threefold\nTal Rasha's Threefold Way\n(2) Set: Once per Cast, damaging enemies draws on Tal Rasha's power, triggering a Mastery Skill, each element has a 6 second Cooldown: - Frost Skills trigger Blizzard - Pyromancy Skills trigger Meteor - Shock Skills trigger Ball Lightning\n(3) Set: Casts and damage grant 30% All Resistances per element for 12 seconds.\n(5) Set: Tal Rasha's power now unleashes all Mastery Skills and grants a different element x100% increased damage for 12 seconds, stacking up to 2 times."
+   },
+   {
+    "name": "Berú of the Frozen Sea",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/breath_of_the_frozen_sea.png",
+    "set": "Breath of the Frozen Sea",
+    "mythic": false,
+    "affix": "Frost Skills",
+    "tip": "Berú of the Frozen Sea\nFrost Skills\nBreath of the Frozen Sea\nPhoba of the Frozen Sea\nFer of the Frozen Sea\nMlor of the Frozen Sea\nLinta of the Frozen Sea\nBerú of the Frozen Sea\nBreath of the Frozen Sea\n(2) Set: Frost Skills deal 70% of their direct damage as bonus Frostbite over 12 seconds.\n(3) Set: You cannot be Chilled or Frozen. Your Maximum Life and Barrier generation is increased by x30%.\n(5) Set: Frost Skill damage is increased by x200%. Freezing enemies or when enemies become Unstoppable consumes all Frostbite on them, dealing its remaining damage instantly. Mana Cost of Frost skills reduced by 30%."
+   },
+   {
+    "name": "Hellfire Torch",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
     "set": "",
-    "mythic": false,
-    "unique": true,
-    "affix": "",
-    "tip": "Blood-Mad Idol\nYou are always Berserking but take x200% increased damage as Burning over 8 seconds. While Burning, Berserking grants an additional x [80 - 100%] increased damage."
+    "mythic": true,
+    "affix": "20% All Stats",
+    "tip": "Hellfire Torch\n20% All Stats\n20% Resistance to All Elements\n4 to All Skills\nCan equip 1 more Unique Charm\n+1 Set count to Breath of the Frozen Sea"
    },
    {
-    "name": "Berú of Wild Lightning",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/cain's_wild_lightning.png",
-    "set": "Cain'S Wild Lightning",
+    "name": "Fer of the Frozen Sea",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/breath_of_the_frozen_sea.png",
+    "set": "Breath of the Frozen Sea",
     "mythic": false,
-    "affix": "Shock Skills",
-    "tip": "Berú of Wild Lightning\nShock Skills\nCain's Wild Lightning\nPhoba of Wild Lightning\nFer of Wild Lightning\nMlor of Wild Lightning\nLinta of Wild Lightning\nBerú of Wild Lightning\nCain's Wild Lightning\n(2) Set: Shock Skills gain Wild Strikes, increasing their damage by a random amount between x1% and x125%.\n(3) Set: When Wild Strikes grants its maximum damage bonus, trigger a Lightning Bolt that repeats the damage and Stuns enemies for 1 second.\n(5) Set: Wild Strike's maximum damage bonus is increased to x750%, and now rolls its bonus an additional time, using the higher result. If one roll is maximum, trigger 2 Lightning Bolts."
-   },
-   {
-    "name": "Mlor of Wild Lightning",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/cain's_wild_lightning.png",
-    "set": "Cain'S Wild Lightning",
-    "mythic": false,
-    "affix": "Shock Skills",
-    "tip": "Mlor of Wild Lightning\nShock Skills\nCain's Wild Lightning\nPhoba of Wild Lightning\nFer of Wild Lightning\nMlor of Wild Lightning\nLinta of Wild Lightning\nBerú of Wild Lightning\nCain's Wild Lightning\n(2) Set: Shock Skills gain Wild Strikes, increasing their damage by a random amount between x1% and x125%.\n(3) Set: When Wild Strikes grants its maximum damage bonus, trigger a Lightning Bolt that repeats the damage and Stuns enemies for 1 second.\n(5) Set: Wild Strike's maximum damage bonus is increased to x750%, and now rolls its bonus an additional time, using the higher result. If one roll is maximum, trigger 2 Lightning Bolts."
-   },
-   {
-    "name": "Phoba of Wild Lightning",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/cain's_wild_lightning.png",
-    "set": "Cain'S Wild Lightning",
-    "mythic": false,
-    "affix": "Shock Skills",
-    "tip": "Phoba of Wild Lightning\nShock Skills\nCain's Wild Lightning\nPhoba of Wild Lightning\nFer of Wild Lightning\nMlor of Wild Lightning\nLinta of Wild Lightning\nBerú of Wild Lightning\nCain's Wild Lightning\n(2) Set: Shock Skills gain Wild Strikes, increasing their damage by a random amount between x1% and x125%.\n(3) Set: When Wild Strikes grants its maximum damage bonus, trigger a Lightning Bolt that repeats the damage and Stuns enemies for 1 second.\n(5) Set: Wild Strike's maximum damage bonus is increased to x750%, and now rolls its bonus an additional time, using the higher result. If one roll is maximum, trigger 2 Lightning Bolts."
+    "affix": "Frost Skills",
+    "tip": "Fer of the Frozen Sea\nFrost Skills\nBreath of the Frozen Sea\nPhoba of the Frozen Sea\nFer of the Frozen Sea\nMlor of the Frozen Sea\nLinta of the Frozen Sea\nBerú of the Frozen Sea\nBreath of the Frozen Sea\n(2) Set: Frost Skills deal 70% of their direct damage as bonus Frostbite over 12 seconds.\n(3) Set: You cannot be Chilled or Frozen. Your Maximum Life and Barrier generation is increased by x30%.\n(5) Set: Frost Skill damage is increased by x200%. Freezing enemies or when enemies become Unstoppable consumes all Frostbite on them, dealing its remaining damage instantly. Mana Cost of Frost skills reduced by 30%."
    }
   ]
  },
  "skills": {
   "bar": [
    {
-    "name": "Unstable Currents",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/unstable_currents.png",
-    "tip": "Unstable Currents\nRank 15\nUltimate\nShock\nCooldown: 120 seconds\nLightning surges within you for [14] seconds. Whenever you Cast, trigger a random Skill:\nBall Lightning\nChain Lightning\nCharged Bolts\nLightning Spear\nModifiers\nUnstable Currents' Cooldown is reduced to 100 seconds.\nUnstable Currents now has a [35%] chance to trigger twice.\nLightning Damage"
+    "name": "Deep Freeze",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/deep_freeze.png",
+    "tip": "Deep Freeze\nRank 2\nUltimate\nFrost\nCooldown: 60 seconds\nLucky Hit: 5%\nEncase yourself in ice and become Immune for 4 seconds, Chilling surrounding enemies for 13% and continuously dealing [57%] damage to them. When Deep Freeze ends, you explode for an additional [198%] damage.\nCasting Deep Freeze again ends the effect early.\nModifiers\nDamage makes enemies Vulnerable and Weakened for 8 seconds.\nCooldown speed is increased by 50% while you have a Barrier.\nDeep Freeze's continuous and final explosion damage become Frostbite damage that deals [462%] and [1584%] damage over 4 seconds respectively.\nThis Frostbite damage Chills for 100% over 4 seconds and will remove Unstoppable from enemies.\nCold Damage"
    },
    {
     "name": "Teleport",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/teleport_blaze.png",
-    "tip": "Teleport\nRank 1\nDefensive\nShock\nMobility\nCooldown: 10 seconds\nLucky Hit: 65%\nTransform into lightning and surge to the target location, dealing [35%] damage around you upon arrival.\nModifiers\nTeleport Weakens enemies for 4 seconds.\nTeleport grants 2 stack of Ferocity if it hits an enemy.\nTeleport becomes a Pyromancy Skill that deals [60%] Fire damage.\nTeleport now only dashes you forward a short distance and will consume 1 stack of Overpower to refund its Cooldown.\nLightning Damage"
+    "tip": "Teleport\nRank 1\nDefensive\nShock\nMobility\nCooldown: 10 seconds\nLucky Hit: 65%\nTransform into lightning and surge to the target location, dealing [35%] damage around you upon arrival.\nModifiers\nTeleport increases your Movement Speed by +10% for 4 seconds and grants Unstoppable.\nTeleport grants 2 stack of Ferocity if it hits an enemy.\nTeleport becomes a Pyromancy Skill that deals [60%] Fire damage.\nTeleport now only dashes you forward a short distance and will consume 1 stack of Overpower to refund its Cooldown.\nLightning Damage"
    },
    {
     "name": "Ice Armor",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/ice_armor.png",
-    "tip": "Ice Armor\nRank 1\nDefensive\nFrost\nCooldown: 20 seconds\nA Barrier of ice forms around you for 4 seconds, absorbing [30%] of your Maximum Life in damage.\nModifiers\nIce Armor's Cooldown is reduced to 16 seconds.\nIce Armor's duration is increased to 5 seconds and its Barrier amount is increased by x20%.\nIce Armor grants Unstoppable for 1 second and increases your Armor by [50%] while active."
+    "tip": "Ice Armor\nRank 11\nDefensive\nFrost\nCooldown: 20 seconds\nA Barrier of ice forms around you for 4 seconds, absorbing [63%] of your Maximum Life in damage.\nModifiers\nIce Armor's Cooldown is reduced to 16 seconds.\nIce Armor's duration is increased to 5 seconds and its Barrier amount is increased by x20%.\nIce Armor grants Unstoppable for 1 second and increases your Armor by [105%] while active."
    },
    {
-    "name": "Flame Shield",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/flame_shield.png",
-    "tip": "Flame Shield\nRank 1\nDefensive\nPyromancy\nCooldown: 20 seconds\nLucky Hit: 35%\nEngulf yourself in flames for 1 seconds, becoming Immune and dealing [80%] Burning damage over 4 seconds to surrounding enemies.\nModifiers\nFlame Shield's Cooldown is reduced by 4 seconds.\nFlame Shield increases your minimum Overpower by 1 for 2 seconds.\nFlame Shield rains down 5 Meteorites per second that deal [9%] damage.\nFire Damage"
+    "name": "Familiar",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/familiar_fast_as_lightning.png",
+    "tip": "Familiar\nRank 1\nConjuration\nPyromancy\nSummon\nCharges: 3\nCharge Cooldown: 12 seconds\nLucky Hit: 10%\nSummon a Fire Familiar for 8 seconds. It seeks enemies and periodically explodes, dealing [70%] damage.\nYou may have up to 6 Familiars active at a time.\nModifiers\nFamiliar's explosion radius is increased by 50%.\nFamiliar's duration is increased by 4 seconds.\nCasting Familiar Grants 1 stack of Overpower.\nEach active Familiar increases your Lucky Hit Chance from Pyromancy Skills by 1%."
    },
    {
     "name": "Blizzard",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/blizzard_static_field.png",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/blizzard.png",
     "tip": "Blizzard\nRank 15\nMastery\nFrost\nCore\nMana Cost: 40\nLucky Hit: 33%\nCall forth a frigid blizzard that deals [893%] Frostbite damage and continually Chills enemies for 100% over 4 seconds.\nModifiers\nBlizzard deals x30% increased damage to Crowd Controlled enemies.\nBlizzard now seeks enemies and its duration is increased by 50%.\nBlizzard becomes a Shock Skill, deals [1339%] Sparking damage over 1 seconds, and costs 15 Mana.\nBlizzard periodically Stuns enemies for 0.25 seconds.\nCold Damage"
    },
    {
     "name": "Hydra",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/hydra_frigid_hydra.png",
-    "tip": "Hydra\nEnchantment\nAfter spending 200 Mana, a 5-headed Hydra spawns for 10 seconds."
+    "tip": "Hydra\nRank 1\nConjuration\nPyromancy\nSummon\nMana Cost: 20\nLucky Hit: 5%\nSummon a 3-headed hydra for 10 seconds. Each head spits fire at enemies, dealing [35%] damage.\nYou may have up to 1 Hydra active at a time.\nModifiers\nHydra gains 1 head for every 2 Overpower you have on Cast.\nHydra reduces the Cooldown of a random Skill by 0.3 seconds whenever it attacks.\nHydra becomes a Frost Skill that deals [44%] Cold damage.\nHydra's attacks pierce enemies and Chill for 15%.\nFire Damage"
    },
    {
-    "name": "Lightning Spear",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/lightning_spear.png",
-    "tip": "Lightning Spear\nRank 15\nConjuration\nShock\nSummon\nCooldown: 20 seconds\nLucky Hit: 5%\nSummon a spear of lightning that seeks out enemies for 6 seconds, dealing [306%] damage per hit.\nYou may have up to 12 Lightning Spears active at a time.\nModifiers\nWhen a Lightning Spear Critically Strikes, its duration is increased by 0.1 seconds.\nLightning Spear gains 10% increased Critical Strike Chance.\nLightning Spear arcs to 2 additional surrounding targets dealing [122%] damage. Critical Strikes greatly increase the range of the arcs.\nLightning Damage"
+    "name": "Hydra",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/hydra.png",
+    "tip": "Hydra\nRank 1\nConjuration\nPyromancy\nSummon\nMana Cost: 20\nLucky Hit: 5%\nSummon a 3-headed hydra for 10 seconds. Each head spits fire at enemies, dealing [35%] damage.\nYou may have up to 1 Hydra active at a time.\nModifiers\nHydra gains 1 head for every 2 Overpower you have on Cast.\nHydra reduces the Cooldown of a random Skill by 0.3 seconds whenever it attacks.\nHydra becomes a Frost Skill that deals [44%] Cold damage.\nHydra's attacks pierce enemies and Chill for 15%.\nFire Damage"
    },
    {
     "name": "Blizzard",
@@ -416,84 +487,45 @@
     "tip": "Blizzard\nRank 15\nMastery\nFrost\nCore\nMana Cost: 40\nLucky Hit: 33%\nCall forth a frigid blizzard that deals [893%] Frostbite damage and continually Chills enemies for 100% over 4 seconds.\nModifiers\nBlizzard deals x30% increased damage to Crowd Controlled enemies.\nBlizzard now seeks enemies and its duration is increased by 50%.\nBlizzard becomes a Shock Skill, deals [1339%] Sparking damage over 1 seconds, and costs 15 Mana.\nBlizzard periodically Stuns enemies for 0.25 seconds.\nCold Damage"
    }
   ],
-  "prime": [
-   {
-    "name": "Siege Engine",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/siege-engine.png",
-    "main": false,
-    "tip": "Siege Engine\nPrime Evil Power\nIce of Excidium has a chance to grant Attunement while in the Undercity."
-   },
-   {
-    "name": "Cold Blood",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/cold-blood.png",
-    "main": false,
-    "tip": "Cold Blood\nPrime Evil Power\nIce of Excidium generates 50 Primary Resource."
-   },
-   {
-    "name": "Grisly Trophies",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/grisly-trophies.png",
-    "main": false,
-    "tip": "Grisly Trophies\nPrime Evil Power\nIce of Exidium causes Bosses to have a 30% chance to drop an additional Boss Trophy when killed."
-   },
-   {
-    "name": "Ice of Excidium",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/ice-of-excidium.png",
-    "main": true,
-    "tip": "Ice of Excidium\nMain Prime Evil Power\nBaal's power bursts forth from you, periodically unleashing a blast of ice, dealing X Cold damage and smaller projectiles that deal X damage."
-   },
-   {
-    "name": "Seizing Frost",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/seizing-frost.png",
-    "main": false,
-    "tip": "Seizing Frost\nPrime Evil Power\nIce of Exidium Chills enemies for 10% and makes them Vulnerable for 5 seconds. Smaller projectiles Chill for half as much."
-   },
-   {
-    "name": "Shattered Flesh",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/shattered-flesh.png",
-    "main": false,
-    "tip": "Shattered Flesh\nPrime Evil Power\nWhen an enemy is first hit by Ice of Exidiumm it deals an additonal 20% of their Maximum Life over 4 seconds. This damage cannot be increased."
-   },
-   {
-    "name": "Thrill of Ruin",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/thrill-of-ruin.png",
-    "main": false,
-    "tip": "Thrill of Ruin\nPrime Evil Power\nKilling enemies can fill you with Thrill of Ruin for 5 seconds, dramatically increasing the number of Ice of Exidium blasts you unleash."
-   }
-  ],
+  "prime": [],
   "soulShard": [],
   "tree": {
-   "1182,1240": 1,
-   "1238,1058": 1,
-   "1422,1151": 1,
-   "1275,1241": 1,
    "1386,1350": 1,
    "1441,1223": 1,
    "1589,1371": 1,
    "1478,1407": 1,
    "1384,1519": 15,
-   "1497,1462": 1,
+   "1450,1461": 1,
    "1589,1499": 1,
    "1479,1645": 1,
-   "1184,1626": 10,
-   "1247,1627": 1,
-   "1387,1665": 1,
-   "1276,1811": 1,
-   "615,1670": 1,
+   "615,1670": 6,
    "512,1544": 1,
    "410,1691": 1,
    "474,1727": 1,
-   "613,2079": 1,
-   "502,2022": 1,
-   "410,2060": 1,
-   "474,2205": 1,
+   "873,1874": 15,
+   "926,1763": 1,
+   "1110,1851": 1,
+   "963,1985": 1,
+   "744,2407": 1,
+   "687,2297": 1,
+   "539,2464": 1,
+   "604,2518": 1,
+   "818,2573": 1,
+   "751,2575": 1,
+   "612,2611": 1,
+   "676,2756": 1,
+   "1001,2574": 1,
+   "1112,2575": 1,
+   "1203,2723": 1,
+   "1140,2758": 1,
    "1073,2407": 15,
    "1175,2297": 1,
-   "1277,2463": 1,
+   "1312,2410": 1,
    "1213,2520": 1,
-   "1074,3052": 15,
-   "1177,2923": 1,
-   "1278,3110": 1,
-   "1213,3181": 1
+   "743,3051": 1,
+   "639,2924": 1,
+   "503,3053": 1,
+   "651,3181": 1
   }
  },
  "paragon": [
@@ -553,24 +585,24 @@
     "5,13",
     "5,14",
     "6,13",
-    "7,9",
-    "7,10",
-    "7,11",
-    "7,12",
     "7,13",
-    "8,9",
     "8,13",
+    "9,7",
+    "9,8",
     "9,9",
     "9,10",
     "9,13",
+    "10,7",
     "10,10",
     "10,13",
     "11,2",
     "11,3",
     "11,4",
+    "11,7",
     "11,13",
     "11,14",
     "12,4",
+    "12,7",
     "12,13",
     "13,4",
     "13,5",
@@ -587,62 +619,65 @@
    ]
   },
   {
-   "name": "Static Surge",
-   "glyph": "Eliminator",
+   "name": "Icefall",
+   "glyph": "Elementalist",
    "x": 1,
    "y": -1,
-   "rotate": 90,
+   "rotate": 270,
    "on": [
-    "4,15",
+    "2,8",
+    "2,9",
+    "2,10",
+    "2,11",
+    "2,12",
+    "2,13",
+    "2,14",
+    "2,15",
+    "3,7",
+    "3,8",
+    "3,10",
+    "3,15",
+    "3,16",
+    "4,6",
+    "4,7",
     "4,16",
-    "5,15",
+    "5,16",
+    "6,12",
+    "6,13",
     "6,14",
     "6,15",
-    "7,5",
-    "7,6",
-    "7,7",
-    "7,8",
-    "7,13",
-    "7,14",
-    "8,6",
-    "8,8",
-    "8,13",
-    "9,8",
-    "9,11",
-    "9,12",
-    "9,13",
-    "10,8",
-    "10,13",
-    "11,2",
-    "11,7",
-    "11,8",
-    "11,13",
-    "12,2",
-    "12,3",
-    "12,4",
-    "12,5",
+    "6,16",
+    "6,17",
+    "6,18",
+    "7,11",
+    "7,12",
+    "7,18",
+    "8,16",
+    "8,17",
+    "8,18",
+    "9,15",
+    "9,16",
+    "9,17",
+    "9,18",
+    "10,14",
+    "10,15",
+    "10,18",
+    "11,14",
+    "11,18",
+    "11,19",
+    "11,20",
     "12,8",
-    "12,13",
-    "13,5",
+    "12,9",
+    "12,10",
+    "12,11",
+    "12,14",
     "13,8",
-    "13,13",
-    "14,5",
-    "14,8",
+    "13,11",
+    "13,14",
+    "14,11",
+    "14,12",
     "14,13",
-    "15,5",
-    "15,6",
-    "15,7",
-    "15,8",
-    "15,9",
-    "15,10",
-    "15,11",
-    "15,12",
-    "15,13",
-    "16,11",
-    "17,11",
-    "18,11",
-    "19,11",
-    "20,11"
+    "14,14"
    ]
   },
   {
@@ -650,8 +685,13 @@
    "glyph": "Unleash",
    "x": 1,
    "y": -2,
-   "rotate": 90,
+   "rotate": 270,
    "on": [
+    "2,7",
+    "2,8",
+    "2,9",
+    "2,10",
+    "2,11",
     "3,7",
     "4,7",
     "4,8",
@@ -690,23 +730,17 @@
     "11,10",
     "11,12",
     "11,13",
-    "11,20",
     "12,8",
     "12,9",
     "12,10",
     "12,13",
     "12,16",
-    "12,20",
     "13,8",
     "13,9",
     "13,13",
     "13,14",
     "13,15",
     "13,16",
-    "13,17",
-    "13,18",
-    "13,19",
-    "13,20",
     "14,9",
     "14,13",
     "15,13",
@@ -723,55 +757,64 @@
    ]
   },
   {
-   "name": "Fundamental Release",
-   "glyph": "Elementalist",
-   "x": 1,
-   "y": -3,
-   "rotate": 90,
+   "name": "Searing Heat",
+   "glyph": "Stalagmite",
+   "x": 0,
+   "y": -2,
+   "rotate": 0,
    "on": [
-    "6,8",
-    "6,14",
-    "7,8",
-    "7,9",
-    "7,10",
-    "7,11",
-    "7,12",
-    "7,13",
-    "7,14",
-    "8,8",
-    "8,13",
-    "9,6",
+    "3,16",
+    "4,16",
+    "5,16",
+    "6,16",
+    "6,17",
+    "6,18",
+    "6,19",
+    "7,16",
+    "8,6",
+    "8,7",
+    "8,16",
     "9,7",
     "9,8",
-    "9,13",
-    "9,17",
-    "9,18",
-    "9,19",
-    "10,6",
-    "10,13",
+    "9,16",
+    "10,8",
+    "10,9",
     "10,16",
-    "10,17",
-    "10,19",
-    "11,5",
-    "11,6",
-    "11,13",
+    "11,9",
     "11,16",
     "11,17",
+    "11,18",
     "11,19",
     "11,20",
-    "12,11",
-    "12,12",
-    "12,13",
-    "12,14",
-    "12,15",
+    "12,8",
+    "12,9",
+    "12,10",
     "12,16",
+    "13,7",
+    "13,8",
+    "13,10",
     "13,11",
-    "14,11",
-    "15,11",
-    "16,11",
-    "16,12",
-    "16,13",
-    "16,14"
+    "13,12",
+    "13,16",
+    "14,7",
+    "14,12",
+    "14,13",
+    "14,15",
+    "14,16",
+    "15,6",
+    "15,7",
+    "15,13",
+    "15,14",
+    "15,15",
+    "16,6",
+    "16,14",
+    "17,5",
+    "17,6",
+    "17,14",
+    "18,3",
+    "18,4",
+    "18,5",
+    "19,3"
    ]
   }
  ]

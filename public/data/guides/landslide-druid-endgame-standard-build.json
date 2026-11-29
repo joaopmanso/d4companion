@@ -5,20 +5,20 @@
  "build": "Landslide - Druid",
  "variant": "Standard Build",
  "url": "https://d4builds.gg/builds/landslide-druid-endgame/?var=0",
- "updated": "November 28, 2026",
+ "updated": "November 29, 2026",
  "author": "",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "tier": "",
  "short": "Landslide - Druid",
  "slots": {
   "helm": {
    "name": "Helm",
    "item": {
-    "name": "Snowveiled Aspect",
-    "kind": "aspect",
+    "name": "Aspect of Glynn's Anvil",
+    "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
-    "tip": "Snowveiled Aspect\nCodex • Druid\nWhile you have a Barrier, gain [20 - 30%] Damage Reduction.\nWillpower\nMaximum Life\nArmor\nResource Generation\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+    "tip": "Aspect of Glynn's Anvil\nDruid\nYour maximum Resolve is increased by 2 and you gain [3 - 4%] Damage Reduction per Resolve up to x40%.\nWillpower\nMaximum Life\nArmor\nSpirit Regeneration\nMaximum Resolve Stacks\nCritical Strike Chance\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
     "willpower",
@@ -33,12 +33,7 @@
     "Resource Generation",
     "Horadric Affix"
    ],
-   "tempers": [
-    [
-     "life",
-     "Worldly Endurance (Defensive)"
-    ]
-   ],
+   "tempers": [],
    "aspects": [],
    "sockets": [
     "Sapphire",
@@ -70,12 +65,7 @@
     "Resistance To All Elements",
     "Horadric Affix"
    ],
-   "tempers": [
-    [
-     "life",
-     "Worldly Endurance (Defensive)"
-    ]
-   ],
+   "tempers": [],
    "aspects": [],
    "sockets": [
     "Cir",
@@ -134,12 +124,7 @@
     "Resistance To All Elements",
     "Horadric Affix"
    ],
-   "tempers": [
-    [
-     "life",
-     "Worldly Endurance (Defensive)"
-    ]
-   ],
+   "tempers": [],
    "aspects": [],
    "sockets": [
     "Igni",
@@ -162,13 +147,12 @@
    "affixes": [
     "willpower",
     "life",
-    "armor",
     "movementSpeed"
    ],
    "affixNames": [
     "Willpower",
     "Maximum Life",
-    "Armor",
+    "Spirit Regeneration",
     "Movement Speed",
     "Horadric Affix"
    ],
@@ -186,8 +170,8 @@
    "name": "2H Weapon",
    "item": {
     "name": "The Basilisk",
-    "kind": "unique",
-    "rarity": "unique",
+    "kind": "mythic",
+    "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/the_basilisk.png",
     "tip": "The Basilisk\nUnique Staff\nWeapon Damage\nCritical Strike Damage Multiplier\nMaximum Life\nWillpower\nAttack Speed\nPetrified enemies have a + [80 - 100%] increased chance to be Critically Struck and take x [60 - 90%] increased damage. Additionally, Earth Skills Petrify Healthy enemies for 3 seconds.\nDruid\nDropped By:\nGrigoire"
    },
@@ -206,30 +190,25 @@
   "amulet": {
    "name": "Amulet",
    "item": {
-    "name": "Banished Lord's Talisman",
-    "kind": "unique",
-    "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/banished_lord's_talisman.png",
-    "tip": "Banished Lord's Talisman\nUnique Amulet\nPrimary Core Stat\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nExploiter's Aspect\nAfter you spend 275 of your Primary Resource, gain 4 stacks of Overpower. Consuming Overpower increases your Critical Strike damage by x [80 - 100%] for 8 seconds.\nDropped By:\nAll Bosses"
+    "name": "Crushing Aspect",
+    "kind": "aspect",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Crushing Aspect\nCodex • Druid\nWhile Fortified, you deal x [45 - 65%] increased damage.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nPhysical Resistance\nCritical Strike Damage\n+1 Set count to \nRush of the Red Wolf Moon\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
-    "willpower",
     "critDamage",
+    "willpower",
     "vulnDamage"
    ],
    "affixNames": [
-    "Primary Core Stat",
     "Critical Strike Damage Multiplier",
+    "Willpower",
     "Vulnerable Damage Multiplier",
     "All Damage Multiplier",
-    "Horadric Affix"
+    "+1 Set Count To Might Of The Den Mother"
    ],
-   "tempers": [
-    [
-     "luckyHit",
-     "Worldly Stability (Resource)"
-    ]
-   ],
+   "tempers": [],
    "aspects": [
     "Exploiter's Aspect"
    ],
@@ -243,11 +222,11 @@
   "ring1": {
    "name": "Ring 1",
    "item": {
-    "name": "Crushing Aspect",
+    "name": "Conceited Aspect",
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Crushing Aspect\nCodex • Druid\nWhile Fortified, you deal x [45 - 65%] increased damage.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nPhysical Resistance\nCritical Strike Damage\n+1 Set count to \nRush of the Red Wolf Moon\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Conceited Aspect\nEvery Class\nDeal x [40 - 60%] increased damage while you have a Barrier active.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCooldown Reduction\nMaximum Resolve Stacks\nAspect of Anger Management\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "willpower",
@@ -260,7 +239,7 @@
     "Attack Speed",
     "Critical Strike Damage Multiplier",
     "Vulnerable Damage Multiplier",
-    "+1 Set Count To Might Of The Den Mother"
+    "+1 Set Count To Song Of The Old Mountain"
    ],
    "tempers": [
     [
@@ -344,12 +323,13 @@
   },
   "charms": [
    {
-    "name": "Berú of the Old Mountain",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/song_of_the_old_mountain.png",
-    "set": "Song of the Old Mountain",
+    "name": "Might of the Ursine",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
+    "set": "",
     "mythic": false,
+    "unique": true,
     "affix": "Nature Magic Skills",
-    "tip": "Berú of the Old Mountain\nNature Magic Skills\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x20% for 4 seconds. Enemies become Fossilized at 3 stacks, Petrifying them for 5 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 300% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
+    "tip": "Might of the Ursine\nNature Magic Skills\nGain x [2 - 4%] bonus damage to Werebear Skills for each stack of Resolve while in Werebear form. Additionally, you automatiicaly gain 1 stack of Resolve every 1 seconds while in Werebear form."
    },
    {
     "name": "Hellfire Torch",
@@ -456,7 +436,7 @@
   ],
   "tree": {
    "844,978": 15,
-   "899,799": 1,
+   "943,799": 1,
    "1117,945": 1,
    "935,980": 1,
    "463,908": 1,
@@ -471,8 +451,8 @@
    "1627,1474": 1,
    "1562,1619": 1,
    "1226,1691": 15,
-   "1334,1792": 1,
-   "1227,1928": 1,
+   "1335,1747": 1,
+   "1172,1892": 1,
    "1116,1782": 1,
    "480,1851": 1,
    "280,1764": 1,
@@ -502,15 +482,15 @@
     "7,10",
     "7,11",
     "7,12",
-    "8,11",
+    "7,13",
+    "8,9",
+    "8,10",
+    "8,13",
     "9,9",
-    "9,10",
-    "9,11",
-    "9,12",
+    "9,13",
     "10,9",
-    "10,12",
+    "10,13",
     "11,9",
-    "11,12",
     "11,13",
     "12,9",
     "12,10",

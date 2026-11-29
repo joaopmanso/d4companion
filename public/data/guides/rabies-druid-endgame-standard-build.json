@@ -5,20 +5,20 @@
  "build": "Rabies - Druid",
  "variant": "Standard Build",
  "url": "https://d4builds.gg/builds/rabies-druid-endgame/?var=0",
- "updated": "September 19, 2026",
+ "updated": "November 29, 2026",
  "author": "",
- "checked": "2026-10-30",
- "tier": "A",
- "short": "Rabies",
+ "checked": "2026-11-29",
+ "tier": "",
+ "short": "Rabies - Druid",
  "slots": {
   "helm": {
    "name": "Helm",
    "item": {
-    "name": "Leoric's Crown",
-    "kind": "mythic",
-    "rarity": "mythic",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/leoric's_crown.png",
-    "tip": "Leoric's Crown\nUnique Helm\nPrimary Core Stat\nMaximum Life\nArmor\nResource Generation\nMaximum Life\nThis item counts as Jewelery and increases the effect of any gem socketed into the helm by x [75 - 100%]."
+    "name": "Aspect of Debilitating Toxins",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
+    "tip": "Aspect of Debilitating Toxins\nCodex • Druid\nYou gain [20 - 30%] Damage Reduction, and Poisoned enemies deal 15% less damage to you.\nWillpower\nArmor\nMaximum Life\nRanks to Defensive Skills\nMaximum Resolve Stacks\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
     "willpower",
@@ -27,84 +27,74 @@
     "resourceGen"
    ],
    "affixNames": [
-    "Primary Core Stat",
+    "Willpower",
     "Maximum Life",
     "Armor",
-    "Resource Generation"
+    "Resource Generation",
+    "Horadric Affix"
    ],
-   "tempers": [
-    [
-     "life",
-     "Worldly Endurance (Defensive)"
-    ]
-   ],
+   "tempers": [],
    "aspects": [],
    "sockets": [
-    "Splinter of Hellfire",
-    "Splinter of Pain"
+    "Sapphire",
+    "Sapphire"
    ],
    "socketArt": {
-    "Splinter of Hellfire": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_hellfire.png",
-    "Splinter of Pain": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_pain.png"
+    "Sapphire": "https://sunderarmor.com/DIABLO4/Gems/grand-sapphire.png"
    }
   },
   "chest": {
    "name": "Chest Armor",
    "item": {
-    "name": "Enigma",
-    "kind": "runeword",
-    "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/d4_chest_armor.png",
-    "tip": "Enigma\nUnique Chest Armor\nRanks to All Skills\nMovement Speed\nDamage Reduction\nMaximum Life\nArmor\nJahIthBer\nMaximum Life\nYour Evade is now Sorcerer's Teleport and costs 33 Primary Resource."
+    "name": "Aspect of Glynn's Anvil",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
+    "tip": "Aspect of Glynn's Anvil\nDruid\nYour maximum Resolve is increased by 2 and you gain [3 - 4%] Damage Reduction per Resolve up to x40%.\nWillpower\nMaximum Life\nArmor\nSpirit Regeneration\nMaximum Resolve Stacks\nCritical Strike Chance\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
-    "ranksAll",
-    "movementSpeed",
-    "damageReduction",
+    "willpower",
     "life",
-    "armor"
+    "armor",
+    "resAll"
    ],
    "affixNames": [
-    "Ranks To All Skills",
-    "Movement Speed",
-    "Damage Reduction",
+    "Willpower",
     "Maximum Life",
-    "Armor"
+    "Armor",
+    "Resistance To All Elements",
+    "Horadric Affix"
    ],
-   "tempers": [
-    [
-     "life",
-     "Worldly Endurance (Defensive)"
-    ]
-   ],
+   "tempers": [],
    "aspects": [],
    "sockets": [
-    "Cir",
+    "Nagu",
     "Que"
    ],
    "socketArt": {
-    "Cir": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+    "Nagu": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
     "Que": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
    }
   },
   "gloves": {
    "name": "Gloves",
    "item": {
-    "name": "Dark Howl",
+    "name": "Fists of Fate",
     "kind": "unique",
     "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/dark_howl.png",
-    "tip": "Dark Howl\nUnique Gloves\nWillpower\nAll Damage Multiplier\nVulnerable Damage Multiplier\nDamage Over Time Multiplier\nDamage Over Time\nDebilitating Roar is now a Werewolf Skill. In addition, Debilitating Roar increases your damage by x [60 - 80%] while in Werewolf form for the duration.\nDruid\nDropped By:\nUrivar"
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fists_of_fate.png",
+    "tip": "Fists of Fate\nShapeshifting Skills\nYour attacks randomly deal 1% to [250 - 300%] of their normal damage."
    },
    "affixes": [
     "willpower",
     "vulnDamage"
    ],
    "affixNames": [
-    "Willpower",
+    "Primary Core Stat",
     "All Damage Multiplier",
     "Vulnerable Damage Multiplier",
-    "Damage Over Time Multiplier"
+    "Damage Over Time Multiplier",
+    "Horadric Affix"
    ],
    "tempers": [],
    "aspects": [],
@@ -118,7 +108,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/tibault's_will.png",
-    "tip": "Tibault's Will\nUnique Pants\nWillpower\nMaximum Life\nArmor\nSpirit Regeneration\nMaximum Resolve Stacks\nYou deal x [15 - 20%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
+    "tip": "Tibault's Will\nUnique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Life\nYou deal x [15 - 20%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
    },
    "affixes": [
     "willpower",
@@ -130,22 +120,18 @@
     "Primary Core Stat",
     "Maximum Life",
     "Armor",
-    "Resistance To All Elements"
+    "Resistance To All Elements",
+    "Horadric Affix"
    ],
-   "tempers": [
-    [
-     "life",
-     "Worldly Endurance (Defensive)"
-    ]
-   ],
+   "tempers": [],
    "aspects": [],
    "sockets": [
     "Igni",
-    "Mot"
+    "Thul"
    ],
    "socketArt": {
     "Igni": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
-    "Mot": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
+    "Thul": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
    }
   },
   "boots": {
@@ -160,14 +146,15 @@
    "affixes": [
     "willpower",
     "ranks:rabies",
-    "armor",
+    "life",
     "movementSpeed"
    ],
    "affixNames": [
     "Willpower",
     "Ranks To Rabies",
-    "Armor",
-    "Movement Speed"
+    "Maximum Life",
+    "Movement Speed",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -179,32 +166,18 @@
    "sockets": [],
    "socketArt": {}
   },
-  "weapon": {
-   "name": "Weapon",
+  "2h-weapon": {
+   "name": "2H Weapon",
    "item": {
-    "name": "Crushing Aspect",
-    "kind": "aspect",
-    "rarity": "legendary",
-    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Crushing Aspect\nCodex • Druid\nWhile Fortified, you deal x [45 - 65%] increased damage.\nWeapon Damage\nCritical Strike Damage Multiplier\nMaximum Life\nWillpower\nCritical Strike Chance\nLightning Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "name": "Arioc's Needle",
+    "kind": "unique",
+    "rarity": "unique",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/arioc's_needle.png",
+    "tip": "Arioc's Needle\nWerewolf Skills\nGain x [17.5 - 25%] Deadly Strike Chance. Your Deadly Strikes deal x [35 - 50%] increased damage."
    },
-   "affixes": [
-    "willpower",
-    "life"
-   ],
-   "affixNames": [
-    "Weapon Type",
-    "Damage Over Time Multiplier",
-    "All Damage Multiplier",
-    "Willpower",
-    "Maximum Life"
-   ],
-   "tempers": [
-    [
-     "attackSpeed",
-     "Worldly Destruction (Weapons)"
-    ]
-   ],
+   "affixes": [],
+   "affixNames": [],
+   "tempers": [],
    "aspects": [],
    "sockets": [
     "Emerald",
@@ -217,11 +190,11 @@
   "amulet": {
    "name": "Amulet",
    "item": {
-    "name": "Writhing Aspect",
+    "name": "Crushing Aspect",
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of the Black Soulstone\nSoul Splinter\nJewelry:50 All Stats\nYour kills absorbs a soul for 10 seconds. Each soul increases your damage by x2.5%, but increases your damage taken by 1%. This effect can stack up to 200 times, but does not refresh."
+    "tip": "Crushing Aspect\nCodex • Druid\nWhile Fortified, you deal x [45 - 65%] increased damage.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nPhysical Resistance\nCritical Strike Damage\n+1 Set count to \nRush of the Red Wolf Moon\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "vulnDamage",
@@ -231,11 +204,12 @@
     "Damage Over Time Multiplier",
     "Vulnerable Damage Multiplier",
     "All Damage Multiplier",
-    "Willpower"
+    "Willpower",
+    "+1 Set Count To Might Of The Den Mother"
    ],
    "tempers": [
     [
-     "cdr",
+     "luckyHit",
      "Worldly Stability (Resource)"
     ]
    ],
@@ -243,30 +217,31 @@
     "Overcharged Aspect"
    ],
    "sockets": [
-    "Splinter of the Black Soulstone"
+    "Ruby"
    ],
    "socketArt": {
-    "Splinter of the Black Soulstone": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_the_black_soulstone.png"
+    "Ruby": "https://sunderarmor.com/DIABLO4/Gems/grand-ruby.png"
    }
   },
   "ring1": {
    "name": "Ring 1",
    "item": {
-    "name": "Aspect of the Orange Herald",
-    "kind": "legendary",
+    "name": "Archdruid's Aspect",
+    "kind": "aspect",
     "rarity": "legendary",
-    "art": "https://sunderarmor.com/DIABLO4/Codex/1/resource.png",
-    "tip": "Splinter of Sin\nSoul Splinter\nJewelry:4375 Lightning Resistance\nYou gain +50% Maximum Health, but your Maximum Primary Resource is reduced by 30%."
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Archdruid's Aspect\nCodex • Druid\nGain an additional passive bonus for each Druid form:\n\n- Human: x [45 - 60%] increased damage to Distant enemies.\n- Werewolf: x [45 - 60%] increased Critical Strike Damage to Close enemies.\n- Werebear: x [45 - 60%] increased damage while you have Resolve\nWillpower\nCritical Strike Damage Multiplier\nMaximum Life\nPhysical Damage Multiplier\nCritical Strike Chance\nRush of the Red Wolf Moon\n: Werewolf Skill Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "vulnDamage",
-    "cdr"
+    "willpower"
    ],
    "affixNames": [
     "Damage Over Time Multiplier",
     "Vulnerable Damage Multiplier",
     "All Damage Multiplier",
-    "Cooldown Reduction"
+    "Willpower",
+    "+1 Set Count To Might Of The Den Mother"
    ],
    "tempers": [
     [
@@ -276,69 +251,36 @@
    ],
    "aspects": [],
    "sockets": [
-    "Splinter of Sin"
+    "Topaz"
    ],
    "socketArt": {
-    "Splinter of Sin": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_sin.png"
+    "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
    }
   },
   "ring2": {
    "name": "Ring 2",
    "item": {
-    "name": "Ring of Starless Skies",
-    "kind": "mythic",
-    "rarity": "mythic",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/ring_of_starless_skies.png",
+    "name": "Writhing Aspect",
+    "kind": "aspect",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
     "tip": "Splinter of the Black Soulstone\nSoul Splinter\nJewelry:50 All Stats\nYour kills absorbs a soul for 10 seconds. Each soul increases your damage by x2.5%, but increases your damage taken by 1%. This effect can stack up to 200 times, but does not refresh."
    },
    "affixes": [
     "willpower",
-    "attackSpeed",
     "vulnDamage"
    ],
    "affixNames": [
-    "151 Primary Core Stat",
-    "18.75% Attack Speed",
+    "Willpower",
+    "All Damage Multiplier",
     "Damage Over Time Multiplier",
-    "Vulnerable Damage Multiplier"
+    "Vulnerable Damage Multiplier",
+    "+1 Set Count To Song Of The Old Mountain"
    ],
    "tempers": [
     [
      "cdr",
      "Worldly Stability (Resource)"
-    ]
-   ],
-   "aspects": [],
-   "sockets": [
-    "Splinter of Anguish"
-   ],
-   "socketArt": {
-    "Splinter of Anguish": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_anguish.png"
-   }
-  },
-  "offhand": {
-   "name": "Offhand",
-   "item": {
-    "name": "Ifeh's Dire Totem",
-    "kind": "unique",
-    "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/ifeh's_dire_totem.png",
-    "tip": "Ifeh's Dire Totem\nUnique Totem\nWeapon Damage\nPoison Damage Multiplier\nDamage Over Time Multiplier\nCooldown Reduction\nAttack Speed\nGrizzly Rage is now a Werewolf Skill and Shapeshifts you into a Dire Werewolf. Dire Werewolves gain x [100 - 125%] Critical Strike Damage, x [100 - 125%] bonus Poisoning damage and Spirit Cost Reduction instead of Armor. In addition, kills Heal you for 5% of your Maximum Life.\nDruid\nDropped By:\nHarbinger of Hatred"
-   },
-   "affixes": [
-    "weaponDamage",
-    "cdr"
-   ],
-   "affixNames": [
-    "Weapon Damage",
-    "Poison Damage Multiplier",
-    "Damage Over Time Multiplier",
-    "Cooldown Reduction"
-   ],
-   "tempers": [
-    [
-     "attackSpeed",
-     "Worldly Destruction (Weapons)"
     ]
    ],
    "aspects": [],
@@ -352,82 +294,82 @@
  },
  "runes": [
   {
-   "name": "Cir",
-   "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
-   "tip": "Cir\nMagic Rune of Ritual\nGain: 300 Offering\nCast 5 Skills then become exhausted for 3 seconds."
-  },
-  {
-   "name": "Que",
-   "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
-   "tip": "Que\nRare Rune of Invocation\nRequires: 300 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Druid's Earthen Bulwark, granting yourself a Barrier."
-  },
-  {
    "name": "Igni",
    "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
    "tip": "Igni\nLegendary Rune of Ritual\nGain: 25 Offering\nStores offering every 0.3 seconds. Cast a non-Basic Skill to gain the stored offering. (Up to 500 Offering)."
   },
   {
-   "name": "Mot",
+   "name": "Thul",
    "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
-   "tip": "Mot\nRare Rune of Invocation\nRequires: 150 Offering (Overflow: Gain Multiple Shadows)\nCooldown: 1 seconds\nGain a shadow from the Rogue's Dark Shroud, reducing damage taken per shadow."
+   "tip": "Thul\nRare Rune of Invocation\nRequires: 300 Offering (Overflow: Increased Size)\nCooldown: 1 seconds\nInvoke the Sorcerer's Mystical Frost Nova, inflicting Freeze and Vulnerable onto enemies."
+  },
+  {
+   "name": "Nagu",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+   "tip": "Nagu\nRare Rune of Ritual\nGain: 100 Offering\nMaintain at least 1 active Summon for 5 seconds, gaining offering for each up to 6 Summon."
+  },
+  {
+   "name": "Que",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
+   "tip": "Que\nRare Rune of Invocation\nRequires: 500 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Druid's Earthen Bulwark, granting yourself a Barrier."
   }
  ],
  "talisman": {
   "seal": {
-   "name": "Legendary Seal",
-   "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal_legendary.png",
+   "name": "Seal of the Diamond Mind",
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal.png",
    "affix": "+1 Charm Slot",
-   "tip": "Legendary Seal\n+1 Charm Slot"
+   "tip": "Seal of the Diamond Mind of the Diamond Mind\n+1 Charm Slot\nReduces the number of Charms needed for Set bonuses by 1 (to a minimum of 2)"
   },
   "charms": [
    {
-    "name": "Mlor of the Red Wolf Moon",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/rush_of_the_red_wolf_moon.png",
-    "set": "Rush of the Red Wolf Moon",
+    "name": "Berú of the Den Mother",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/might_of_the_den_mother.png",
+    "set": "Might of the Den Mother",
     "mythic": false,
-    "affix": "Werewolf Skills",
-    "tip": "Mlor of the Red Wolf Moon\nWerewolf Skills\nRush of the Red Wolf Moon\nPhoba of the Red Wolf Moon\nFer of the Red Wolf Moon\nMlor of the Red Wolf Moon\nLinta of the Red Wolf Moon\nBerú of the Red Wolf Moon\nRush of the Red Wolf Moon\n(2) Set: While in Werewolf form, you periodically smell dread in enemies, marking them. Your Werewolf Skills deal x60% bonus damage to enemies. Attacking a marked enemy grants you 1 seconds of Blood Hunt, increasing your Movement Speed and Attack Speed by +20%. Killing a marked enemy instead grants 2 seconds.\n(3) Set: Gain x20% Damage Reduction while in Werewolf form. You heal for 70% of any damage taken over 3 seconds.\n(5) Set: When Blood Hunt exceeds 40 seconds, you explode in a Feral Rage for 10 seconds, allowing all of your Werewolf Skills to grant 25% Movement Speed and Cast Speed, and to dash you towards your target and dealing x250% bonus damage. Killing enemies extends the duration of Feral Rage by 1 second."
+    "affix": "Werebear Skills",
+    "tip": "Berú of the Den Mother\nWerebear Skills\nMight of the Den Mother\nPhoba of the Den Mother\nFer of the Den Mother\nMlor of the Den Mother\nLinta of the Den Mother\nBerú of the Den Mother\nMight of the Den Mother\n(2) Set: Taking or dealing damage in Werebear form grants 1 stack of Stoicism, (2 while Berserking) which increases your damage by 4%. Stacks up to 20 times and lasts forever. Stacks are removed when taking direct damage.\n(3) Set: Increases your Damage Reduction while in Werebear form by 25% and an additional +10% while Berserking.\n(5) Set: At 40 stacks of Stoicism, you explode in a feral Rampage for 10 seconds. While Rampaging, you grow larger allowing your Werebear Skills to deal x225% bonus damage. In addition, Rampaging allows you to move Unhindered through enemies Knocking them Down. Rampaging lasts forever while you are above 15 stacks."
    },
    {
-    "name": "Phoba of the Red Wolf Moon",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/rush_of_the_red_wolf_moon.png",
-    "set": "Rush of the Red Wolf Moon",
-    "mythic": false,
-    "affix": "Werewolf Skills",
-    "tip": "Phoba of the Red Wolf Moon\nWerewolf Skills\nRush of the Red Wolf Moon\nPhoba of the Red Wolf Moon\nFer of the Red Wolf Moon\nMlor of the Red Wolf Moon\nLinta of the Red Wolf Moon\nBerú of the Red Wolf Moon\nRush of the Red Wolf Moon\n(2) Set: While in Werewolf form, you periodically smell dread in enemies, marking them. Your Werewolf Skills deal x60% bonus damage to enemies. Attacking a marked enemy grants you 1 seconds of Blood Hunt, increasing your Movement Speed and Attack Speed by +20%. Killing a marked enemy instead grants 2 seconds.\n(3) Set: Gain x20% Damage Reduction while in Werewolf form. You heal for 70% of any damage taken over 3 seconds.\n(5) Set: When Blood Hunt exceeds 40 seconds, you explode in a Feral Rage for 10 seconds, allowing all of your Werewolf Skills to grant 25% Movement Speed and Cast Speed, and to dash you towards your target and dealing x250% bonus damage. Killing enemies extends the duration of Feral Rage by 1 second."
-   },
-   {
-    "name": "Linta of the Red Wolf Moon",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/rush_of_the_red_wolf_moon.png",
-    "set": "Rush of the Red Wolf Moon",
-    "mythic": false,
-    "affix": "Werewolf Skills",
-    "tip": "Linta of the Red Wolf Moon\nWerewolf Skills\nRush of the Red Wolf Moon\nPhoba of the Red Wolf Moon\nFer of the Red Wolf Moon\nMlor of the Red Wolf Moon\nLinta of the Red Wolf Moon\nBerú of the Red Wolf Moon\nRush of the Red Wolf Moon\n(2) Set: While in Werewolf form, you periodically smell dread in enemies, marking them. Your Werewolf Skills deal x60% bonus damage to enemies. Attacking a marked enemy grants you 1 seconds of Blood Hunt, increasing your Movement Speed and Attack Speed by +20%. Killing a marked enemy instead grants 2 seconds.\n(3) Set: Gain x20% Damage Reduction while in Werewolf form. You heal for 70% of any damage taken over 3 seconds.\n(5) Set: When Blood Hunt exceeds 40 seconds, you explode in a Feral Rage for 10 seconds, allowing all of your Werewolf Skills to grant 25% Movement Speed and Cast Speed, and to dash you towards your target and dealing x250% bonus damage. Killing enemies extends the duration of Feral Rage by 1 second."
-   },
-   {
-    "name": "Arioc's Needle",
+    "name": "Might of the Ursine",
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
     "set": "",
     "mythic": false,
     "unique": true,
-    "affix": "Werewolf Skills",
-    "tip": "Arioc's Needle\nWerewolf Skills\nGain x [17.5 - 25%] Deadly Strike Chance. Your Deadly Strikes deal x [35 - 50%] increased damage."
+    "affix": "Werebear Skills",
+    "tip": "Might of the Ursine\nWerebear Skills\nGain x [2 - 4%] bonus damage to Werebear Skills for each stack of Resolve while in Werebear form. Additionally, you automatiicaly gain 1 stack of Resolve every 1 seconds while in Werebear form."
    },
    {
-    "name": "Berú of the Red Wolf Moon",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/rush_of_the_red_wolf_moon.png",
-    "set": "Rush of the Red Wolf Moon",
+    "name": "Linta of the Den Mother",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/might_of_the_den_mother.png",
+    "set": "Might of the Den Mother",
     "mythic": false,
-    "affix": "Werewolf Skills",
-    "tip": "Berú of the Red Wolf Moon\nWerewolf Skills\nRush of the Red Wolf Moon\nPhoba of the Red Wolf Moon\nFer of the Red Wolf Moon\nMlor of the Red Wolf Moon\nLinta of the Red Wolf Moon\nBerú of the Red Wolf Moon\nRush of the Red Wolf Moon\n(2) Set: While in Werewolf form, you periodically smell dread in enemies, marking them. Your Werewolf Skills deal x60% bonus damage to enemies. Attacking a marked enemy grants you 1 seconds of Blood Hunt, increasing your Movement Speed and Attack Speed by +20%. Killing a marked enemy instead grants 2 seconds.\n(3) Set: Gain x20% Damage Reduction while in Werewolf form. You heal for 70% of any damage taken over 3 seconds.\n(5) Set: When Blood Hunt exceeds 40 seconds, you explode in a Feral Rage for 10 seconds, allowing all of your Werewolf Skills to grant 25% Movement Speed and Cast Speed, and to dash you towards your target and dealing x250% bonus damage. Killing enemies extends the duration of Feral Rage by 1 second."
+    "affix": "Werebear Skills",
+    "tip": "Linta of the Den Mother\nWerebear Skills\nMight of the Den Mother\nPhoba of the Den Mother\nFer of the Den Mother\nMlor of the Den Mother\nLinta of the Den Mother\nBerú of the Den Mother\nMight of the Den Mother\n(2) Set: Taking or dealing damage in Werebear form grants 1 stack of Stoicism, (2 while Berserking) which increases your damage by 4%. Stacks up to 20 times and lasts forever. Stacks are removed when taking direct damage.\n(3) Set: Increases your Damage Reduction while in Werebear form by 25% and an additional +10% while Berserking.\n(5) Set: At 40 stacks of Stoicism, you explode in a feral Rampage for 10 seconds. While Rampaging, you grow larger allowing your Werebear Skills to deal x225% bonus damage. In addition, Rampaging allows you to move Unhindered through enemies Knocking them Down. Rampaging lasts forever while you are above 15 stacks."
    },
    {
-    "name": "Fer of the Red Wolf Moon",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/rush_of_the_red_wolf_moon.png",
-    "set": "Rush of the Red Wolf Moon",
+    "name": "Hellfire Torch",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
+    "set": "",
+    "mythic": true,
+    "affix": "20% All Stats",
+    "tip": "Hellfire Torch\n20% All Stats\n20% Resistance to All Elements\n4 to All Skills\nCan equip 1 more Unique Charm\n+1 Set count to Song of the Old Mountain"
+   },
+   {
+    "name": "Berú of the Old Mountain",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/song_of_the_old_mountain.png",
+    "set": "Song of the Old Mountain",
     "mythic": false,
-    "affix": "Werewolf Skills",
-    "tip": "Fer of the Red Wolf Moon\nWerewolf Skills\nRush of the Red Wolf Moon\nPhoba of the Red Wolf Moon\nFer of the Red Wolf Moon\nMlor of the Red Wolf Moon\nLinta of the Red Wolf Moon\nBerú of the Red Wolf Moon\nRush of the Red Wolf Moon\n(2) Set: While in Werewolf form, you periodically smell dread in enemies, marking them. Your Werewolf Skills deal x60% bonus damage to enemies. Attacking a marked enemy grants you 1 seconds of Blood Hunt, increasing your Movement Speed and Attack Speed by +20%. Killing a marked enemy instead grants 2 seconds.\n(3) Set: Gain x20% Damage Reduction while in Werewolf form. You heal for 70% of any damage taken over 3 seconds.\n(5) Set: When Blood Hunt exceeds 40 seconds, you explode in a Feral Rage for 10 seconds, allowing all of your Werewolf Skills to grant 25% Movement Speed and Cast Speed, and to dash you towards your target and dealing x250% bonus damage. Killing enemies extends the duration of Feral Rage by 1 second."
+    "affix": "Werebear Skills",
+    "tip": "Berú of the Old Mountain\nWerebear Skills\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x20% for 4 seconds. Enemies become Fossilized at 3 stacks, Petrifying them for 5 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 300% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
+   },
+   {
+    "name": "Fer of the Old Mountain",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/song_of_the_old_mountain.png",
+    "set": "Song of the Old Mountain",
+    "mythic": false,
+    "affix": "Werebear Skills",
+    "tip": "Fer of the Old Mountain\nWerebear Skills\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x20% for 4 seconds. Enemies become Fossilized at 3 stacks, Petrifying them for 5 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 300% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
    }
   ]
  },
@@ -436,22 +378,22 @@
    {
     "name": "Grizzly Rage",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/grizzly_rage.png",
-    "tip": "Grizzly Rage\nRank 1\nUltimate\nWerebear\nShapeshifting\nCooldown: 102.01 seconds\nShapeshift into a Dire Werebear for [20] seconds becoming Berserk and gaining +20% bonus Armor.\nModifiers\nReduces the cooldown of Grizzly Rage by 20 seconds.\nGrizzly Rage grants 100% Fortify when cast.\nYour damage is increased by x5% (max. x200%) each time you take or deal damage with a skill while Grizzly Rage is active."
+    "tip": "Grizzly Rage\nRank 15\nUltimate\nWerebear\nShapeshifting\nCooldown: 100 seconds\nShapeshift into a Dire Werebear for [22.5] seconds becoming Berserk and gaining +20% bonus Armor.\nModifiers\nReduces the cooldown of Grizzly Rage by 20 seconds.\nGrizzly Rage grants 8 stacks of Resolve when cast.\nYour damage is increased by x5% (max. x200%) each time you take or deal damage with a skill while Grizzly Rage is active."
    },
    {
     "name": "Lightning Storm",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/lightning_storm.png",
-    "tip": "Lightning Storm\nRank 15\nCore\nNature Magic\nHuman\nStorm\nChanneled\nSpirit Cost: 15 per period\nLucky Hit: 15%\nConjure a growing lightning storm that deals [166%] damage per strike. The number of strikes increase the longer the storm is channeled up to a maximum of 10 strikes at once. Lighting Storm may grow up to 5 times.\nThe size of your Lightning Storm is preserved for 4 seconds after channeling.\nModifiers\nLightning Storm's gains x10% bonus damage. This bonus is increased to x25% if the target is Vulnerable.\nLightning Storm always grows from a baseline of 2 strikes.\nLightning Storm can be toggled passively and travels with you. Lightning Storm deals [232%] damage and will be maintained as long as you have enough Spirit. Cast Lightning Storm again to cancel this effect.\nLightning Damage"
+    "tip": "Lightning Storm\nRank 1\nCore\nNature Magic\nHuman\nStorm\nChanneled\nSpirit Cost: 15 per period\nLucky Hit: 15%\nConjure a growing lightning storm that deals [65%] damage per strike. The number of strikes increase the longer the storm is channeled up to a maximum of 10 strikes at once. Lighting Storm may grow up to 5 times.\nThe size of your Lightning Storm is preserved for 4 seconds after channeling.\nModifiers\nGain 1 additional Lightning Strike. Furthermore, each stack of Ferocity also grants 1 additional Lightning Strike, up to a maximum of 4 additional strikes.\nThe size of your Lightning Storm is preserved for an additional 4 seconds after channeling. In addition, you gain a x10% Movement Speed bonus while Lightning Storm's size is preserved.\nLightning Storm can be toggled passively and travels with you. Lightning Storm deals [91%] damage and will be maintained as long as you have enough Spirit. Cast Lightning Storm again to cancel this effect.\nLightning Damage"
    },
    {
     "name": "Wolves",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/wolves.png",
-    "tip": "Wolves\nRank 1\nCompanion\nVersatile\nSummon\nCooldown: 9.35 seconds\nLucky Hit: 50%\nPassive: Summon 2 wolf companions that bite enemies for [14%] damage.\nActive: Command your wolves to use their Feral Dash ability, instantly lunging at the target dealing [200%] damage and becoming Unstoppable.\nModifiers\nWhen your Wolves Critically Strike, you gain 20% Attack Speed for 5 seconds.\nAll Wolves' upgraded are increased by 100%.\nPhysical Damage"
+    "tip": "Wolves\nRank 15\nCompanion\nVersatile\nSummon\nCooldown: 9.35 seconds\nLucky Hit: 50%\nPassive: Summon 2 wolf companions that bite enemies for [36%] damage.\nActive: Command your wolves to use their Feral Dash ability, instantly lunging at the target dealing [510%] damage and becoming Unstoppable.\nModifiers\nWolves is also a Werewolf Skill.\nYour Wolf Companions are now Werewolf Companions and deal x50% bonus damage. Werewolf Companions will use Feral Dash on their own against Distant enemies but does not make them Unstoppable.\nPhysical Damage"
    },
    {
     "name": "Cyclone Armor",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/cyclone_armor.png",
-    "tip": "Cyclone Armor\nRank 15\nDefensive\nStorm\nNature Magic\nCooldown: 10.2 seconds\nLucky Hit: 25%\nPassive: Powerful winds surround you, granting a [23.6%] bonus to All Resistances.\nActive: The winds rapidly expand, Knocking Back enemies and dealing [146%] damage.\nModifiers\nActive: Cyclone Armor's radius is increased by 50%.\nPassive: Gain an additional +20% bonus to All Resistances.\nThe active winds are reversed pulling enemies towards you instead. In addition, the area of effect is increased by x30%.\nPhysical Damage"
+    "tip": "Cyclone Armor\nRank 1\nDefensive\nStorm\nNature Magic\nCooldown: 10.2 seconds\nLucky Hit: 25%\nPassive: Powerful winds surround you, granting a [10%] bonus to All Resistances.\nActive: The winds rapidly expand, Knocking Back enemies and dealing [30%] damage.\nModifiers\nActive: Cyclone Armor's radius is increased by 50%.\nPassive: Gain an additional +20% bonus to All Resistances.\nThe active winds are reversed pulling enemies towards you instead. In addition, the area of effect is increased by x30%.\nPhysical Damage"
    },
    {
     "name": "Rabies",
@@ -461,7 +403,7 @@
    {
     "name": "Debilitating Roar",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/debilitating_roar.png",
-    "tip": "Debilitating Roar\nRank 2\nDefensive\nWerebear\nShapeshifting\nShout\nCooldown: 18.7 seconds\nShapeshift into a Werebear and bellow a mighty roar reducing Nearby enemies' damage dealt by 25% for [3.8] seconds.\nModifiers\nIncrease the duration of Debilitating Roar by 1 second or 3 seconds if you are Fortified.\nReduce the Cooldown of Debilitating Roar by 8 seconds.\nDebilitating Roar immediately grants 1 stack of Resolve and an additional 1 stack every second for the duration."
+    "tip": "Debilitating Roar\nRank 14\nDefensive\nWerebear\nShapeshifting\nShout\nCooldown: 18.7 seconds\nShapeshift into a Werebear and bellow a mighty roar reducing Nearby enemies' damage dealt by 25% for [8.6] seconds.\nModifiers\nDebilitating Roar grants 2 stacks of Overpower.\nDebilitating Roar grants you and your allies 20% bonus Maximum Life for the duration.\nDebilitating Roar immediately grants 1 stack of Resolve and an additional 1 stack every second for the duration."
    }
   ],
   "prime": [],
@@ -469,13 +411,12 @@
    {
     "shard": "Deer",
     "options": [
-     2
+     4
     ]
    },
    {
     "shard": "Eagle",
     "options": [
-     2,
      3
     ]
    },
@@ -488,6 +429,7 @@
    {
     "shard": "Snake",
     "options": [
+     3,
      4
     ]
    }
@@ -497,26 +439,25 @@
    "370,910": 1,
    "190,875": 1,
    "407,728": 1,
-   "1428,1307": 11,
+   "1428,1307": 15,
    "1481,1181": 1,
-   "1629,1329": 1,
+   "1626,1219": 1,
    "1517,1364": 1,
    "1427,1491": 15,
-   "1534,1438": 1,
-   "1627,1582": 1,
+   "1627,1474": 1,
    "1562,1619": 1,
-   "1226,1691": 5,
+   "1226,1691": 15,
    "1335,1747": 1,
-   "1283,1892": 1,
-   "1116,1782": 1,
+   "1172,1892": 1,
+   "1117,1827": 1,
    "480,1851": 1,
    "280,1764": 1,
    "390,1907": 1,
    "1009,2526": 15,
    "1119,2528": 1,
    "1318,2619": 1,
-   "1102,2709": 1,
-   "1082,3165": 15,
+   "1146,2712": 1,
+   "1082,3165": 2,
    "955,3304": 1,
    "1082,3403": 1,
    "1210,3232": 1
@@ -560,6 +501,7 @@
     "11,13",
     "12,9",
     "12,10",
+    "12,12",
     "12,13",
     "13,13",
     "14,11",
@@ -568,83 +510,87 @@
    ]
   },
   {
-   "name": "Constricting Tendrils",
-   "glyph": "Tracker",
+   "name": "Inner Beast",
+   "glyph": "Bane",
    "x": 0,
    "y": -1,
-   "rotate": 0,
+   "rotate": 90,
    "on": [
+    "2,8",
+    "2,9",
+    "2,10",
     "2,11",
-    "3,11",
-    "4,11",
-    "5,11",
-    "5,12",
+    "3,6",
+    "3,7",
+    "3,8",
+    "4,6",
+    "4,15",
+    "4,16",
+    "5,6",
+    "5,15",
+    "6,4",
+    "6,5",
+    "6,6",
     "6,12",
-    "7,7",
-    "7,8",
-    "7,9",
+    "6,13",
+    "6,14",
+    "6,15",
+    "6,16",
+    "6,17",
+    "6,18",
+    "7,4",
+    "7,11",
     "7,12",
-    "7,13",
-    "8,7",
-    "8,9",
-    "8,10",
-    "8,11",
-    "8,12",
-    "9,11",
+    "7,18",
+    "8,4",
+    "8,5",
+    "8,6",
+    "8,16",
+    "8,17",
+    "8,18",
+    "9,4",
+    "9,5",
+    "9,6",
+    "9,7",
+    "9,8",
     "9,15",
     "9,16",
+    "9,17",
+    "9,18",
+    "10,4",
+    "10,8",
+    "10,9",
+    "10,10",
     "10,11",
+    "10,12",
+    "10,13",
     "10,14",
     "10,15",
-    "11,10",
-    "11,11",
-    "11,12",
-    "11,13",
+    "10,18",
+    "11,2",
+    "11,3",
+    "11,4",
+    "11,9",
     "11,14",
     "11,18",
     "11,19",
     "11,20",
+    "12,8",
     "12,9",
     "12,10",
+    "12,11",
     "12,14",
-    "12,15",
-    "12,16",
-    "12,17",
-    "12,18",
-    "13,9",
-    "13,15",
-    "14,15",
-    "15,14",
-    "15,15",
-    "16,3",
-    "16,4",
-    "16,5",
-    "16,6",
-    "16,14",
-    "16,15",
-    "17,6",
-    "17,7",
-    "17,8",
-    "17,9",
-    "17,13",
-    "17,14",
-    "18,6",
-    "18,9",
-    "18,10",
-    "18,11",
-    "18,12",
-    "18,13",
-    "19,6",
-    "19,11",
-    "20,11"
+    "13,8",
+    "13,11",
+    "13,14"
    ]
   },
   {
    "name": "Heightened Malice",
-   "glyph": "Headhunter",
+   "glyph": "Tracker",
    "x": 1,
    "y": -1,
-   "rotate": 270,
+   "rotate": 0,
    "on": [
     "2,11",
     "3,11",
@@ -670,98 +616,93 @@
     "9,12",
     "9,13",
     "10,11",
+    "11,2",
+    "11,3",
+    "11,4",
     "11,11",
     "11,12",
     "11,13",
     "11,14",
     "11,15",
-    "11,16",
-    "11,17",
-    "11,18",
-    "11,19",
-    "11,20",
+    "12,4",
+    "12,5",
     "12,9",
     "12,10",
     "12,11",
     "12,15",
+    "13,5",
+    "13,6",
+    "13,7",
     "13,8",
     "13,9",
     "13,15",
-    "14,8",
+    "14,5",
     "14,13",
     "14,14",
     "14,15",
-    "15,8",
+    "15,5",
     "16,3",
+    "16,5",
     "16,6",
-    "16,8",
     "17,3",
     "17,4",
     "17,5",
-    "17,6",
-    "17,7",
-    "17,8",
     "18,5",
     "19,5",
     "19,6"
    ]
   },
   {
-   "name": "Ancestral Guidance",
-   "glyph": "Bane",
+   "name": "Devastation",
+   "glyph": "Headhunter",
    "x": 0,
    "y": -2,
-   "rotate": 0,
+   "rotate": 90,
    "on": [
-    "4,8",
-    "5,8",
     "6,6",
-    "6,7",
-    "6,8",
     "7,6",
-    "8,4",
-    "8,5",
     "8,6",
-    "8,7",
-    "8,12",
-    "8,13",
-    "9,4",
+    "9,6",
     "9,7",
-    "9,12",
-    "9,13",
-    "9,14",
+    "9,8",
+    "9,9",
+    "9,10",
     "10,7",
-    "10,8",
-    "10,9",
     "10,10",
-    "10,11",
-    "10,12",
-    "11,10",
-    "11,12",
+    "10,13",
+    "11,7",
     "11,13",
-    "12,8",
-    "12,9",
-    "12,10",
+    "11,20",
+    "12,7",
     "12,13",
+    "12,20",
+    "13,5",
+    "13,6",
+    "13,7",
+    "13,8",
+    "13,9",
+    "13,10",
+    "13,11",
+    "13,12",
     "13,13",
-    "14,13",
-    "15,13",
-    "16,12",
-    "16,13",
-    "16,14",
-    "16,15",
-    "17,12",
-    "17,13",
-    "17,15",
-    "17,16",
-    "17,17",
+    "13,14",
+    "13,15",
+    "13,16",
+    "13,20",
+    "14,5",
+    "14,16",
+    "14,17",
+    "14,18",
+    "14,19",
+    "14,20",
+    "15,3",
+    "15,4",
+    "15,5",
+    "15,18",
+    "16,18",
     "17,18",
-    "18,13",
-    "18,18",
-    "19,11",
-    "19,12",
-    "19,13",
-    "20,11"
+    "18,17",
+    "18,18"
    ]
   },
   {

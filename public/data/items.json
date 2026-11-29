@@ -58,7 +58,8 @@
    "tip": "Arioc's Needle\nMythic Unique Polearm\nAttack Speed\nDamage Over Time Multiplier\nWeapon Damage\nStrength\nDamage Over Time\nPhysical Damage\nGain x [65%] Deadly Strike Chance. Your Deadly Strikes deal x [130%] increased damage.",
    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/arioc's_needle.png",
    "classes": [
-    "Barbarian"
+    "Barbarian",
+    "Druid"
    ]
   },
   {
@@ -261,7 +262,7 @@
   {
    "name": "Chainscourged Mail",
    "rarity": "mythic",
-   "kind": "mythic",
+   "kind": "unique",
    "type": "Pants",
    "slot": "pants",
    "tip": "Chainscourged Mail\nMythic Unique Pants\nStrength\nRanks to Brawling Skills\nFury Regeneration\nResistance to All Elements\nMaximum Life\nCasting a damaging Brawling Skill disables it afterwards. When all of these Skills that are on your Action Bar are disabled, they become re-enabled with their Cooldowns refreshed. Brawling Skills you Cast deal x [130%] increased damage for each disabled Skill.\nBarbarian\nDropped By:\nButcher",
@@ -545,6 +546,7 @@
     "Druid",
     "Necromancer",
     "Paladin",
+    "Rogue",
     "Sorcerer",
     "Warlock"
    ]
@@ -1850,7 +1852,7 @@
   {
    "name": "The Basilisk",
    "rarity": "mythic",
-   "kind": "unique",
+   "kind": "mythic",
    "type": "Staff",
    "slot": "weapon",
    "tip": "The Basilisk\nUnique Staff\nWeapon Damage\nCritical Strike Damage Multiplier\nMaximum Life\nWillpower\nAttack Speed\nPetrified enemies have a + [80 - 100%] increased chance to be Critically Struck and take x [60 - 90%] increased damage. Additionally, Earth Skills Petrify Healthy enemies for 3 seconds.\nDruid\nDropped By:\nGrigoire",
@@ -2211,7 +2213,7 @@
   },
   {
    "name": "Aspect of Anger Management",
-   "tip": "Aspect of Anger Management\nCodex • Barbarian\nWhile above 50 Primary Resource, deal x [15 - 20%] increased damage and gain Berserking, but lose 3 Primary Resource Regeneration.\nStrength\nMovement Speed\nFury Regeneration\nMaximum Life\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
+   "tip": "Aspect of Anger Management\nCodex • Barbarian\nWhile above 50 Primary Resource, deal x [15 - 20%] increased damage and gain Berserking, but lose 3 Primary Resource Regeneration.\nStrength\nMaximum Life\nMovement Speed\nMaximum Evade Charge\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
    "classes": [
     "Barbarian",
     "Druid"
@@ -2789,13 +2791,6 @@
    ]
   },
   {
-   "name": "Aspect of the Followed Path",
-   "tip": "Aspect of the Followed Path\nCodex • Druid\nSkills Cast in the base Shapeshift form gain x [45 - 60%] increased damage.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
-   "classes": [
-    "Druid"
-   ]
-  },
-  {
    "name": "Aspect of the Fortress",
    "tip": "Aspect of the Fortress\nEvery Class\nGain up to [40 - 60%] Damage Reduction based on how Injured you are.\nWillpower\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)",
    "classes": [
@@ -2881,6 +2876,13 @@
    "tip": "Aspect of the Warpath\nCodex • Barbarian\nWhile you have Overpower charges, your Bludgeoning weapon attacks deal x [40 - 60%] increased damage.\nWeapon Damage\nStrength\nMaximum Life\nCritical Strike Damage Multiplier\nCritical Strike Damage\nDamage Reduction while Berserking\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Barbarian"
+   ]
+  },
+  {
+   "name": "Aspect of the Wildrage",
+   "tip": "Aspect of the Wildrage\nDruid\nYour Companion Skill Cooldowns are reduced by [5 - 7.5] seconds and gain +1 Charge.\nWillpower\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\n+1 Set count to \nNafain's Bestiary\nRing, Amulet (+50%)",
+   "classes": [
+    "Druid"
    ]
   },
   {
@@ -3004,6 +3006,13 @@
    ]
   },
   {
+   "name": "Cut to the Bone Aspect",
+   "tip": "Cut to the Bone Aspect\nCodex • Barbarian\nYour Damage Over Time effects deal x [40 - 60%] increased damage to Vulnerable enemies.\nVulnerable Damage Multiplier\nStrength\nCooldown Reduction\nDamage Over Time Multiplier\nCooldown Reduction\n+1 Set count to \nBloodletter's Flow\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "classes": [
+    "Barbarian"
+   ]
+  },
+  {
    "name": "Duelist's Aspect",
    "tip": "Duelist's Aspect\nCodex • Barbarian\nWhile using a one-handed weapon, attacks increase your Weapon Damage by x [4.5 - 6.5%] stacking up to 10 times. This bonus is lost when swapping weapons.\nCooldown Reduction\nResource Generation\nVulnerable Damage Multiplier\nDamage Over Time Multiplier\nCooldown Reduction\n+1 Set count to \nBloodletter's Flow\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
@@ -3050,7 +3059,8 @@
    "tip": "Exploiter's Aspect\nEvery Class\nYou have +50% increased Crowd Control Duration. While enemies are Unstoppable, you deal x [30 - 50%] increased damage to them.\nWillpower\nMaximum Life\nArmor\nMovement Speed\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
    "classes": [
     "Druid",
-    "Paladin"
+    "Paladin",
+    "Spiritborn"
    ]
   },
   {
@@ -3083,6 +3093,13 @@
     "Druid",
     "Necromancer",
     "Warlock"
+   ]
+  },
+  {
+   "name": "Insatiable Aspect",
+   "tip": "Insatiable Aspect\nCodex • Spiritborn\nCentipede Skills deal x [30 - 45%] increased damage, further increased to x [60 - 90%] against Crowd Controlled enemies.\nDexterity\nAll Damage Multiplier\nVulnerable Damage Multiplier\nDamage Over Time Multiplier\nCooldown Reduction\n+1 Set count to \nKwatli's Grace\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "classes": [
+    "Spiritborn"
    ]
   },
   {
@@ -3244,6 +3261,13 @@
    ]
   },
   {
+   "name": "Sunderfrost Aspect",
+   "tip": "Sunderfrost Aspect\nCodex • Sorcerer\nYour Frost damage is increased by [50 - 75%] against Vulnerable enemies.\nCritical Strike Damage Multiplier\nMaximum Life\nWeapon Damage\nIntelligence\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "classes": [
+    "Sorcerer"
+   ]
+  },
+  {
    "name": "Tidal Aspect",
    "tip": "Tidal Aspect\nNecromancer\nYour Maximum Overpower is increased by [1 - 3] while you are Fortified.\nWeapon Damage\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nIntelligence\nCritical Strike Chance\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
    "classes": [
@@ -3301,6 +3325,13 @@
    "tip": "Vengeful Aspect\nCodex • Rogue\nYour Arrow Storms deal x [90 - 120%] increased damage and gain +50% increased Size.\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [
     "Rogue"
+   ]
+  },
+  {
+   "name": "Vigorous Aspect",
+   "tip": "Vigorous Aspect\nCodex • Druid\nGain x [20 - 30%] Damage Reduction while Shapeshifted into a Werewolf or Human.\nWillpower\nMaximum Life\nCooldown Reduction\nCompanion Skills\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)",
+   "classes": [
+    "Druid"
    ]
   },
   {
@@ -3541,6 +3572,13 @@
    "unique": false,
    "tip": "Berú of the Bloodletter\nMartial Skill\nBloodletter's Flow\nPhoba of the Bloodletter\nFer of the Bloodletter\nMlor of the Bloodletter\nLinta of the Bloodletter\nBerú of the Bloodletter\nBloodletter's Flow\n(2) Set: Your Bleeding effects last x80% longer and make enemies Vulnerable.\n(3) Set: Gain 30% Maximum Life and 500 Life on Hit.\n(5) Set: Casting a skill that applies Bleeding to enemies has 10% chance to Rupture them for x200% increased damage. Enemies take x200% increased Bleeding damage."
   },
+  "Linta of the Bloodletter": {
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/bloodletter's_flow.png",
+   "set": "Bloodletter'S Flow",
+   "mythic": false,
+   "unique": false,
+   "tip": "Linta of the Bloodletter\nCore Skills\nBloodletter's Flow\nPhoba of the Bloodletter\nFer of the Bloodletter\nMlor of the Bloodletter\nLinta of the Bloodletter\nBerú of the Bloodletter\nBloodletter's Flow\n(2) Set: Your Bleeding effects last x80% longer and make enemies Vulnerable.\n(3) Set: Gain 30% Maximum Life and 500 Life on Hit.\n(5) Set: Casting a skill that applies Bleeding to enemies has 10% chance to Rupture them for x200% increased damage. Enemies take x200% increased Bleeding damage."
+  },
   "Berú of the Storm Shepherd": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/storm_shepherd's_call.png",
    "set": "Storm Shepherd'S Call",
@@ -3637,7 +3675,7 @@
    "set": "",
    "mythic": false,
    "unique": true,
-   "tip": "Might of the Ursine\nRank to Companion Skills\nMaximum Life\nGain x [2 - 4%] bonus damage to Werebear Skills for each stack of Resolve while in Werebear form. Additionally, you automatiicaly gain 1 stack of Resolve every 1 seconds while in Werebear form."
+   "tip": "Might of the Ursine\nNature Magic Skills\nGain x [2 - 4%] bonus damage to Werebear Skills for each stack of Resolve while in Werebear form. Additionally, you automatiicaly gain 1 stack of Resolve every 1 seconds while in Werebear form."
   },
   "Mlor of the Storm Shepherd": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/storm_shepherd's_call.png",
@@ -3658,14 +3696,14 @@
    "set": "Nafain'S Bestiary",
    "mythic": false,
    "unique": false,
-   "tip": "Mlor of Nafain's Bestiary\nAll Stats\nNature Magic Skills\nNafain's Bestiary\nPhoba of Nafain's Bestiary\nFer of Nafain's Bestiary\nMlor of Nafain's Bestiary\nLinta of Nafain's Bestiary\nBerú of Nafain's Bestiary\nNafain's Bestiary\n(2) Set: Summon a Bear Companion that attacks enemies for 1 damage and may cast Battle Roar increasing the damage of all Companions by x60% for 10 seconds. (5 second cooldown)\n(3) Set: 30% of the damage you take is split between you and your Bear Companion. When you or your Bear Companion becomes Injured, your Bear Companion casts Debilitating Roar on enemies and fully heals.\n(5) Set: Gain 1 additional Bear and all other Companions of each type. Gain all Companion Side Upgrades for free and increases Companion Damage by x250%. Your Companions slightly grow in size."
+   "tip": "Mlor of Nafain's Bestiary\nCompanion Skills\nNafain's Bestiary\nPhoba of Nafain's Bestiary\nFer of Nafain's Bestiary\nMlor of Nafain's Bestiary\nLinta of Nafain's Bestiary\nBerú of Nafain's Bestiary\nNafain's Bestiary\n(2) Set: Summon a Bear Companion that attacks enemies for 1 damage and may cast Battle Roar increasing the damage of all Companions by x60% for 10 seconds. (5 second cooldown)\n(3) Set: 30% of the damage you take is split between you and your Bear Companion. When you or your Bear Companion becomes Injured, your Bear Companion casts Debilitating Roar on enemies and fully heals.\n(5) Set: Gain 1 additional Bear and all other Companions of each type. Gain all Companion Side Upgrades for free and increases Companion Damage by x250%. Your Companions slightly grow in size."
   },
   "Phoba of Nafain's Bestiary": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/nafain's_bestiary.png",
    "set": "Nafain'S Bestiary",
    "mythic": false,
    "unique": false,
-   "tip": "Phoba of Nafain's Bestiary\nNature Magic Skills\nAll Stats\nNafain's Bestiary\nPhoba of Nafain's Bestiary\nFer of Nafain's Bestiary\nMlor of Nafain's Bestiary\nLinta of Nafain's Bestiary\nBerú of Nafain's Bestiary\nNafain's Bestiary\n(2) Set: Summon a Bear Companion that attacks enemies for 1 damage and may cast Battle Roar increasing the damage of all Companions by x60% for 10 seconds. (5 second cooldown)\n(3) Set: 30% of the damage you take is split between you and your Bear Companion. When you or your Bear Companion becomes Injured, your Bear Companion casts Debilitating Roar on enemies and fully heals.\n(5) Set: Gain 1 additional Bear and all other Companions of each type. Gain all Companion Side Upgrades for free and increases Companion Damage by x250%. Your Companions slightly grow in size."
+   "tip": "Phoba of Nafain's Bestiary\nCompanion Skills\nNafain's Bestiary\nPhoba of Nafain's Bestiary\nFer of Nafain's Bestiary\nMlor of Nafain's Bestiary\nLinta of Nafain's Bestiary\nBerú of Nafain's Bestiary\nNafain's Bestiary\n(2) Set: Summon a Bear Companion that attacks enemies for 1 damage and may cast Battle Roar increasing the damage of all Companions by x60% for 10 seconds. (5 second cooldown)\n(3) Set: 30% of the damage you take is split between you and your Bear Companion. When you or your Bear Companion becomes Injured, your Bear Companion casts Debilitating Roar on enemies and fully heals.\n(5) Set: Gain 1 additional Bear and all other Companions of each type. Gain all Companion Side Upgrades for free and increases Companion Damage by x250%. Your Companions slightly grow in size."
   },
   "Berú of Nafain's Bestiary": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/nafain's_bestiary.png",
@@ -3729,6 +3767,20 @@
    "mythic": false,
    "unique": true,
    "tip": "Tibault's Will\nYou deal x [15 - 20%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after."
+  },
+  "Accord of the Wilds": {
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
+   "set": "",
+   "mythic": false,
+   "unique": true,
+   "tip": "Accord of the Wilds\nRank to Companion Skills\nYour Companion Skills each gain 1 additional companion and deal x [40 - 50%] bonus damage.\n\nGain the Passive Effect of Ravens, Wolves, and Poison Creeper for free."
+  },
+  "Linta of the Den Mother": {
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/might_of_the_den_mother.png",
+   "set": "Might of the Den Mother",
+   "mythic": false,
+   "unique": false,
+   "tip": "Linta of the Den Mother\nWerebear Skills\nMight of the Den Mother\nPhoba of the Den Mother\nFer of the Den Mother\nMlor of the Den Mother\nLinta of the Den Mother\nBerú of the Den Mother\nMight of the Den Mother\n(2) Set: Taking or dealing damage in Werebear form grants 1 stack of Stoicism, (2 while Berserking) which increases your damage by 4%. Stacks up to 20 times and lasts forever. Stacks are removed when taking direct damage.\n(3) Set: Increases your Damage Reduction while in Werebear form by 25% and an additional +10% while Berserking.\n(5) Set: At 40 stacks of Stoicism, you explode in a feral Rampage for 10 seconds. While Rampaging, you grow larger allowing your Werebear Skills to deal x225% bonus damage. In addition, Rampaging allows you to move Unhindered through enemies Knocking them Down. Rampaging lasts forever while you are above 15 stacks."
   },
   "Fer of the Blood Binder": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/word_of_the_blood_binder.png",
@@ -4276,6 +4328,13 @@
    "unique": false,
    "tip": "Fer of the Blurring Blade\nCutthroat Skills\nWay of the Blurring Blade\nPhoba of the Blurring Blade\nFer of the Blurring Blade\nMlor of the Blurring Blade\nLinta of the Blurring Blade\nBerú of the Blurring Blade\nWay of the Blurring Blade\n(2) Set: Cutthroat Skills deal x60% increased damage. Stabbing an enemy in the back with a Cutthroat Skill deals x10% increased Critical Strike Damage.\n(3) Set: Casting an Agility Skill grants you 30% Damage Reduction for 8 seconds and Slows Nearby enemy Small Missiles by 80% for 4 seconds.\n(5) Set: After stabbing an enemy in the back or Critically Striking an enemy, your senses heighten, allowing all your hits to count as backstabs and granting x40% increased Cast Speed and x250% increased damage for 4 seconds. Cutthroat Skill backstabs have a 10% chance to make your next Agility Skill free to Cast, up to a maximum of 3."
   },
+  "Banished Lord's Talisman": {
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
+   "set": "",
+   "mythic": true,
+   "unique": false,
+   "tip": "Banished Lord's Talisman\nCutthroat Skills\nAfter you spend 275 of your Primary Resource, gain 4 stacks of Overpower. Consuming Overpower increases your Critical Strike damage by x [87.1%] for 8 seconds."
+  },
   "Phoba of the Cauldron": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/habacalva's_cauldron.png",
    "set": "Habacalva'S Cauldron",
@@ -4458,13 +4517,6 @@
    "unique": false,
    "tip": "Phoba of Uncanny Insight\nConjuration Skills\nTiraj's Uncanny Insight\nPhoba of Uncanny Insight\nFer of Uncanny Insight\nMlor of Uncanny Insight\nLinta of Uncanny Insight\nBerú of Uncanny Insight\nTiraj's Uncanny Insight\n(2) Set: Your Conjuration Skills gain all of their side upgrades and now Weaken enemies for 3 seconds. Conjurations deal x60% increased damage.\n(3) Set: Casting Conjurations grants you +5% Damage Reduction for 5 seconds, to a max of +30%. Casts stack but do not refresh duration.\n(5) Set: Gain the Enchantment effect of each equipped Conjuration Skill and they deal x200% increased damage."
   },
-  "Banished Lord's Talisman": {
-   "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
-   "set": "",
-   "mythic": true,
-   "unique": false,
-   "tip": "Banished Lord's Talisman\nShock Skills\nFire Resistance\nAfter you spend 275 of your Primary Resource, gain 4 stacks of Overpower. Consuming Overpower increases your Critical Strike damage by x [87.1%] for 8 seconds."
-  },
   "Molten Band": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
    "set": "",
@@ -4589,14 +4641,14 @@
    "set": "Rezoka'S Rage",
    "mythic": false,
    "unique": false,
-   "tip": "Mlor of Rezoka's Rage\nEagle Skills\nRezoka's Rage\nPhoba of Rezoka's Rage\nFer of Rezoka's Rage\nMlor of Rezoka's Rage\nLinta of Rezoka's Rage\nBerú of Rezoka's Rage\nRezoka's Rage\n(2) Set: Dealing direct damage to enemies 65 times grants Prowess for 5 seconds, stacking up to 5 times, but does not refresh at 5 stacks. Jaguar Skills gain +5% Cast Speed and x10% Critical Strike Damage per stack.\n(3) Set: Gain 5% Dodge Chance and 5% Damage Reduction per stack of Prowess.\n(5) Set: Prowess now lasts 8 seconds and its bonuses are increased by 25%. While you have 5 stacks of Prowess, your Ferocity is overfilled by 2 and your Jaguar Skills deal x25% increased damage per Ferocity you have. Prowess can no be refreshed."
+   "tip": "Mlor of Rezoka's Rage\nRezoka's Rage\nPhoba of Rezoka's Rage\nFer of Rezoka's Rage\nMlor of Rezoka's Rage\nLinta of Rezoka's Rage\nBerú of Rezoka's Rage\nRezoka's Rage\n(2) Set: Dealing direct damage to enemies 65 times grants Prowess for 5 seconds, stacking up to 5 times, but does not refresh at 5 stacks. Jaguar Skills gain +5% Cast Speed and x10% Critical Strike Damage per stack.\n(3) Set: Gain 5% Dodge Chance and 5% Damage Reduction per stack of Prowess.\n(5) Set: Prowess now lasts 8 seconds and its bonuses are increased by 25%. While you have 5 stacks of Prowess, your Ferocity is overfilled by 2 and your Jaguar Skills deal x25% increased damage per Ferocity you have. Prowess can no be refreshed."
   },
   "Berú of Kwatli's Grace": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/kwatli's_grace.png",
    "set": "Kwatli'S Grace",
    "mythic": false,
    "unique": false,
-   "tip": "Berú of Kwatli's Grace\nKwatli's Grace\nPhoba of Kwatli's Grace\nFer of Kwatli's Grace\nMlor of Kwatli's Grace\nLinta of Kwatli's Grace\nBerú of Kwatli's Grace\nKwatli's Grace\n(2) Set: Moving 15 meters increases your Eagle Skill damage by x50% for 8 seconds and reduces your Eagle Skills' active Cooldowns by 2 seconds.\n(3) Set: Gain 30% Damage Reduction while moving and for 1.5 seconds after.\n(5) Set: Gain 35% Movement Speed. Your Eagle Skills deal x200% increased damage while moving and for 1.5 seconds after."
+   "tip": "Berú of Kwatli's Grace\nGorilla Skills\nKwatli's Grace\nPhoba of Kwatli's Grace\nFer of Kwatli's Grace\nMlor of Kwatli's Grace\nLinta of Kwatli's Grace\nBerú of Kwatli's Grace\nKwatli's Grace\n(2) Set: Moving 15 meters increases your Eagle Skill damage by x50% for 8 seconds and reduces your Eagle Skills' active Cooldowns by 2 seconds.\n(3) Set: Gain 30% Damage Reduction while moving and for 1.5 seconds after.\n(5) Set: Gain 35% Movement Speed. Your Eagle Skills deal x225% increased damage while moving and for 1.5 seconds after."
   },
   "Fer of Kwatli's Grace": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/kwatli's_grace.png",
@@ -4638,7 +4690,7 @@
    "set": "",
    "mythic": false,
    "unique": true,
-   "tip": "Sunstained War-Crozier\nYour base Focus Skills benefit from all their Upgrades, and they increase the damage of your Potency Skills by x [20 - 25%] for 8 seconds, up to [100 - 125%]."
+   "tip": "Sunstained War-Crozier\nYour base Focus Skills benefit from all their Upgrades, and they increase the damage of your Potency Skills by x [20 - 25%] for 8 seconds, up to [100 - 125%].\nYour Potency Skill gain 1 additional Charge."
   },
   "Sunbird's Gorget": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
@@ -4667,6 +4719,13 @@
    "mythic": true,
    "unique": false,
    "tip": "Echo of Kwatli\nEagle Skills\nYou deal x [87.1%] increased damage to Vulnerable enemies.\n\nAfter making an enemy Vulnerable, your next direct damage dealt to them:\nHeals you for 5% of your Maximum Life\nGenerates 10 Vigor\nRemoves the Vulnerable Effect"
+  },
+  "Ring of Writhing Moon": {
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
+   "set": "",
+   "mythic": false,
+   "unique": true,
+   "tip": "Ring of Writhing Moon\nA Pestilent Swarm spawns from you every 4 seconds, dealing [X] Poison damage per hit.\n\nYour Pestilent Swarms now orbit around you and reduce an equipped Eagle Skill's cooldown by 0.25 seconds per hit."
   },
   "Linta of Abaddon's Flesh": {
    "art": "https://sunderarmor.com/DIABLO4/Charms/1/flesh_of_abaddon.png",

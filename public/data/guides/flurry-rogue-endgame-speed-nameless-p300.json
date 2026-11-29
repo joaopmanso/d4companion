@@ -5,9 +5,9 @@
  "build": "Dance of Knives Spin2Win Poison",
  "variant": "Speed Nameless (P300)",
  "url": "https://d4builds.gg/builds/flurry-rogue-endgame/?var=0",
- "updated": "November 25, 2026",
+ "updated": "November 28, 2026",
  "author": "",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "tier": "S",
  "short": "Flurry Dance of Knives",
  "slots": {
@@ -232,7 +232,12 @@
     "Damage Over Time Multiplier",
     "+1 Set Count To Legacy Of The Sightless"
    ],
-   "tempers": [],
+   "tempers": [
+    [
+     "movementSpeed",
+     "Natural Motion (Mobility)"
+    ]
+   ],
    "aspects": [
     "Earthstriker's Aspect"
    ],

@@ -23626,7 +23626,8 @@
   "Tectonic": "Rare Glyph\nSpirit (Lvl 150)\nBonus:\nFor every 5 Dexterity purchased within range, you deal + [24.1%] increased Critical Strike Damage.\nAdditional Bonus:\nCritical Strikes increase the damage an enemy takes from you by x3% for 20 seconds, up to x12%.\nRequirements (within radius):\n62 / 25 Dexterity\nLegendary Bonus:\nIncrease Critical Strike Damage by x [20%].",
   "Fulminate": "Rare Glyph\nEarth and Sky (Lvl 150)\nBonus:\nGrants + [477%] bonus to all Magic nodes within range.\nAdditional Bonus:\nNature Magic Skills deal x18% increased damage to Crowd Controlled or Vulnerable enemies.\nRequirements (within radius):\n45 / 40 Willpower\nLegendary Bonus:\nIncrease Nature Magic skill damage x [15.4%].",
   "Tracker": "Rare Glyph\nFang and Claw (Lvl 150)\nBonus:\nGrants + [477%] bonus to all Magic nodes within range.\nAdditional Bonus:\nWhile in Werewolf or Werebear form, Close enemies take x15% increased damage from you.\nRequirements (within radius):\n40 / 40 Willpower\nLegendary Bonus:\nIncrease damage while Shapeshifted by x [15.4%].",
-  "Bane": "Rare Glyph\nOutmatch (Lvl 150)\nBonus:\nGrants + [397.5%] bonus to all Rare nodes within range.\nAdditional Bonus:\nYou deal x20% increased Physical damage to Non-Elites and Bosses.\nRequirements (within radius):\n29 / 25 Dexterity\nLegendary Bonus:\nIncrease damage by x [15.4%]."
+  "Bane": "Rare Glyph\nOutmatch (Lvl 150)\nBonus:\nGrants + [397.5%] bonus to all Rare nodes within range.\nAdditional Bonus:\nYou deal x20% increased Physical damage to Non-Elites and Bosses.\nRequirements (within radius):\n29 / 25 Dexterity\nLegendary Bonus:\nIncrease damage by x [15.4%].",
+  "Guzzler": "Rare Glyph\nOutmatch (Lvl 150)\nBonus:\nGrants + [397.5%] bonus to all Rare nodes within range.\nAdditional Bonus:\nYou deal x20% increased Physical damage to Non-Elites and Bosses.\nRequirements (within radius):\n29 / 25 Dexterity\nLegendary Bonus:\nIncrease damage by x [15.4%]."
  },
  "tips": {
   "Crown of Lucion": "Crown of Lucion\nMythic Unique Helm\nPrimary Core Stat\nResource Cost Reduction\nMaximum Life\nArmor\nMaximum Life\nEach time you use a Skill with a Primary Resource Cost, gain x [9.75%] increased damage and Resource Cost is increased by +30% for 6 seconds, stacking up to 6 times.\nDropped By:\nAll Bosses, \nAstaroth",
@@ -23769,7 +23770,15 @@
   "Lac": "Lac\nRare Rune of Invocation\nRequires: 400 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Barbarian's Challenging Shout Skill, taunting enemies and reducing your damage taken for 3 seconds.",
   "Mlor of the Storm Shepherd": "Mlor of the Storm Shepherd\nStorm Skills\nStorm Shepherd's Call\nPhoba of the Storm Shepherd\nFer of the Storm Shepherd\nMlor of the Storm Shepherd\nLinta of the Storm Shepherd\nBerú of the Storm Shepherd\nStorm Shepherd's Call\n(2) Set: Storm Skills no longer cost Spirit to cast. Casting a Storm Skill consumes all available Spirit to increase Storm Skill damage by x0.25% per Spirit consumed for 4 seconds, up to x80%. Additional bonuses do not stack, but can be refreshed.\n(3) Set: Gain Cyclone Armor for free. Cyclone Armor grants x30% Damage Reduction and triggers when Close enemies damage you. This effect can only happen once every 10 seconds, affected by Cooldown Reduction.\n(5) Set: Storm Skills deal x100% damage and have a 20% chance to Double Cast and a 5% chance to Triple Cast. Double and Triple Casts gain a x350% damage bonus.",
   "Linta of the Storm Shepherd": "Linta of the Storm Shepherd\nNature Magic Skills\nStorm Shepherd's Call\nPhoba of the Storm Shepherd\nFer of the Storm Shepherd\nMlor of the Storm Shepherd\nLinta of the Storm Shepherd\nBerú of the Storm Shepherd\nStorm Shepherd's Call\n(2) Set: Storm Skills no longer cost Spirit to cast. Casting a Storm Skill consumes all available Spirit to increase Storm Skill damage by x0.25% per Spirit consumed for 4 seconds, up to x80%. Additional bonuses do not stack, but can be refreshed.\n(3) Set: Gain Cyclone Armor for free. Cyclone Armor grants x30% Damage Reduction and triggers when Close enemies damage you. This effect can only happen once every 10 seconds, affected by Cooldown Reduction.\n(5) Set: Storm Skills deal x100% damage and have a 20% chance to Double Cast and a 5% chance to Triple Cast. Double and Triple Casts gain a x350% damage bonus.",
-  "Tornado": "Tornado\nRank 15\nCore\nStorm\nNature Magic\nHuman\nSpirit Cost: 35\nLucky Hit: 8%\nConjure a swirling tornado for 4 seconds that deals [89%] damage to enemies.\nModifiers\nEach time you cast Tornado, there is a 20% chance to spawn an additional Tornado.\nTornado's Cast Speed is increased by x20%.\nAfter colliding with the target, Tornado explodes into 4 Mini-Tornadoes that seek enemies dealing [36%] damage. Mini-Tornadoes have half the normal duration.\nPhysical Damage"
+  "Tornado": "Tornado\nRank 15\nCore\nStorm\nNature Magic\nHuman\nSpirit Cost: 35\nLucky Hit: 8%\nConjure a swirling tornado for 4 seconds that deals [89%] damage to enemies.\nModifiers\nEach time you cast Tornado, there is a 20% chance to spawn an additional Tornado.\nTornado's Cast Speed is increased by x20%.\nAfter colliding with the target, Tornado explodes into 4 Mini-Tornadoes that seek enemies dealing [36%] damage. Mini-Tornadoes have half the normal duration.\nPhysical Damage",
+  "Vigorous Aspect": "Vigorous Aspect\nCodex • Druid\nGain x [20 - 30%] Damage Reduction while Shapeshifted into a Werewolf or Human.\nWillpower\nMaximum Life\nCooldown Reduction\nCompanion Skills\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)",
+  "Aspect of the Wildrage": "Aspect of the Wildrage\nDruid\nYour Companion Skill Cooldowns are reduced by [5 - 7.5] seconds and gain +1 Charge.\nWillpower\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\n+1 Set count to \nNafain's Bestiary\nRing, Amulet (+50%)",
+  "Poison Creeper": "Poison Creeper\nRank 1\nCompanion\nVersatile\nNature Magic\nSummon\nCooldown: 17 seconds\nLucky Hit: 28%\nPassive: Summon 1 poison creeper to periodically emerge from the ground every 7 seconds, applying [65%] Poisoning damage over 6 seconds to an enemy in the area.\nActive: Vines strangle all surrounding enemies, Immobilizing them for 2 seconds and Poisoning them for [180%] damage over 2 seconds.\nModifiers\nActive: Poison Creeper's active effect becomes an aura around you for 4 seconds, dealing [324%] total Poisoning damage and Slowing enemies by 80%. Poison Creeper no longer Immobilizes.\nPoison Damage",
+  "Purified Lightbringer": "Purified Lightbringer\nUnique 2h Mace\nWeapon Damage\nRanks to Pulverize\nAll Damage Multiplier\nWillpower\nCritical Strike Chance\nPulverize pulls Distant enemies towards you. In addition, Pulverize deals x [100 - 125%] bonus damage. This damage bonus is increased by x [200 - 250%] if the target was pulled towards you, is Unstoppable or a Boss.\nDruid\nDropped By:\nButcher",
+  "Aspect of Dominance": "Aspect of Dominance\nEvery Class\nCrowd Controlling an enemy grants [1 - 2] Resolve.\nWillpower\nMaximum Life\nArmor\nMovement Speed\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
+  "Vehement Brawler's Aspect": "Vehement Brawler's Aspect\nEvery Class\nCasting an Ultimate Skill increases your damage by x [35 - 50%] for 8 seconds. Gain 2 additional Ultimate Skill Ranks.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+  "Thul": "Thul\nRare Rune of Invocation\nRequires: 300 Offering (Overflow: Increased Size)\nCooldown: 1 seconds\nInvoke the Sorcerer's Mystical Frost Nova, inflicting Freeze and Vulnerable onto enemies.",
+  "Linta of the Den Mother": "Linta of the Den Mother\nWerebear Skills\nMight of the Den Mother\nPhoba of the Den Mother\nFer of the Den Mother\nMlor of the Den Mother\nLinta of the Den Mother\nBerú of the Den Mother\nMight of the Den Mother\n(2) Set: Taking or dealing damage in Werebear form grants 1 stack of Stoicism, (2 while Berserking) which increases your damage by 4%. Stacks up to 20 times and lasts forever. Stacks are removed when taking direct damage.\n(3) Set: Increases your Damage Reduction while in Werebear form by 25% and an additional +10% while Berserking.\n(5) Set: At 40 stacks of Stoicism, you explode in a feral Rampage for 10 seconds. While Rampaging, you grow larger allowing your Werebear Skills to deal x225% bonus damage. In addition, Rampaging allows you to move Unhindered through enemies Knocking them Down. Rampaging lasts forever while you are above 15 stacks."
  },
  "catalog": {
   "items": {
@@ -23784,7 +23793,7 @@
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
     "rarity": "legendary",
     "kind": "legendary",
-    "slot": "Chest Armor",
+    "slot": "Helm",
     "tip": "Aspect of Glynn's Anvil\nDruid\nYour maximum Resolve is increased by 2 and you gain [3 - 4%] Damage Reduction per Resolve up to x40%.\nWillpower\nMaximum Life\nArmor\nSpirit Regeneration\nMaximum Resolve Stacks\nCritical Strike Chance\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "Archdruid's Aspect": {
@@ -23866,8 +23875,8 @@
    },
    "The Basilisk": {
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/the_basilisk.png",
-    "rarity": "unique",
-    "kind": "unique",
+    "rarity": "mythic",
+    "kind": "mythic",
     "slot": "2H Weapon",
     "tip": "The Basilisk\nUnique Staff\nWeapon Damage\nCritical Strike Damage Multiplier\nMaximum Life\nWillpower\nAttack Speed\nPetrified enemies have a + [80 - 100%] increased chance to be Critically Struck and take x [60 - 90%] increased damage. Additionally, Earth Skills Petrify Healthy enemies for 3 seconds.\nDruid\nDropped By:\nGrigoire"
    },
@@ -23910,7 +23919,7 @@
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
     "rarity": "legendary",
     "kind": "aspect",
-    "slot": "Amulet",
+    "slot": "Ring 2",
     "tip": "Splinter of the Black Soulstone\nSoul Splinter\nJewelry:50 All Stats\nYour kills absorbs a soul for 10 seconds. Each soul increases your damage by x2.5%, but increases your damage taken by 1%. This effect can stack up to 200 times, but does not refresh."
    },
    "Aspect of the Orange Herald": {
@@ -23938,8 +23947,8 @@
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
     "rarity": "legendary",
     "kind": "aspect",
-    "slot": "Gloves",
-    "tip": "Conceited Aspect\nEvery Class\nDeal x [40 - 60%] increased damage while you have a Barrier active.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCooldown Reduction\nDamage Over Time\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "slot": "Ring 1",
+    "tip": "Conceited Aspect\nEvery Class\nDeal x [40 - 60%] increased damage while you have a Barrier active.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCooldown Reduction\nMaximum Resolve Stacks\nAspect of Anger Management\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "Aspect of Dominance": {
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
@@ -24008,7 +24017,7 @@
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
     "rarity": "legendary",
     "kind": "aspect",
-    "slot": "2H Weapon",
+    "slot": "Weapon",
     "tip": "Shepherd's Aspect\nCodex • Druid\nCompanion Skills deal an additional [2 - 3%] damage per Companion you have.\nWeapon Damage\nWillpower\nCritical Strike Damage Multiplier\nLightning Damage Multiplier\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "Aspect of Reanimation": {
@@ -24086,7 +24095,7 @@
     "rarity": "legendary",
     "kind": "legendary",
     "slot": "Ring 2",
-    "tip": "Aspect of the Followed Path\nCodex • Druid\nSkills Cast in the base Shapeshift form gain x [45 - 60%] increased damage.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Splinter of the Mother\nSoul Splinter\nJewelry:4375 Physical Resistance\nYou are Unhindered. Touching enemies makes them Vulnerable for 10 seconds. After touching 250 enemies, you are Stunned for 4 seconds."
    },
    "Purified Lightbringer": {
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/purified_lightbringer.png",
@@ -24227,6 +24236,27 @@
     "kind": "unique",
     "slot": "Amulet",
     "tip": "Banished Lord's Talisman\nUnique Amulet\nPrimary Core Stat\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nExploiter's Aspect\nAfter you spend 275 of your Primary Resource, gain 4 stacks of Overpower. Consuming Overpower increases your Critical Strike damage by x [80 - 100%] for 8 seconds.\nDropped By:\nAll Bosses"
+   },
+   "Vigorous Aspect": {
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
+    "rarity": "legendary",
+    "kind": "aspect",
+    "slot": "Helm",
+    "tip": "Vigorous Aspect\nCodex • Druid\nGain x [20 - 30%] Damage Reduction while Shapeshifted into a Werewolf or Human.\nWillpower\nMaximum Life\nCooldown Reduction\nCompanion Skills\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+   },
+   "Aspect of the Wildrage": {
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/resource.png",
+    "rarity": "legendary",
+    "kind": "legendary",
+    "slot": "Ring 1",
+    "tip": "Aspect of the Wildrage\nDruid\nYour Companion Skill Cooldowns are reduced by [5 - 7.5] seconds and gain +1 Charge.\nWillpower\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\n+1 Set count to \nNafain's Bestiary\nRing, Amulet (+50%)"
+   },
+   "Arioc's Needle": {
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/arioc's_needle.png",
+    "rarity": "unique",
+    "kind": "unique",
+    "slot": "2H Weapon",
+    "tip": "Arioc's Needle\nWerewolf Skills\nGain x [17.5 - 25%] Deadly Strike Chance. Your Deadly Strikes deal x [35 - 50%] increased damage."
    }
   },
   "charms": {
@@ -24333,7 +24363,7 @@
     "set": "",
     "mythic": false,
     "unique": true,
-    "tip": "Might of the Ursine\nRank to Companion Skills\nMaximum Life\nGain x [2 - 4%] bonus damage to Werebear Skills for each stack of Resolve while in Werebear form. Additionally, you automatiicaly gain 1 stack of Resolve every 1 seconds while in Werebear form."
+    "tip": "Might of the Ursine\nNature Magic Skills\nGain x [2 - 4%] bonus damage to Werebear Skills for each stack of Resolve while in Werebear form. Additionally, you automatiicaly gain 1 stack of Resolve every 1 seconds while in Werebear form."
    },
    "Hellfire Torch": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
@@ -24375,14 +24405,14 @@
     "set": "Nafain'S Bestiary",
     "mythic": false,
     "unique": false,
-    "tip": "Mlor of Nafain's Bestiary\nAll Stats\nNature Magic Skills\nNafain's Bestiary\nPhoba of Nafain's Bestiary\nFer of Nafain's Bestiary\nMlor of Nafain's Bestiary\nLinta of Nafain's Bestiary\nBerú of Nafain's Bestiary\nNafain's Bestiary\n(2) Set: Summon a Bear Companion that attacks enemies for 1 damage and may cast Battle Roar increasing the damage of all Companions by x60% for 10 seconds. (5 second cooldown)\n(3) Set: 30% of the damage you take is split between you and your Bear Companion. When you or your Bear Companion becomes Injured, your Bear Companion casts Debilitating Roar on enemies and fully heals.\n(5) Set: Gain 1 additional Bear and all other Companions of each type. Gain all Companion Side Upgrades for free and increases Companion Damage by x250%. Your Companions slightly grow in size."
+    "tip": "Mlor of Nafain's Bestiary\nCompanion Skills\nNafain's Bestiary\nPhoba of Nafain's Bestiary\nFer of Nafain's Bestiary\nMlor of Nafain's Bestiary\nLinta of Nafain's Bestiary\nBerú of Nafain's Bestiary\nNafain's Bestiary\n(2) Set: Summon a Bear Companion that attacks enemies for 1 damage and may cast Battle Roar increasing the damage of all Companions by x60% for 10 seconds. (5 second cooldown)\n(3) Set: 30% of the damage you take is split between you and your Bear Companion. When you or your Bear Companion becomes Injured, your Bear Companion casts Debilitating Roar on enemies and fully heals.\n(5) Set: Gain 1 additional Bear and all other Companions of each type. Gain all Companion Side Upgrades for free and increases Companion Damage by x250%. Your Companions slightly grow in size."
    },
    "Phoba of Nafain's Bestiary": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/nafain's_bestiary.png",
     "set": "Nafain'S Bestiary",
     "mythic": false,
     "unique": false,
-    "tip": "Phoba of Nafain's Bestiary\nNature Magic Skills\nAll Stats\nNafain's Bestiary\nPhoba of Nafain's Bestiary\nFer of Nafain's Bestiary\nMlor of Nafain's Bestiary\nLinta of Nafain's Bestiary\nBerú of Nafain's Bestiary\nNafain's Bestiary\n(2) Set: Summon a Bear Companion that attacks enemies for 1 damage and may cast Battle Roar increasing the damage of all Companions by x60% for 10 seconds. (5 second cooldown)\n(3) Set: 30% of the damage you take is split between you and your Bear Companion. When you or your Bear Companion becomes Injured, your Bear Companion casts Debilitating Roar on enemies and fully heals.\n(5) Set: Gain 1 additional Bear and all other Companions of each type. Gain all Companion Side Upgrades for free and increases Companion Damage by x250%. Your Companions slightly grow in size."
+    "tip": "Phoba of Nafain's Bestiary\nCompanion Skills\nNafain's Bestiary\nPhoba of Nafain's Bestiary\nFer of Nafain's Bestiary\nMlor of Nafain's Bestiary\nLinta of Nafain's Bestiary\nBerú of Nafain's Bestiary\nNafain's Bestiary\n(2) Set: Summon a Bear Companion that attacks enemies for 1 damage and may cast Battle Roar increasing the damage of all Companions by x60% for 10 seconds. (5 second cooldown)\n(3) Set: 30% of the damage you take is split between you and your Bear Companion. When you or your Bear Companion becomes Injured, your Bear Companion casts Debilitating Roar on enemies and fully heals.\n(5) Set: Gain 1 additional Bear and all other Companions of each type. Gain all Companion Side Upgrades for free and increases Companion Damage by x250%. Your Companions slightly grow in size."
    },
    "Berú of Nafain's Bestiary": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/nafain's_bestiary.png",
@@ -24446,6 +24476,20 @@
     "mythic": false,
     "unique": true,
     "tip": "Tibault's Will\nYou deal x [15 - 20%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after."
+   },
+   "Accord of the Wilds": {
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
+    "set": "",
+    "mythic": false,
+    "unique": true,
+    "tip": "Accord of the Wilds\nRank to Companion Skills\nYour Companion Skills each gain 1 additional companion and deal x [40 - 50%] bonus damage.\n\nGain the Passive Effect of Ravens, Wolves, and Poison Creeper for free."
+   },
+   "Linta of the Den Mother": {
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/might_of_the_den_mother.png",
+    "set": "Might of the Den Mother",
+    "mythic": false,
+    "unique": false,
+    "tip": "Linta of the Den Mother\nWerebear Skills\nMight of the Den Mother\nPhoba of the Den Mother\nFer of the Den Mother\nMlor of the Den Mother\nLinta of the Den Mother\nBerú of the Den Mother\nMight of the Den Mother\n(2) Set: Taking or dealing damage in Werebear form grants 1 stack of Stoicism, (2 while Berserking) which increases your damage by 4%. Stacks up to 20 times and lasts forever. Stacks are removed when taking direct damage.\n(3) Set: Increases your Damage Reduction while in Werebear form by 25% and an additional +10% while Berserking.\n(5) Set: At 40 stacks of Stoicism, you explode in a feral Rampage for 10 seconds. While Rampaging, you grow larger allowing your Werebear Skills to deal x225% bonus damage. In addition, Rampaging allows you to move Unhindered through enemies Knocking them Down. Rampaging lasts forever while you are above 15 stacks."
    }
   },
   "seals": {

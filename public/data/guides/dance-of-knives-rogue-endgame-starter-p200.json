@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/?var=2",
  "updated": "November 28, 2026",
  "author": "",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "tier": "A",
  "short": "Shadow Dance of Knives",
  "slots": {
@@ -78,11 +78,11 @@
    ],
    "aspects": [],
    "sockets": [
-    "Igni",
+    "Cir",
     "Gar"
    ],
    "socketArt": {
-    "Igni": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+    "Cir": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
     "Gar": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
    }
   },
@@ -142,12 +142,12 @@
    ],
    "aspects": [],
    "sockets": [
-    "Bac",
-    "Jah"
+    "Yax",
+    "Mot"
    ],
    "socketArt": {
-    "Bac": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
-    "Jah": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
+    "Yax": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+    "Mot": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
    }
   },
   "boots": {
@@ -222,11 +222,11 @@
   "amulet": {
    "name": "Amulet",
    "item": {
-    "name": "Aspect of Imitated Imbuement",
+    "name": "Aspect of Malice",
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Imitated Imbuement\nRogue\nYour Shadow Clones and Shades also mimic the Imbuements applied to your Skills.\n\nCasting an Imbuement Skill increases your Non-physical damage by x [40 - 60%] for 9 seconds.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nImbuement Potency\n+1 Set count to \nSpellbound Steel\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Malice\nCodex • Rogue\nYou deal x [40 - 55%] increased damage to Vulnerable enemies, and x [15 - 20%] increased damage to Knocked Down enemies.\nAll Skills\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDamage Over Time Multiplier\nImbuement Potency\nEarthstriker's Aspect\n+1 Set count to \nLegacy of the Sightless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critChance",
@@ -241,7 +241,12 @@
     "Aspect Of Siphoning Strikes",
     "+1 Set Count To Legacy Of The Sightless"
    ],
-   "tempers": [],
+   "tempers": [
+    [
+     "movementSpeed",
+     "Natural Motion (Mobility)"
+    ]
+   ],
    "aspects": [],
    "sockets": [
     "Ruby"
@@ -253,11 +258,11 @@
   "ring1": {
    "name": "Ring 1",
    "item": {
-    "name": "Breakneck Bandit's Aspect",
-    "kind": "aspect",
+    "name": "Aspect of Imitated Imbuement",
+    "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Breakneck Bandit's Aspect\nCodex • Rogue\nLucky Hit: Cutthroat Skills have up to a 50% chance to Execute enemies.\n\nCutthroat Skills deal x [40 - 55%] increased damage.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nImbuement Potency\n+1 Set count to \nWay of the Blurring Blade\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Imitated Imbuement\nRogue\nYour Shadow Clones and Shades also mimic the Imbuements applied to your Skills.\n\nCasting an Imbuement Skill increases your Non-physical damage by x [40 - 60%] for 9 seconds.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nImbuement Potency\n+1 Set count to \nSpellbound Steel\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critChance",
@@ -316,8 +321,8 @@
    "name": "Dual-Wield Weapon 1",
    "item": {
     "name": "Etna's Lost Dagger",
-    "kind": "unique",
-    "rarity": "unique",
+    "kind": "mythic",
+    "rarity": "mythic",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/etna's_lost_dagger.png",
     "tip": "Etna's Lost Dagger\nMythic Unique 1h Dagger\nWeapon Damage\nRanks to Imbuements Skills\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nDeal 2 different types of Non-Physical damage increases the Potency of your Imbuement Skills by x [78%] and Non-Physical damage by x [78%] for 8 seconds.\n\nBasic Skills are now Imbueable.\nRogue\nDropped By:\nHarbinger of Hatred"
    },
@@ -387,24 +392,24 @@
  },
  "runes": [
   {
-   "name": "Bac",
+   "name": "Cir",
    "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
-   "tip": "Bac\nLegendary Rune of Ritual\nGain: 50 Offering\nTravel 5 meters."
-  },
-  {
-   "name": "Jah",
-   "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
-   "tip": "Jah\nLegendary Rune of Invocation\nRequires: 250 Offering (Overflow: Store Excess Offering)\nCooldown: 2 seconds\nReplace your next Evade with the Sorcerer's Teleport, blinking further, dealing damage, and becoming Unstoppable."
-  },
-  {
-   "name": "Igni",
-   "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
-   "tip": "Igni\nLegendary Rune of Ritual\nGain: 25 Offering\nStores offering every 0.3 seconds. Cast a non-Basic Skill to gain the stored offering. (Up to 500 Offering)."
+   "tip": "Cir\nMagic Rune of Ritual\nGain: 300 Offering\nCast 5 Skills then become exhausted for 3 seconds."
   },
   {
    "name": "Gar",
    "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
    "tip": "Gar\nMagic Rune of Invocation\nRequires: 25 Offering (Overflow: Gain Multiple Stacks)\nCooldown: 1 seconds\nGain 2% Critical Strike Chance for 5 seconds, up to 10%."
+  },
+  {
+   "name": "Yax",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+   "tip": "Yax\nMagic Rune of Ritual\nGain: 200 Offering\nDrink a Healing Potion."
+  },
+  {
+   "name": "Mot",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
+   "tip": "Mot\nRare Rune of Invocation\nRequires: 150 Offering (Overflow: Gain Multiple Shadows)\nCooldown: 1 seconds\nGain a shadow from the Rogue's Dark Shroud, reducing damage taken per shadow."
   }
  ],
  "talisman": {
@@ -725,15 +730,12 @@
     "11,12",
     "11,13",
     "12,8",
-    "12,10",
-    "12,11",
     "12,12",
     "13,8",
     "13,11",
     "13,12",
     "14,8",
     "14,11",
-    "14,12",
     "15,5",
     "15,6",
     "15,7",
@@ -791,19 +793,15 @@
     "12,11",
     "13,11",
     "14,11",
-    "15,7",
     "15,8",
     "15,11",
-    "16,7",
     "16,8",
     "16,9",
     "16,10",
     "16,11",
     "16,12",
     "16,13",
-    "16,14",
-    "17,7",
-    "17,8"
+    "16,14"
    ]
   }
  ]

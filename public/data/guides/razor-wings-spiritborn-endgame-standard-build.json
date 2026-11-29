@@ -5,9 +5,9 @@
  "build": "Razor Wings - Spiritborn",
  "variant": "Standard Build",
  "url": "https://d4builds.gg/builds/razor-wings-spiritborn-endgame/?var=0",
- "updated": "September 19, 2026",
+ "updated": "November 29, 2026",
  "author": "",
- "checked": "2026-11-14",
+ "checked": "2026-11-29",
  "tier": "",
  "short": "Razor Wings - Spiritborn",
  "slots": {
@@ -18,19 +18,20 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/harmony_of_ebewaka.png",
-    "tip": "Harmony of Ebewaka\nMythic Unique Helm\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Resolve Stacks\nAccording to your secondary Spirit Hall choice, your Skills are all additionally Jaguar, Eagle, Gorilla, or Centipede Skills.\n\nYour Skills deal x [39%] increased damage per Spirit type they have.\nSpiritborn\nDropped By:\nBartuc"
+    "tip": "Harmony of Ebewaka\nMythic Unique Helm\nDexterity\nMaximum Life\nMaximum Resource\nResource Generation\nMaximum Life\nAccording to your secondary Spirit Hall choice, your Skills are all additionally Jaguar, Eagle, Gorilla, or Centipede Skills.\n\nYour Skills deal x [32.5%] increased damage per Spirit type they have.\nSpiritborn\nDropped By:\nBartuc"
    },
    "affixes": [
     "dexterity",
     "life",
-    "armor",
+    "cdr",
     "resAll"
    ],
    "affixNames": [
     "Dexterity",
     "Maximum Life",
-    "Armor",
-    "Resistance To All Elements"
+    "Cooldown Reduction",
+    "Resistance To All Elements",
+    "Horadric Affix"
    ],
    "tempers": [],
    "aspects": [],
@@ -46,25 +47,23 @@
   "chest": {
    "name": "Chest Armor",
    "item": {
-    "name": "Enigma",
-    "kind": "runeword",
+    "name": "Jacinth Shell",
+    "kind": "unique",
     "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/d4_chest_armor.png",
-    "tip": "Enigma\nUnique Chest Armor\nRanks to All Skills\nMovement Speed\nDamage Reduction\nMaximum Life\nArmor\nJahIthBer\nMaximum Resolve Stacks\nYour Evade is now Sorcerer's Teleport and costs 33 Primary Resource."
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/jacinth_shell.png",
+    "tip": "Jacinth Shell\nMythic Unique Chest Armor\nDexterity\nVigor per Second\nMaximum Life\nArmor\nMaximum Life\nEach of your active Cooldowns grants x [11.7%] Damage Reduction, and each second, they drain 10% of your Maximum Vigor from you to reduce their durations by 1.5 seconds.\nSpiritborn\nDropped By:\nAndariel"
    },
    "affixes": [
-    "ranksAll",
-    "movementSpeed",
-    "damageReduction",
+    "dexterity",
     "life",
     "armor"
    ],
    "affixNames": [
-    "Ranks To All Skills",
-    "Movement Speed",
-    "Damage Reduction",
+    "Dexterity",
+    "Vigor Per Second",
     "Maximum Life",
-    "Armor"
+    "Armor",
+    "Horadric Affix"
    ],
    "tempers": [],
    "aspects": [],
@@ -80,11 +79,11 @@
   "gloves": {
    "name": "Gloves",
    "item": {
-    "name": "Aspect of Plains Power",
+    "name": "Aspect of Fleet Wings",
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Plains Power\nSpiritborn\nLucky Hit: Up to a +25% chance to create a Mystic Circle for 10 seconds.\n\nCasting a Jaguar Skill in Mystic Circles empowers them to refresh Ferocity's duration and increase your damage by x [8 - 12%] per stack while you remain within.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Fleet Wings\nSpiritborn\nYour Eagle Skill damage is increased by x [25 - 35%] of your Movement Speed.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nLightning Damage Multiplier\nCritical Strike Damage\nAspect of Apprehension\n+1 Set count to \nKwatli's Grace\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critDamage",
@@ -95,7 +94,8 @@
     "Critical Strike Damage Multiplier",
     "Vulnerable Damage Multiplier",
     "All Damage Multiplier",
-    "Attack Speed"
+    "Attack Speed",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -110,11 +110,11 @@
   "pants": {
    "name": "Pants",
    "item": {
-    "name": "Aspect of Glynn's Anvil",
-    "kind": "legendary",
-    "rarity": "legendary",
-    "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
-    "tip": "Aspect of Glynn's Anvil\nSpiritborn\nYour maximum Resolve is increased by 2 and you gain [3 - 4%] Damage Reduction per Resolve up to x40%.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Resolve Stacks\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+    "name": "Temerity",
+    "kind": "unique",
+    "rarity": "unique",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/temerity.png",
+    "tip": "Temerity\nUnique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Resolve Stacks\nEffects that Heal you beyond 100% Life grant you a Barrier up to [80 - 100%] of your Maximum Life that lasts for 4 seconds.\n\nYou may now drink your Healing Potion while at full Life.\nDropped By:\nAll Bosses, \nHarbinger of Hatred"
    },
    "affixes": [
     "dexterity",
@@ -123,10 +123,11 @@
     "resAll"
    ],
    "affixNames": [
-    "Dexterity",
+    "Primary Core Stat",
     "Maximum Life",
     "Armor",
-    "Resistance To All Elements"
+    "Resistance To All Elements",
+    "Horadric Affix"
    ],
    "tempers": [],
    "aspects": [],
@@ -141,23 +142,23 @@
   "boots": {
    "name": "Boots",
    "item": {
-    "name": "Aspect of Sky Power",
+    "name": "Aspect of Apprehension",
     "kind": "legendary",
     "rarity": "legendary",
-    "art": "https://sunderarmor.com/DIABLO4/Codex/1/mobility.png",
-    "tip": "Aspect of Sky Power\nSpiritborn\nLucky Hit: Up to a +25% chance to create a Mystic Circles for 10 seconds.\n\nCasting an Eagle Skill in Mystic Circles empowers them to move with you and explode for [X - X] Lightning damage when you Evade.\nDexterity\nMaximum Life\nMovement Speed\nResistance to All Elements\nMovement Speed\nBoots, Amulet (+50%)"
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
+    "tip": "Aspect of Apprehension\nCodex • Spiritborn\nOnce an enemy is Slowed by at least 80%, they also become Feared for 3 seconds. You deal x [30 - 40%] increased damage to Feared enemies.\nMaximum Life\nDexterity\nResistance to All Elements\nArmor\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
     "life",
-    "movementSpeed",
-    "resAll"
+    "movementSpeed"
    ],
    "affixNames": [
     "Dexterity",
     "Maximum Life",
     "Movement Speed",
-    "Resistance To All Elements"
+    "Attacks Reduce Evade's Cooldown",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -172,22 +173,24 @@
   "weapon": {
    "name": "Weapon",
    "item": {
-    "name": "Sunstained War-Crozier",
-    "kind": "mythic",
-    "rarity": "mythic",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/sunstained_war-crozier.png",
-    "tip": "Sunstained War-Crozier\nMythic Unique Quarterstaff\nWeapon Damage\nRanks to Potency Skills\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nCritical Strike Chance\nYour base Focus Skills benefit from all their Upgrades, and they increase the damage of your Potency Skills by x [91%] for 8 seconds, up to [455%].\nSpiritborn\nDropped By:\nGrigoire"
+    "name": "Aspect of Plains Power",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Aspect of Plains Power\nSpiritborn\nLucky Hit: Up to a +25% chance to create a Mystic Circle for 10 seconds.\n\nCasting a Jaguar Skill in Mystic Circles empowers them to refresh Ferocity's duration and increase your damage by x [8 - 12%] per stack while you remain within.\nWeapon Damage\nDexterity\nMaximum Life\nCritical Strike Damage Multiplier\nCritical Strike Chance\nMaximum Ferocity\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
-    "weaponDamage",
-    "ranks:potency-skills",
+    "dexterity",
+    "life",
     "critDamage"
    ],
    "affixNames": [
-    "Weapon Damage",
-    "Ranks To Potency Skills",
+    "Weapon Type",
+    "Dexterity",
+    "Maximum Life",
     "Critical Strike Damage Multiplier",
-    "All Damage Multiplier"
+    "All Damage Multiplier",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -211,7 +214,7 @@
     "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Ferocious Aspect\nCodex • Spiritborn\nYour Maximum Ferocity stacks are increased by [4 - 6].\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nMaximum Resource\nMaximum Resolve Stacks\nAspect of Interdiction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Ferocious Aspect\nCodex • Spiritborn\nYour Maximum Ferocity stacks are increased by [4 - 6].\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nLightning Damage Multiplier\nCritical Strike Damage\n+1 Set count to \nRezoka's Rage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critDamage",
@@ -223,15 +226,21 @@
     "Vulnerable Damage Multiplier",
     "All Damage Multiplier",
     "Dexterity",
-    "Aspect Of Interdiction"
+    "Aspect Of Interdiction",
+    "+1 Set Count To Kwatli's Grace"
    ],
-   "tempers": [],
+   "tempers": [
+    [
+     "cdr",
+     "Worldly Stability (Resource)"
+    ]
+   ],
    "aspects": [],
    "sockets": [
-    "Splinter of Hellfire"
+    "Ruby"
    ],
    "socketArt": {
-    "Splinter of Hellfire": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_hellfire.png"
+    "Ruby": "https://sunderarmor.com/DIABLO4/Gems/grand-ruby.png"
    }
   },
   "ring1": {
@@ -241,7 +250,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of Pain\nSoul Splinter\nJewelry:4375 Poison Resistance\nYou gain 25% Damage Reduction, but you lose 30% Movement Speed."
+    "tip": "Aspect of Redirected Force\nCodex • Spiritborn\nGain increased Critical Strike Damage equal to x [40 - 60%] of your Block Chance. Blocking doubles this bonus for 10 seconds.\nCritical Strike Chance\nCooldown Reduction\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nResource Cost Reduction\n+1 Set count to \nBliss of the Multitude\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critDamage",
@@ -252,20 +261,21 @@
     "Critical Strike Damage Multiplier",
     "Vulnerable Damage Multiplier",
     "All Damage Multiplier",
-    "Critical Strike Chance"
+    "Critical Strike Chance",
+    "+1 Set Count To Kwatli's Grace"
    ],
    "tempers": [
     [
-     "resourceGen",
+     "cdr",
      "Worldly Stability (Resource)"
     ]
    ],
    "aspects": [],
    "sockets": [
-    "Splinter of the Black Soulstone"
+    "Topaz"
    ],
    "socketArt": {
-    "Splinter of the Black Soulstone": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_the_black_soulstone.png"
+    "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
    }
   },
   "ring2": {
@@ -286,20 +296,21 @@
     "Critical Strike Damage Multiplier",
     "Vulnerable Damage Multiplier",
     "All Damage Multiplier",
-    "Critical Strike Chance"
+    "Critical Strike Chance",
+    "+1 Set Count To Rezoka's Rage"
    ],
    "tempers": [
     [
-     "resourceGen",
+     "cdr",
      "Worldly Stability (Resource)"
     ]
    ],
    "aspects": [],
    "sockets": [
-    "Splinter of Pain"
+    "Emerald"
    ],
    "socketArt": {
-    "Splinter of Pain": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_pain.png"
+    "Emerald": "https://sunderarmor.com/DIABLO4/Gems/grand-emerald.png"
    }
   }
  },
@@ -326,40 +337,45 @@
   }
  ],
  "talisman": {
-  "seal": null,
+  "seal": {
+   "name": "Seal of the Diamond Mind",
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal.png",
+   "affix": "",
+   "tip": "Seal of the Diamond Mind of the Diamond Mind\nReduces the number of Charms needed for Set bonuses by 1 (to a minimum of 2)"
+  },
   "charms": [
    {
-    "name": "Berú of Rezoka's Rage",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/rezoka's_rage.png",
-    "set": "Rezoka'S Rage",
+    "name": "Fer of Kwatli's Grace",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/kwatli's_grace.png",
+    "set": "Kwatli'S Grace",
     "mythic": false,
-    "affix": "Rezoka's Rage",
-    "tip": "Berú of Rezoka's Rage\nRezoka's Rage\nPhoba of Rezoka's Rage\nFer of Rezoka's Rage\nMlor of Rezoka's Rage\nLinta of Rezoka's Rage\nBerú of Rezoka's Rage\nRezoka's Rage\n(2) Set: Dealing direct damage to enemies 65 times grants Prowess for 5 seconds, stacking up to 5 times, but does not refresh at 5 stacks. Jaguar Skills gain +5% Cast Speed and x10% Critical Strike Damage per stack.\n(3) Set: Gain 5% Dodge Chance and 5% Damage Reduction per stack of Prowess.\n(5) Set: Prowess now lasts 8 seconds and its bonuses are increased by 25%. While you have 5 stacks of Prowess, your Ferocity is overfilled by 2 and your Jaguar Skills deal x25% increased damage per Ferocity you have. Prowess can no be refreshed."
+    "affix": "Kwatli's Grace",
+    "tip": "Fer of Kwatli's Grace\nKwatli's Grace\nPhoba of Kwatli's Grace\nFer of Kwatli's Grace\nMlor of Kwatli's Grace\nLinta of Kwatli's Grace\nBerú of Kwatli's Grace\nKwatli's Grace\n(2) Set: Moving 15 meters increases your Eagle Skill damage by x50% for 8 seconds and reduces your Eagle Skills' active Cooldowns by 2 seconds.\n(3) Set: Gain 30% Damage Reduction while moving and for 1.5 seconds after.\n(5) Set: Gain 35% Movement Speed. Your Eagle Skills deal x225% increased damage while moving and for 1.5 seconds after."
    },
    {
-    "name": "Protean Heart",
+    "name": "Sunstained War-Crozier",
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
     "set": "",
     "mythic": false,
     "unique": true,
     "affix": "",
-    "tip": "Protean Heart\nThe Base Spirit of a Skill cast grants:\nEagle: + [17 - 20%] Movement Speed\nGorilla: [17 - 20%] Damage Reduction\nJaguar: [17 - 20%] Attack Speed\nCentipede: [1.7 - 2%] Life per Second\n\nCasting a Skill of a different Base Spirit:\nSwaps to the new bonus\nIncreases Core Stats by +100% for 7 seconds"
+    "tip": "Sunstained War-Crozier\nYour base Focus Skills benefit from all their Upgrades, and they increase the damage of your Potency Skills by x [20 - 25%] for 8 seconds, up to [100 - 125%].\nYour Potency Skill gain 1 additional Charge."
    },
    {
-    "name": "Fer of Rezoka's Rage",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/rezoka's_rage.png",
-    "set": "Rezoka'S Rage",
+    "name": "Berú of Kwatli's Grace",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/kwatli's_grace.png",
+    "set": "Kwatli'S Grace",
     "mythic": false,
-    "affix": "Rezoka's Rage",
-    "tip": "Fer of Rezoka's Rage\nRezoka's Rage\nPhoba of Rezoka's Rage\nFer of Rezoka's Rage\nMlor of Rezoka's Rage\nLinta of Rezoka's Rage\nBerú of Rezoka's Rage\nRezoka's Rage\n(2) Set: Dealing direct damage to enemies 65 times grants Prowess for 5 seconds, stacking up to 5 times, but does not refresh at 5 stacks. Jaguar Skills gain +5% Cast Speed and x10% Critical Strike Damage per stack.\n(3) Set: Gain 5% Dodge Chance and 5% Damage Reduction per stack of Prowess.\n(5) Set: Prowess now lasts 8 seconds and its bonuses are increased by 25%. While you have 5 stacks of Prowess, your Ferocity is overfilled by 2 and your Jaguar Skills deal x25% increased damage per Ferocity you have. Prowess can no be refreshed."
+    "affix": "Kwatli's Grace",
+    "tip": "Berú of Kwatli's Grace\nKwatli's Grace\nPhoba of Kwatli's Grace\nFer of Kwatli's Grace\nMlor of Kwatli's Grace\nLinta of Kwatli's Grace\nBerú of Kwatli's Grace\nKwatli's Grace\n(2) Set: Moving 15 meters increases your Eagle Skill damage by x50% for 8 seconds and reduces your Eagle Skills' active Cooldowns by 2 seconds.\n(3) Set: Gain 30% Damage Reduction while moving and for 1.5 seconds after.\n(5) Set: Gain 35% Movement Speed. Your Eagle Skills deal x225% increased damage while moving and for 1.5 seconds after."
    },
    {
-    "name": "Phoba of Rezoka's Rage",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/rezoka's_rage.png",
-    "set": "Rezoka'S Rage",
-    "mythic": false,
-    "affix": "Rezoka's Rage",
-    "tip": "Phoba of Rezoka's Rage\nRezoka's Rage\nPhoba of Rezoka's Rage\nFer of Rezoka's Rage\nMlor of Rezoka's Rage\nLinta of Rezoka's Rage\nBerú of Rezoka's Rage\nRezoka's Rage\n(2) Set: Dealing direct damage to enemies 65 times grants Prowess for 5 seconds, stacking up to 5 times, but does not refresh at 5 stacks. Jaguar Skills gain +5% Cast Speed and x10% Critical Strike Damage per stack.\n(3) Set: Gain 5% Dodge Chance and 5% Damage Reduction per stack of Prowess.\n(5) Set: Prowess now lasts 8 seconds and its bonuses are increased by 25%. While you have 5 stacks of Prowess, your Ferocity is overfilled by 2 and your Jaguar Skills deal x25% increased damage per Ferocity you have. Prowess can no be refreshed."
+    "name": "Hellfire Torch",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
+    "set": "",
+    "mythic": true,
+    "affix": "20% All Stats",
+    "tip": "Hellfire Torch\n20% All Stats\n20% Resistance to All Elements\n4 to All Skills\nCan equip 1 more Unique Charm\n+1 Set count to Rezoka's Rage"
    },
    {
     "name": "Linta of Rezoka's Rage",
@@ -382,24 +398,24 @@
  "skills": {
   "bar": [
    {
-    "name": "Ravager",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/ravager.png",
-    "tip": "Ravager\nRank 15\nFocus\nJaguar\nIncarnate\nCooldown: 25 seconds\nLucky Hit: 30%\nPassive: Minimum Ferocity increased by [2].\nActive: Unleash a savage roar, causing each of your attacks to trigger an additional [102%] damage strike per enemy over 6 seconds.\nModifiers\nRavager's duration is increased by 2 seconds.\nRavager's Passive also increases your Maximum Ferocity by 2.\nRavager's Passive gains: Whenever a Skill comes off Cooldown, deal [204%] damage to Close enemies.\nWhile Ravager is active, gain 25% Cooldown Rate.\nFire Damage"
+    "name": "Thunderspike",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/thunderspike.png",
+    "tip": "Thunderspike\nRank 1\nBasic\nEagle\nGenerate Vigor: 9\nLucky Hit: 22%\nQuickly jab forward with a piercing strike dealing [45%] damage.\nYour 3rd attack pierces further, dealing [90%] damage.\nModifiers\nThunderspike generates 7 additional Vigor if you have moved in the last 2 seconds.\nThunderspike's increases your Movement Speed by x15% for 5 seconds.\nWhen you Evade, you attack with Thunderspike along the way for 100% of normal damage.\nLightning Damage"
    },
    {
-    "name": "Armored Hide",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/armored_hide.png",
-    "tip": "Armored Hide\nRank 9\nDefensive\nGorilla\nIncarnate\nCooldown: 25 seconds\nLucky Hit: 30%\nPassive: Gain 1 Resolve every [3.6] seconds.\nActive: Encase yourself, gaining + [51%] Block Chance for 3 seconds.\nModifiers\nWhile Armored Hide is active, gain +15% Blocked Damage Reduction.\nArmored Hide active duration is increased by 1 second.\nArmored Hide restores 50 Vigor and makes you Unstoppable for the duration.\nPhysical Damage"
+    "name": "Ravager",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/ravager.png",
+    "tip": "Ravager\nRank 1\nFocus\nJaguar\nIncarnate\nCooldown: 25 seconds\nLucky Hit: 30%\nPassive: Minimum Ferocity increased by [1].\nActive: Unleash a savage roar, causing each of your attacks to trigger an additional [40%] damage strike per enemy over 6 seconds.\nModifiers\nRavager's duration is increased by 2 seconds.\nRavager's Passive also increases your Maximum Ferocity by 2.\nRavager's Passive gains: Whenever a Skill comes off Cooldown, deal [80%] damage to Close enemies.\nWhile Ravager is active, gain 25% Cooldown Rate.\nFire Damage"
    },
    {
     "name": "Scourge",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/scourge.png",
-    "tip": "Scourge\nRank 15\nDefensive\nCentipede\nCooldown: 12 seconds\nLucky Hit: 10%\nCall forth a wave of insects that bite enemies, Fearing and Slowing them by 70% for 3 seconds while applying [255%] Poisoning damage over 6 seconds.\nModifiers\nScourge also Weakens enemies for 6 seconds.\nEnemies affected by Scourge are Vulnerable.\nScourge grants you 15% Damage Reduction and continuously affects enemies around you for 4.5 seconds.\nPoison Damage"
+    "tip": "Scourge\nRank 15\nDefensive\nCentipede\nCooldown: 12 seconds\nLucky Hit: 10%\nCall forth a wave of insects that bite enemies, Fearing and Slowing them by 70% for 3 seconds while applying [255%] Poisoning damage over 6 seconds.\nModifiers\nScourge also Weakens enemies for 6 seconds.\nLucky Hit: Hitting an enemy affected by Scourge has up to a 30% chance to Heal you for 5% of your Maximum Life.\nScourge grants you 15% Damage Reduction and continuously affects enemies around you for 4.5 seconds.\nPoison Damage"
    },
    {
     "name": "Toxic Skin",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/toxic_skin.png",
-    "tip": "Toxic Skin\nRank 15\nFocus\nCentipede\nIncarnate\nCooldown: 15 seconds\nLucky Hit: 20%\nPassive: Enemies that attack you are Poisoned for [184%] damage over 6 seconds.\nActive: Your toxins overflow, applying the Poisoning in a trail and making you Unhindered for 5 seconds.\nModifiers\nWhile Toxic Skin is active, Heal for 3% of your Maximum Life per second.\nToxic Skin's Cooldown is reduced by 3 seconds and its damage Weakens enemies. While its active, you gain [128%] Armor.\nPoison Damage"
+    "tip": "Toxic Skin\nRank 15\nFocus\nCentipede\nIncarnate\nCooldown: 15 seconds\nLucky Hit: 20%\nPassive: Enemies that attack you are Poisoned for [184%] damage over 6 seconds.\nActive: Your toxins overflow, applying the Poisoning in a trail and making you Unhindered for 5 seconds.\nModifiers\nToxic Skin generates 5 Vigor per second while active.\nWhile Toxic Skin is active, Heal for 3% of your Maximum Life per second.\nToxic Skin's Cooldown is reduced by 3 seconds and its damage Weakens enemies. While its active, you gain [128%] Armor.\nPoison Damage"
    },
    {
     "name": "Razor Wings",
@@ -407,80 +423,40 @@
     "tip": "Razor Wings\nRank 15\nPotency\nEagle\nCharges: 3\nCharge Cooldown: 10 seconds\nLucky Hit: 22%\nWhirl out a cluster of razor sharp feathers that rebound back, dealing [306%] damage each way.\nYou can have up to 15 active Razor Wings.\nModifiers\nRazor Wings hits increase your Razor Wings damage by x1% for 4 seconds, stacking up to x30%. Critical Strikes grant 3 stacks.\nRazor Wings has a 15% chance to regain a Charge when hitting an enemy. Double this chance if you have an active Barrier.\nRazor Wings last 300% longer and spiral outwards.\nLightning Damage"
    },
    {
-    "name": "The Hunter",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/the_hunter.png",
-    "tip": "The Hunter\nRank 15\nUltimate\nJaguar\nCooldown: 45 seconds\nLucky Hit: 15%\nBound across the battlefield with the Jaguar Spirit, dealing [128%] damage upon landing and the rapidily slashing enemies in the area for [510%] total damage over 7 strikes.\nModifiers\nThe Hunter's landing damage will Execute enemies.\nThe Hunter strikes a 50% larger area.\nThe Hunter overfills your Ferocity by 2 stacks. Killing enemies while with it active has a 40% chance to instantly reset its Cooldown. This chance is halved after each consecutive reset.\nFire Damage"
+    "name": "The Seeker",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/the_seeker_tag_team.png",
+    "tip": "The Seeker\nRank 15\nUltimate\nEagle\nCharges: 3\nCharge Cooldown: 45 seconds\nLucky Hit: 35%\nThe Eagle Spirit swoops down and deals [133%] damage. After a short delay it blasts off dealing [1148%] damage.\nModifiers\nThe Seeker constantly makes all enemies in its area Vulnerable.\nThe Seeker drops 5 Storm Feathers when it swoops down.\nThe Seeker is also a Jaguar Skill.\nThe Jaguar Spirit aids The Seeker, granting you 4 Ferocity and slashing 3 times dealing [191%] Fire Damage. The Seeker gains 2 additional Charges.\nLightning Damage"
    }
   ],
-  "prime": [
-   {
-    "name": "Siege Engine",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/siege-engine.png",
-    "main": false,
-    "tip": "Siege Engine\nPrime Evil Power\nIce of Excidium has a chance to grant Attunement while in the Undercity."
-   },
-   {
-    "name": "Cold Blood",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/cold-blood.png",
-    "main": false,
-    "tip": "Cold Blood\nPrime Evil Power\nIce of Excidium generates 50 Primary Resource."
-   },
-   {
-    "name": "Grisly Trophies",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/grisly-trophies.png",
-    "main": false,
-    "tip": "Grisly Trophies\nPrime Evil Power\nIce of Exidium causes Bosses to have a 30% chance to drop an additional Boss Trophy when killed."
-   },
-   {
-    "name": "Ice of Excidium",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/ice-of-excidium.png",
-    "main": true,
-    "tip": "Ice of Excidium\nMain Prime Evil Power\nBaal's power bursts forth from you, periodically unleashing a blast of ice, dealing X Cold damage and smaller projectiles that deal X damage."
-   },
-   {
-    "name": "Seizing Frost",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/seizing-frost.png",
-    "main": false,
-    "tip": "Seizing Frost\nPrime Evil Power\nIce of Exidium Chills enemies for 10% and makes them Vulnerable for 5 seconds. Smaller projectiles Chill for half as much."
-   },
-   {
-    "name": "Shattered Flesh",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/shattered-flesh.png",
-    "main": false,
-    "tip": "Shattered Flesh\nPrime Evil Power\nWhen an enemy is first hit by Ice of Exidiumm it deals an additonal 20% of their Maximum Life over 4 seconds. This damage cannot be increased."
-   },
-   {
-    "name": "Thrill of Ruin",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/thrill-of-ruin.png",
-    "main": false,
-    "tip": "Thrill of Ruin\nPrime Evil Power\nKilling enemies can fill you with Thrill of Ruin for 5 seconds, dramatically increasing the number of Ice of Exidium blasts you unleash."
-   }
-  ],
+  "prime": [],
   "soulShard": [],
   "tree": {
-   "1183,1241": 5,
+   "824,365": 2,
+   "694,272": 1,
+   "788,126": 1,
+   "880,301": 1,
+   "1183,1241": 1,
+   "1423,1151": 1,
    "1407,1528": 15,
+   "1645,1567": 1,
    "1182,1631": 15,
-   "611,1676": 1,
-   "556,1546": 1,
-   "407,1585": 1,
-   "519,1732": 1,
+   "1424,1725": 1,
    "464,1879": 1,
    "407,1770": 1,
-   "222,1882": 1,
+   "263,1826": 1,
    "324,1990": 1,
    "870,1879": 1,
-   "925,1770": 1,
+   "970,1771": 1,
    "1072,1827": 1,
    "1009,1990": 1,
    "999,2581": 15,
    "1110,2581": 1,
    "1240,2676": 1,
-   "1138,2767": 1,
-   "1073,3231": 15,
-   "944,3368": 1,
-   "1127,3435": 1,
-   "1202,3296": 1
+   "1090,2767": 1,
+   "740,3230": 15,
+   "610,3342": 1,
+   "796,3437": 1,
+   "869,3370": 1
   }
  },
  "paragon": [

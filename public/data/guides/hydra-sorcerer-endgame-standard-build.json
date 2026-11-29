@@ -5,31 +5,31 @@
  "build": "Hydra - Sorcerer",
  "variant": "Standard Build",
  "url": "https://d4builds.gg/builds/hydra-sorcerer-endgame/?var=0",
- "updated": "September 19, 2026",
+ "updated": "November 29, 2026",
  "author": "",
- "checked": "2026-11-14",
+ "checked": "2026-11-29",
  "tier": "",
  "short": "Hydra - Sorcerer",
  "slots": {
   "helm": {
    "name": "Helm",
    "item": {
-    "name": "Leoric's Crown",
+    "name": "Crown of Lucion",
     "kind": "unique",
     "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/leoric's_crown.png",
-    "tip": "Leoric's Crown\nUnique Helm\nPrimary Core Stat\nMaximum Life\nResource Generation\nCooldown Reduction\nMaximum Life\nThis item counts as Jewelery and increases the effect of any gem socketed into the helm by x [75 - 100%]."
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/crown_of_lucion.png",
+    "tip": "Crown of Lucion\nMythic Unique Helm\nPrimary Core Stat\nMaximum Life\nMaximum Resource\nCooldown Reduction\nMaximum Life\nRanks to Ball Lightning\nEach time you use a Skill with a Primary Resource Cost, gain x [9.75%] increased damage and Resource Cost is increased by +30% for 6 seconds, stacking up to 6 times.\nDropped By:\nAll Bosses, \nAstaroth"
    },
    "affixes": [
     "intelligence",
-    "life",
     "cdr"
    ],
    "affixNames": [
     "Primary Core Stat",
-    "Maximum Life",
+    "Resource Cost Reduction",
     "Cooldown Reduction",
-    "Mana Regeneration"
+    "Mana Regeneration",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -39,12 +39,11 @@
    ],
    "aspects": [],
    "sockets": [
-    "Splinter of Anguish",
-    "Splinter of Pain"
+    "Topaz",
+    "Topaz"
    ],
    "socketArt": {
-    "Splinter of Anguish": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_anguish.png",
-    "Splinter of Pain": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_pain.png"
+    "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
    }
   },
   "chest": {
@@ -65,7 +64,8 @@
     "Intelligence",
     "Maximum Life",
     "Armor",
-    "Mana Regeneration"
+    "Mana Regeneration",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -75,12 +75,12 @@
    ],
    "aspects": [],
    "sockets": [
-    "Yul",
-    "Ohm"
+    "Igni",
+    "Lac"
    ],
    "socketArt": {
-    "Yul": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
-    "Ohm": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
+    "Igni": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+    "Lac": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
    }
   },
   "gloves": {
@@ -101,7 +101,8 @@
     "Critical Strike Damage Multiplier",
     "Vulnerable Damage Multiplier",
     "All Damage Multiplier",
-    "Intelligence"
+    "Intelligence",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -124,14 +125,15 @@
    },
    "affixes": [
     "intelligence",
-    "armor",
+    "resAll",
     "life"
    ],
    "affixNames": [
     "Intelligence",
-    "Armor",
+    "Resistance To All Elements",
     "Maximum Life",
-    "Mana Regeneration"
+    "Mana Regeneration",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -156,7 +158,7 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/esu's_heirloom.png",
-    "tip": "Esu's Heirloom\nMythic Unique Boots\nIntelligence\nMovement Speed\nMaximum Life\nMana Regeneration\nMovement Speed\nYour Critical Strike Chance is increased by [52%] of your Movement Speed bonus.\nSorcerer\nDropped By:\nAstaroth"
+    "tip": "Esu's Heirloom\nMythic Unique Boots\nIntelligence\nMovement Speed\nMaximum Life\nBall Lightning\nMovement Speed\nYour Critical Strike Chance is increased by [52%] of your Movement Speed bonus.\nSorcerer\nDropped By:\nAstaroth"
    },
    "affixes": [
     "intelligence",
@@ -167,7 +169,8 @@
     "Intelligence",
     "Movement Speed",
     "Maximum Life",
-    "Mana Regeneration"
+    "Mana Regeneration",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -182,11 +185,11 @@
   "2h-weapon": {
    "name": "2H Weapon",
    "item": {
-    "name": "Aspect of Frozen Memories",
+    "name": "Aspect of Merciless Cold",
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Frozen Memories\nSorcerer\nCold damage deals x [30 - 45%] increased damage to Chilled enemies, this bonus is tripled against Frozen enemies.\nWeapon Damage\nIntelligence\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Merciless Cold\nCodex • Sorcerer\nYour Cold direct damage causes enemies to take [10 - 15%] increased Cold damage for 4 seconds, stacking up to 10 times.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCooldown Reduction\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [],
    "affixNames": [],
@@ -220,14 +223,10 @@
     "Ranks To Hydra",
     "Critical Strike Damage Multiplier",
     "Vulnerable Damage Multiplier",
-    "Aspect Of Shredding Blades"
+    "Aspect Of Shredding Blades",
+    "Horadric Affix"
    ],
-   "tempers": [
-    [
-     "cdr",
-     "Worldly Stability (Resource)"
-    ]
-   ],
+   "tempers": [],
    "aspects": [],
    "sockets": [
     "Splinter of the Black Soulstone"
@@ -239,22 +238,24 @@
   "ring1": {
    "name": "Ring 1",
    "item": {
-    "name": "Aspect of Merciless Cold",
+    "name": "Aspect of Frozen Memories",
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Merciless Cold\nCodex • Sorcerer\nYour Cold direct damage causes enemies to take [10 - 15%] increased Cold damage for 4 seconds, stacking up to 10 times.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCooldown Reduction\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Frozen Memories\nSorcerer\nCold damage deals x [30 - 45%] increased damage to Chilled enemies, this bonus is tripled against Frozen enemies.\nWeapon Damage\nIntelligence\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
+    "cdr",
     "intelligence",
     "critDamage",
     "vulnDamage"
    ],
    "affixNames": [
-    "All Damage Multiplier",
+    "Cooldown Reduction",
     "Intelligence",
     "Critical Strike Damage Multiplier",
-    "Vulnerable Damage Multiplier"
+    "Vulnerable Damage Multiplier",
+    "+1 Set Count To Breath Of The Frozen Sea"
    ],
    "tempers": [
     [
@@ -273,22 +274,24 @@
   "ring2": {
    "name": "Ring 2",
    "item": {
-    "name": "Aspect of Elemental Attunement",
-    "kind": "legendary",
+    "name": "Sunderfrost Aspect",
+    "kind": "aspect",
     "rarity": "legendary",
-    "art": "https://sunderarmor.com/DIABLO4/Codex/1/resource.png",
-    "tip": "Aspect of Elemental Attunement\nCodex • Sorcerer\nLucky Hit: Up to a 20% chance to reduce the Cooldown of one of your Defensive Skills by [8 - 10] seconds.\nAttack Speed\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nCooldown Reduction\n+1 Set count to \nTal Rasha's Threefold Way\nRing, Amulet (+50%)"
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Sunderfrost Aspect\nCodex • Sorcerer\nYour Frost damage is increased by [50 - 75%] against Vulnerable enemies.\nCritical Strike Damage Multiplier\nMaximum Life\nWeapon Damage\nIntelligence\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critDamage",
     "vulnDamage",
+    "cdr",
     "intelligence"
    ],
    "affixNames": [
     "Critical Strike Damage Multiplier",
     "Vulnerable Damage Multiplier",
-    "All Damage Multiplier",
-    "Intelligence"
+    "Cooldown Reduction",
+    "Intelligence",
+    "+1 Set Count To Tiraj's Uncanny Insight"
    ],
    "tempers": [
     [
@@ -317,18 +320,23 @@
    "tip": "Vex\nLegendary Rune of Invocation\nRequires: 300 Offering (Overflow: More Skill ranks, up to 3.)\nCooldown: 5 seconds\nGain +1 to Skills for 10 seconds."
   },
   {
-   "name": "Yul",
+   "name": "Igni",
    "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
-   "tip": "Yul\nLegendary Rune of Ritual\nGain: 50 Offering\nCast a Skill with a Cooldown."
+   "tip": "Igni\nLegendary Rune of Ritual\nGain: 25 Offering\nStores offering every 0.3 seconds. Cast a non-Basic Skill to gain the stored offering. (Up to 500 Offering)."
   },
   {
-   "name": "Ohm",
+   "name": "Lac",
    "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
-   "tip": "Ohm\nLegendary Rune of Invocation\nRequires: 600 Offering (Overflow: Increased Duration)\nCooldown: 2 seconds\nInvoke the Barbarian's War Cry, increasing your damage dealt by x7.5% for 6 seconds."
+   "tip": "Lac\nRare Rune of Invocation\nRequires: 600 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Barbarian's Challenging Shout Skill, taunting enemies and reducing your damage taken for 3 seconds."
   }
  ],
  "talisman": {
-  "seal": null,
+  "seal": {
+   "name": "Seal of the Diamond Mind",
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal.png",
+   "affix": "",
+   "tip": "Seal of the Diamond Mind of the Diamond Mind\nReduces the number of Charms needed for Set bonuses by 1 (to a minimum of 2)"
+  },
   "charms": [
    {
     "name": "Fer of Uncanny Insight",
@@ -355,29 +363,28 @@
     "tip": "Berú of Uncanny Insight\nConjuration Skills\nTiraj's Uncanny Insight\nPhoba of Uncanny Insight\nFer of Uncanny Insight\nMlor of Uncanny Insight\nLinta of Uncanny Insight\nBerú of Uncanny Insight\nTiraj's Uncanny Insight\n(2) Set: Your Conjuration Skills gain all of their side upgrades and now Weaken enemies for 3 seconds. Conjurations deal x60% increased damage.\n(3) Set: Casting Conjurations grants you +5% Damage Reduction for 5 seconds, to a max of +30%. Casts stack but do not refresh duration.\n(5) Set: Gain the Enchantment effect of each equipped Conjuration Skill and they deal x200% increased damage."
    },
    {
-    "name": "Mlor of Uncanny Insight",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/tiraj's_uncanny_insight.png",
-    "set": "Tiraj'S Uncanny Insight",
+    "name": "Fer of the Frozen Sea",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/breath_of_the_frozen_sea.png",
+    "set": "Breath of the Frozen Sea",
     "mythic": false,
     "affix": "Conjuration Skills",
-    "tip": "Mlor of Uncanny Insight\nConjuration Skills\nTiraj's Uncanny Insight\nPhoba of Uncanny Insight\nFer of Uncanny Insight\nMlor of Uncanny Insight\nLinta of Uncanny Insight\nBerú of Uncanny Insight\nTiraj's Uncanny Insight\n(2) Set: Your Conjuration Skills gain all of their side upgrades and now Weaken enemies for 3 seconds. Conjurations deal x60% increased damage.\n(3) Set: Casting Conjurations grants you +5% Damage Reduction for 5 seconds, to a max of +30%. Casts stack but do not refresh duration.\n(5) Set: Gain the Enchantment effect of each equipped Conjuration Skill and they deal x200% increased damage."
+    "tip": "Fer of the Frozen Sea\nConjuration Skills\nBreath of the Frozen Sea\nPhoba of the Frozen Sea\nFer of the Frozen Sea\nMlor of the Frozen Sea\nLinta of the Frozen Sea\nBerú of the Frozen Sea\nBreath of the Frozen Sea\n(2) Set: Frost Skills deal 70% of their direct damage as bonus Frostbite over 12 seconds.\n(3) Set: You cannot be Chilled or Frozen. Your Maximum Life and Barrier generation is increased by x30%.\n(5) Set: Frost Skill damage is increased by x200%. Freezing enemies or when enemies become Unstoppable consumes all Frostbite on them, dealing its remaining damage instantly. Mana Cost of Frost skills reduced by 30%."
    },
    {
-    "name": "Azurewrath",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
+    "name": "Hellfire Torch",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
     "set": "",
-    "mythic": false,
-    "unique": true,
-    "affix": "",
-    "tip": "Azurewrath\nAfter Freeze expires, enemies take [120 - 150%] of the damage you dealt to them while Frozen."
+    "mythic": true,
+    "affix": "20% All Stats",
+    "tip": "Hellfire Torch\n20% All Stats\n20% Resistance to All Elements\n4 to All Skills\nCan equip 1 more Unique Charm\n+1 Set count to Breath of the Frozen Sea"
    },
    {
-    "name": "Phoba of Uncanny Insight",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/tiraj's_uncanny_insight.png",
-    "set": "Tiraj'S Uncanny Insight",
+    "name": "Berú of the Frozen Sea",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/breath_of_the_frozen_sea.png",
+    "set": "Breath of the Frozen Sea",
     "mythic": false,
     "affix": "Conjuration Skills",
-    "tip": "Phoba of Uncanny Insight\nConjuration Skills\nTiraj's Uncanny Insight\nPhoba of Uncanny Insight\nFer of Uncanny Insight\nMlor of Uncanny Insight\nLinta of Uncanny Insight\nBerú of Uncanny Insight\nTiraj's Uncanny Insight\n(2) Set: Your Conjuration Skills gain all of their side upgrades and now Weaken enemies for 3 seconds. Conjurations deal x60% increased damage.\n(3) Set: Casting Conjurations grants you +5% Damage Reduction for 5 seconds, to a max of +30%. Casts stack but do not refresh duration.\n(5) Set: Gain the Enchantment effect of each equipped Conjuration Skill and they deal x200% increased damage."
+    "tip": "Berú of the Frozen Sea\nConjuration Skills\nBreath of the Frozen Sea\nPhoba of the Frozen Sea\nFer of the Frozen Sea\nMlor of the Frozen Sea\nLinta of the Frozen Sea\nBerú of the Frozen Sea\nBreath of the Frozen Sea\n(2) Set: Frost Skills deal 70% of their direct damage as bonus Frostbite over 12 seconds.\n(3) Set: You cannot be Chilled or Frozen. Your Maximum Life and Barrier generation is increased by x30%.\n(5) Set: Frost Skill damage is increased by x200%. Freezing enemies or when enemies become Unstoppable consumes all Frostbite on them, dealing its remaining damage instantly. Mana Cost of Frost skills reduced by 30%."
    }
   ]
  },
@@ -386,27 +393,27 @@
    {
     "name": "Teleport",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/teleport_blaze.png",
-    "tip": "Teleport\nRank 1\nDefensive\nShock\nMobility\nCooldown: 10 seconds\nLucky Hit: 65%\nTransform into lightning and surge to the target location, dealing [35%] damage around you upon arrival.\nModifiers\nTeleport Weakens enemies for 4 seconds.\nTeleport grants 2 stack of Ferocity if it hits an enemy.\nTeleport becomes a Pyromancy Skill that deals [60%] Fire damage.\nTeleport now only dashes you forward a short distance and will consume 1 stack of Overpower to refund its Cooldown.\nLightning Damage"
+    "tip": "Teleport\nRank 1\nDefensive\nShock\nMobility\nCooldown: 10 seconds\nLucky Hit: 65%\nTransform into lightning and surge to the target location, dealing [35%] damage around you upon arrival.\nModifiers\nTeleport increases your Movement Speed by +10% for 4 seconds and grants Unstoppable.\nTeleport grants 2 stack of Ferocity if it hits an enemy.\nTeleport becomes a Pyromancy Skill that deals [60%] Fire damage.\nTeleport now only dashes you forward a short distance and will consume 1 stack of Overpower to refund its Cooldown.\nLightning Damage"
    },
    {
     "name": "Ice Armor",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/ice_armor.png",
-    "tip": "Ice Armor\nRank 1\nDefensive\nFrost\nCooldown: 20 seconds\nA Barrier of ice forms around you for 4 seconds, absorbing [30%] of your Maximum Life in damage.\nModifiers\nIce Armor's Cooldown is reduced to 16 seconds.\nIce Armor's duration is increased to 5 seconds and its Barrier amount is increased by x20%.\nIce Armor grants Unstoppable for 1 second and increases your Armor by [50%] while active."
+    "tip": "Ice Armor\nRank 11\nDefensive\nFrost\nCooldown: 20 seconds\nA Barrier of ice forms around you for 4 seconds, absorbing [63%] of your Maximum Life in damage.\nModifiers\nIce Armor's Cooldown is reduced to 16 seconds.\nIce Armor's duration is increased to 5 seconds and its Barrier amount is increased by x20%.\nIce Armor grants Unstoppable for 1 second and increases your Armor by [105%] while active."
    },
    {
     "name": "Ice Blades",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/ice_blades.png",
-    "tip": "Ice Blades\nRank 15\nConjuration\nFrost\nSummon\nCooldown: 16 seconds\nLucky Hit: 15%\nConjure blades of ice for 6 seconds that rapidly slash enemies, dealing [196%] damage and making them Vulnerable.\nYou may have up to 3 Ice Blades active at a time.\nModifiers\nEvery 3rd slash from Ice Blades is an Ice Crack, dealing [587%] damage in a large cone.\nCold Damage"
+    "tip": "Ice Blades\nRank 1\nConjuration\nFrost\nSummon\nCooldown: 16 seconds\nLucky Hit: 15%\nConjure blades of ice for 6 seconds that rapidly slash enemies, dealing [77%] damage and making them Vulnerable.\nYou may have up to 3 Ice Blades active at a time.\nModifiers\nIce Blades' Cooldown is reduced by 0.5 seconds each time it attacks an enemy.\nIce Blades' duration is increased by 5 seconds.\nIce Blades is now cast at the target location and surrounds it with 3 Ice Blades.\nIce Blades Chill enemies for [10%] , but their Movement Speed is reduced by 50%.\nCold Damage"
    },
    {
-    "name": "Flame Shield",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/flame_shield.png",
-    "tip": "Flame Shield\nRank 1\nDefensive\nPyromancy\nCooldown: 20 seconds\nLucky Hit: 35%\nEngulf yourself in flames for 1 seconds, becoming Immune and dealing [80%] Burning damage over 4 seconds to surrounding enemies.\nModifiers\nFlame Shield's Cooldown is reduced by 4 seconds.\nFlame Shield increases your minimum Overpower by 1 for 2 seconds.\nFlame Shield rains down 5 Meteorites per second that deal [9%] damage.\nFire Damage"
+    "name": "Familiar",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/familiar_freezing_familiar.png",
+    "tip": "Familiar\nRank 1\nConjuration\nPyromancy\nSummon\nCharges: 3\nCharge Cooldown: 12 seconds\nLucky Hit: 10%\nSummon a Fire Familiar for 8 seconds. It seeks enemies and periodically explodes, dealing [70%] damage.\nYou may have up to 6 Familiars active at a time.\nModifiers\nFamiliar's explosion radius is increased by 50%.\nFamiliar's duration is increased by 4 seconds.\nCasting Familiar Grants 1 stack of Overpower.\nEach active Familiar increases your Lucky Hit Chance from Pyromancy Skills by 1%."
    },
    {
     "name": "Hydra",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/hydra_frigid_hydra.png",
-    "tip": "Hydra\nEnchantment\nAfter spending 200 Mana, a 5-headed Hydra spawns for 10 seconds."
+    "tip": "Hydra\nRank 1\nConjuration\nPyromancy\nSummon\nMana Cost: 20\nLucky Hit: 5%\nSummon a 3-headed hydra for 10 seconds. Each head spits fire at enemies, dealing [35%] damage.\nYou may have up to 1 Hydra active at a time.\nModifiers\nHydra gains 1 head for every 2 Overpower you have on Cast.\nHydra reduces the Cooldown of a random Skill by 0.3 seconds whenever it attacks.\nHydra becomes a Frost Skill that deals [44%] Cold damage.\nHydra's attacks pierce enemies and Chill for 15%.\nFire Damage"
    },
    {
     "name": "Inferno",
@@ -419,60 +426,14 @@
     "tip": "Familiar\nRank 1\nConjuration\nPyromancy\nSummon\nCharges: 3\nCharge Cooldown: 12 seconds\nLucky Hit: 10%\nSummon a Fire Familiar for 8 seconds. It seeks enemies and periodically explodes, dealing [70%] damage.\nYou may have up to 6 Familiars active at a time.\nModifiers\nFamiliar's explosion radius is increased by 50%.\nFamiliar's duration is increased by 4 seconds.\nCasting Familiar Grants 1 stack of Overpower.\nEach active Familiar increases your Lucky Hit Chance from Pyromancy Skills by 1%."
    },
    {
-    "name": "Meteor",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/meteor.png",
-    "tip": "Meteor\nRank 9\nMastery\nPyromancy\nCore\nMana Cost: 40\nLucky Hit: 40%\nCall down a meteor that crashes into enemies, dealing [444%] damage and an additional [111%] Burning damage over 3 seconds.\nModifiers\nMeteor now consumes all your remaining Mana on Cast, dealing x2% increased damage for each point of extra Mana spent.\nMeteor's Impact damage now grants 1 stack of Overpower per enemy hit, up to 2 times.\nMeteor rains down 6 Meteorites before the final impact that each deal [163%] damage each, but Meteor no longer deals Burning damage.\nFire Damage"
+    "name": "Hydra",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/hydra.png",
+    "tip": "Hydra\nRank 1\nConjuration\nPyromancy\nSummon\nMana Cost: 20\nLucky Hit: 5%\nSummon a 3-headed hydra for 10 seconds. Each head spits fire at enemies, dealing [35%] damage.\nYou may have up to 1 Hydra active at a time.\nModifiers\nHydra gains 1 head for every 2 Overpower you have on Cast.\nHydra reduces the Cooldown of a random Skill by 0.3 seconds whenever it attacks.\nHydra becomes a Frost Skill that deals [44%] Cold damage.\nHydra's attacks pierce enemies and Chill for 15%.\nFire Damage"
    }
   ],
-  "prime": [
-   {
-    "name": "Siege Engine",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/siege-engine.png",
-    "main": false,
-    "tip": "Siege Engine\nPrime Evil Power\nIce of Excidium has a chance to grant Attunement while in the Undercity."
-   },
-   {
-    "name": "Cold Blood",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/cold-blood.png",
-    "main": false,
-    "tip": "Cold Blood\nPrime Evil Power\nIce of Excidium generates 50 Primary Resource."
-   },
-   {
-    "name": "Grisly Trophies",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/grisly-trophies.png",
-    "main": false,
-    "tip": "Grisly Trophies\nPrime Evil Power\nIce of Exidium causes Bosses to have a 30% chance to drop an additional Boss Trophy when killed."
-   },
-   {
-    "name": "Ice of Excidium",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/ice-of-excidium.png",
-    "main": true,
-    "tip": "Ice of Excidium\nMain Prime Evil Power\nBaal's power bursts forth from you, periodically unleashing a blast of ice, dealing X Cold damage and smaller projectiles that deal X damage."
-   },
-   {
-    "name": "Seizing Frost",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/seizing-frost.png",
-    "main": false,
-    "tip": "Seizing Frost\nPrime Evil Power\nIce of Exidium Chills enemies for 10% and makes them Vulnerable for 5 seconds. Smaller projectiles Chill for half as much."
-   },
-   {
-    "name": "Shattered Flesh",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/shattered-flesh.png",
-    "main": false,
-    "tip": "Shattered Flesh\nPrime Evil Power\nWhen an enemy is first hit by Ice of Exidiumm it deals an additonal 20% of their Maximum Life over 4 seconds. This damage cannot be increased."
-   },
-   {
-    "name": "Thrill of Ruin",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/thrill-of-ruin.png",
-    "main": false,
-    "tip": "Thrill of Ruin\nPrime Evil Power\nKilling enemies can fill you with Thrill of Ruin for 5 seconds, dramatically increasing the number of Ice of Exidium blasts you unleash."
-   }
-  ],
+  "prime": [],
   "soulShard": [],
   "tree": {
-   "1182,1240": 1,
-   "1238,1058": 1,
-   "1275,1241": 1,
    "1386,1350": 1,
    "1441,1223": 1,
    "1589,1371": 1,
@@ -481,7 +442,7 @@
    "1450,1461": 1,
    "1589,1499": 1,
    "1479,1645": 1,
-   "1184,1626": 1,
+   "1184,1626": 7,
    "1247,1627": 1,
    "1387,1665": 1,
    "615,1670": 15,
@@ -490,9 +451,6 @@
    "263,1819": 1,
    "873,1874": 15,
    "1111,1898": 1,
-   "1001,2574": 1,
-   "1203,2723": 1,
-   "1140,2758": 1,
    "907,3216": 1,
    "1035,3321": 1,
    "852,3421": 1,
@@ -650,7 +608,6 @@
     "11,19",
     "11,20",
     "12,12",
-    "12,13",
     "12,14",
     "13,8",
     "13,11",
@@ -664,48 +621,49 @@
   },
   {
    "name": "Searing Heat",
-   "glyph": "Control",
+   "glyph": "Unleash",
    "x": 1,
    "y": -2,
    "rotate": 90,
    "on": [
-    "6,13",
-    "6,14",
-    "6,15",
+    "3,16",
+    "4,16",
+    "5,16",
     "6,16",
     "6,17",
     "6,18",
     "6,19",
-    "6,20",
-    "7,13",
-    "7,20",
+    "7,16",
     "8,6",
-    "8,13",
-    "8,20",
+    "8,16",
     "9,6",
     "9,7",
     "9,8",
-    "9,12",
-    "9,13",
-    "9,20",
+    "9,16",
     "10,8",
     "10,9",
-    "10,10",
-    "10,11",
-    "10,12",
-    "10,20",
+    "10,16",
     "11,9",
-    "11,12",
+    "11,16",
+    "11,17",
+    "11,18",
+    "11,19",
     "11,20",
     "12,8",
     "12,9",
-    "12,12",
-    "12,13",
+    "12,10",
+    "12,16",
     "13,7",
     "13,8",
+    "13,10",
+    "13,11",
+    "13,12",
     "13,13",
+    "13,16",
     "14,7",
     "14,13",
+    "14,15",
+    "14,16",
     "15,6",
     "15,7",
     "15,13",
