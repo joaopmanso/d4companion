@@ -1,0 +1,827 @@
+{
+ "id": "minion-necromancer-endgame-standard-build",
+ "site": "d4builds",
+ "className": "Necromancer",
+ "build": "SKULM-S16-SINGULARITY",
+ "variant": "Standard Build",
+ "url": "https://d4builds.gg/builds/minion-necromancer-endgame/?var=0",
+ "updated": "November 29, 2026",
+ "author": "",
+ "checked": "2026-11-30",
+ "tier": "A",
+ "short": "Minion",
+ "slots": {
+  "helm": {
+   "name": "Helm",
+   "item": {
+    "name": "The Undercrown",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/the_undercrown.png",
+    "tip": "The Undercrown\nUnique Helm\nIntelligence\nRanks to Minion Skills\nMaximum Life\nArmor\nMaximum Life\nCold Damage\nYour maximum number of Skeleton Warriors and Skeleton Mages is increased by [2 - 4].\n\nCommanding Skeleton Warriors also causes Skeleton Mages to focus the same target for 5 seconds.\nNecromancer\nDropped By:\nDuriel"
+   },
+   "affixes": [
+    "intelligence",
+    "ranks:minion-skills",
+    "life"
+   ],
+   "affixNames": [
+    "Intelligence",
+    "Ranks To Minion Skills",
+    "Maximum Life",
+    "Maximum Resource",
+    "Shadow Damage",
+    "Rathma's Waking Touch: Minion Damage"
+   ],
+   "tempers": [
+    [
+     "life",
+     "Worldly Endurance (Defensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Topaz",
+    "Topaz"
+   ],
+   "socketArt": {
+    "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
+   }
+  },
+  "chest": {
+   "name": "Chest Armor",
+   "item": {
+    "name": "Aspect of Disobedience",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
+    "tip": "Aspect of Disobedience\nCodex • Every Class\nYour Damage over Time grants you [1 - 1.5%] Damage Reduction for 2 seconds, stacking up to 30 times.\nIntelligence\nMaximum Life\nMaximum Resource\nResource Cost Reduction\nMaximum Life\nShadow Damage\nRathma's Waking Touch\n: Minion Damage\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+   },
+   "affixes": [
+    "intelligence",
+    "life"
+   ],
+   "affixNames": [
+    "Intelligence",
+    "Maximum Life",
+    "Maximum Resource",
+    "Resource Cost Reduction",
+    "Shadow Damage",
+    "Rathma's Waking Touch: Minion Damage"
+   ],
+   "tempers": [
+    [
+     "life",
+     "Worldly Endurance (Defensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Igni",
+    "Kry"
+   ],
+   "socketArt": {
+    "Igni": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+    "Kry": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
+   }
+  },
+  "gloves": {
+   "name": "Gloves",
+   "item": {
+    "name": "The Hand of Naz",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/the_hand_of_naz.png",
+    "tip": "The Hand of Naz\nMythic Unique Gloves\nIntelligence\nRanks to Skeleton Mage\nCritical Strike Damage Multiplier\nAttack Speed\nCritical Strike Damage\nPhysical Damage\nYour maximum number of Skeleton Mages is increased by 4 and they are upgraded to Arch-Mages.\n\nArch-Mages teleport to safety when attacked and their attacks occasionally shatter on impact, dealing x [78%] increased damage to the enemy and up to 3 additional targets.\nNecromancer\nDropped By:\nVarshan"
+   },
+   "affixes": [
+    "intelligence",
+    "ranks:skeleton-mage",
+    "critChance",
+    "critDamage"
+   ],
+   "affixNames": [
+    "Intelligence",
+    "Ranks To Skeleton Mage",
+    "Critical Strike Chance",
+    "Critical Strike Damage Multiplier",
+    "Shadow Damage",
+    "Horadric Affix"
+   ],
+   "tempers": [
+    [
+     "critDamage",
+     "Worldly Finesse (Offensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [],
+   "socketArt": {}
+  },
+  "pants": {
+   "name": "Pants",
+   "item": {
+    "name": "Blood Moon Breeches",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/blood_moon_breeches.png",
+    "tip": "Blood Moon Breeches\nUnique Pants\nIntelligence\nCritical Strike Damage Multiplier\nArmor\nResistance to All Elements\nMaximum Life\nYour Summons have a [7 - 10%] chance to randomly inflict Decrepify or Iron Maiden when they deal damage.\n\nYou deal x [50 - 60%] increased Critical Strike Damage to enemies affected by your Curses.\nNecromancer\nDropped By:\nAstaroth"
+   },
+   "affixes": [
+    "intelligence",
+    "critDamage",
+    "life"
+   ],
+   "affixNames": [
+    "Intelligence",
+    "Critical Strike Damage Multiplier",
+    "Maximum Life",
+    "Skeleton Mage",
+    "Shadow Damage",
+    "Horadric Affix"
+   ],
+   "tempers": [
+    [
+     "life",
+     "Worldly Endurance (Defensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Nagu",
+    "Vex"
+   ],
+   "socketArt": {
+    "Nagu": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+    "Vex": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
+   }
+  },
+  "boots": {
+   "name": "Boots",
+   "item": {
+    "name": "Aspect of the Void",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
+    "tip": "Aspect of the Void\nNecromancer\nDarkness Skills Weaken enemies for 4 seconds. Darkness Skills deal x [10 - 15%] increased damage to Weakened enemies.\nIntelligence\nMaximum Life\nArmor\nMovement Speed\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
+   },
+   "affixes": [
+    "intelligence",
+    "life",
+    "movementSpeed"
+   ],
+   "affixNames": [
+    "Intelligence",
+    "Maximum Life",
+    "Movement Speed",
+    "Essence Regeneration",
+    "Shadow Damage",
+    "Rathma's Waking Touch: Minion Damage"
+   ],
+   "tempers": [
+    [
+     "movementSpeed",
+     "Natural Motion (Mobility)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [],
+   "socketArt": {}
+  },
+  "2h-weapon": {
+   "name": "2H Weapon",
+   "item": {
+    "name": "Bloodless Scream",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/bloodless_scream.png",
+    "tip": "Bloodless Scream\nYour Darkness Skills Chill enemies for up to 100% and deal x [100 - 125%] increased damage to Frozen enemies and bosses.\n\nEvery 800 times you damage enemies with Darkness Skills, all Nearby enemies are Feared for 0.25 seconds before Freezing for 3 more seconds."
+   },
+   "affixes": [],
+   "affixNames": [],
+   "tempers": [],
+   "aspects": [],
+   "sockets": [
+    "Amethyst",
+    "Amethyst"
+   ],
+   "socketArt": {
+    "Amethyst": "https://sunderarmor.com/DIABLO4/Gems/grand-amethyst.png"
+   }
+  },
+  "amulet": {
+   "name": "Amulet",
+   "item": {
+    "name": "Aspect of the Great Feast",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Aspect of the Great Feast\nNecromancer\nWhile you have active Minions, your Summons deal x [70 - 110%] increased damage, but each Minion Drains 2 Essence from you per second.\n\nWhile you have no active Minions, you deal x [70 - 110%] increased damage, but 14 Essence Drains per second.\nAll Skills\nCritical Strike Damage Multiplier\nPhysical Damage Multiplier\nVulnerable Damage Multiplier\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nAspect of Hewed Flesh\n+1 Set count to \nArt of the Bone Weaver\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "affixes": [
+    "ranksAll",
+    "critChance",
+    "critDamage",
+    "vulnDamage"
+   ],
+   "affixNames": [
+    "All Skills",
+    "Critical Strike Chance",
+    "Critical Strike Damage Multiplier",
+    "Vulnerable Damage Multiplier",
+    "Aspect Of Retribution",
+    "+1 Set Count To Peace Of The Black Shroud"
+   ],
+   "tempers": [
+    [
+     "luckyHit",
+     "Worldly Stability (Resource)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Topaz"
+   ],
+   "socketArt": {
+    "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
+   }
+  },
+  "ring1": {
+   "name": "Ring 1",
+   "item": {
+    "name": "Requiem Aspect",
+    "kind": "aspect",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/resource.png",
+    "tip": "Requiem Aspect\nCodex • Necromancer\nYou gain [7 - 10] Maximum Essence per active Minion.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nShadow Damage Multiplier\nMaximum Life\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nShadow Damage\n+1 Set count to \nRathma's Waking Touch\nRing, Amulet (+50%)"
+   },
+   "affixes": [
+    "critChance",
+    "critDamage",
+    "life"
+   ],
+   "affixNames": [
+    "Critical Strike Chance",
+    "Critical Strike Damage Multiplier",
+    "Shadow Damage Multiplier",
+    "Maximum Life",
+    "Shadow Damage",
+    "+1 Set Count To Rathma's Waking Touch"
+   ],
+   "tempers": [
+    [
+     "luckyHit",
+     "Worldly Stability (Resource)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Ruby"
+   ],
+   "socketArt": {
+    "Ruby": "https://sunderarmor.com/DIABLO4/Gems/grand-ruby.png"
+   }
+  },
+  "ring2": {
+   "name": "Ring 2",
+   "item": {
+    "name": "Aspect of Gloom",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Aspect of Gloom\nCodex • Necromancer\nWhen you damage enemies with Darkness Skills, they take x [15 - 20%] increased damage from your Darkness Skills for 2 seconds, stacking up to 4 times.\nShadow Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage Multiplier\nMaximum Life\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nShadow Damage\n+1 Set count to \nRathma's Waking Touch\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "affixes": [
+    "critChance",
+    "critDamage",
+    "life"
+   ],
+   "affixNames": [
+    "Shadow Damage Multiplier",
+    "Critical Strike Chance",
+    "Critical Strike Damage Multiplier",
+    "Maximum Life",
+    "Shadow Damage",
+    "+1 Set Count To Rathma's Waking Touch"
+   ],
+   "tempers": [
+    [
+     "luckyHit",
+     "Worldly Stability (Resource)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Diamond"
+   ],
+   "socketArt": {
+    "Diamond": "https://sunderarmor.com/DIABLO4/Gems/grand-diamond.png"
+   }
+  },
+  "empty": {
+   "name": "Empty",
+   "item": {
+    "name": "Offhand",
+    "kind": "unique",
+    "rarity": "unique",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/offhand.png",
+    "tip": ""
+   },
+   "affixes": [],
+   "affixNames": [],
+   "tempers": [],
+   "aspects": [],
+   "sockets": [],
+   "socketArt": {}
+  }
+ },
+ "runes": [
+  {
+   "name": "Igni",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+   "tip": "Igni\nLegendary Rune of Ritual\nGain: 25 Offering\nStores offering every 0.3 seconds. Cast a non-Basic Skill to gain the stored offering. (Up to 500 Offering)."
+  },
+  {
+   "name": "Kry",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
+   "tip": "Kry\nMagic Rune of Invocation\nRequires: 300 Offering (Overflow: Increased size)\nCooldown: 3 seconds\nInvoke the Spiritborn's Vortex, dealing damage and Pulling In enemies."
+  },
+  {
+   "name": "Nagu",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+   "tip": "Nagu\nRare Rune of Ritual\nGain: 100 Offering\nMaintain at least 1 active Summon for 5 seconds, gaining offering for each up to 6 Summon."
+  },
+  {
+   "name": "Vex",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
+   "tip": "Vex\nLegendary Rune of Invocation\nRequires: 300 Offering (Overflow: More Skill ranks, up to 3.)\nCooldown: 5 seconds\nGain +1 to Skills for 10 seconds."
+  }
+ ],
+ "talisman": {
+  "seal": {
+   "name": "Seal of the Diamond Mind",
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal.png",
+   "affix": "Damage",
+   "tip": "Seal of the Diamond Mind of the Diamond Mind\nDamage\nRathma's Waking Touch:\nMinion Damage\nRathma's Waking Touch:\nRanks to Skeleton Mage\nReduces the number of Charms needed for Set bonuses by 1 (to a minimum of 2)"
+  },
+  "charms": [
+   {
+    "name": "Blood-Mad Idol",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
+    "set": "",
+    "mythic": true,
+    "affix": "Maximum Resource",
+    "tip": "Blood-Mad Idol\nMaximum Resource\nMinion Skills\nYou are always Berserking but take x200% increased damage as Burning over 8 seconds. While Burning, Berserking grants an additional x [130%] increased damage."
+   },
+   {
+    "name": "Mlor of the Waking Touch",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/rathma's_waking_touch.png",
+    "set": "Rathma'S Waking Touch",
+    "mythic": false,
+    "affix": "Fire Resistance",
+    "tip": "Mlor of the Waking Touch\nFire Resistance\nMaximum Resource\nRathma's Waking Touch\nPhoba of the Waking Touch\nFer of the Waking Touch\nMlor of the Waking Touch\nLinta of the Waking Touch\nBerú of the Waking Touch\nRathma's Waking Touch\n(2) Set: Gain x60% Summoning Damage. Each time your Minions deal direct damage, reduce the Cooldown of Army of the Dead by 0.25 seconds.\n(3) Set: 35% of the damage you take is redirected to your Minions.\n(5) Set: Gain x200% Summoning Damage. While Army of the Dead is active, your Minions are larger, gain x100% increased Life, and gain 25% Attack Speed."
+   },
+   {
+    "name": "Mlor of the Black Shroud",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/peace_of_the_black_shroud.png",
+    "set": "Peace of the Black Shroud",
+    "mythic": false,
+    "affix": "Poison Resistance",
+    "tip": "Mlor of the Black Shroud\nPoison Resistance\nDarkness Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
+   },
+   {
+    "name": "Linta of the Waking Touch",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/rathma's_waking_touch.png",
+    "set": "Rathma'S Waking Touch",
+    "mythic": false,
+    "affix": "Fire Resistance",
+    "tip": "Linta of the Waking Touch\nFire Resistance\nMaximum Resource\nRathma's Waking Touch\nPhoba of the Waking Touch\nFer of the Waking Touch\nMlor of the Waking Touch\nLinta of the Waking Touch\nBerú of the Waking Touch\nRathma's Waking Touch\n(2) Set: Gain x60% Summoning Damage. Each time your Minions deal direct damage, reduce the Cooldown of Army of the Dead by 0.25 seconds.\n(3) Set: 35% of the damage you take is redirected to your Minions.\n(5) Set: Gain x200% Summoning Damage. While Army of the Dead is active, your Minions are larger, gain x100% increased Life, and gain 25% Attack Speed."
+   },
+   {
+    "name": "Linta of the Black Shroud",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/peace_of_the_black_shroud.png",
+    "set": "Peace of the Black Shroud",
+    "mythic": false,
+    "affix": "Lightning Resistance",
+    "tip": "Linta of the Black Shroud\nLightning Resistance\nDarkness Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
+   },
+   {
+    "name": "Hellfire Torch",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
+    "set": "",
+    "mythic": true,
+    "affix": "20% All Stats",
+    "tip": "Hellfire Torch\n20% All Stats\n20% Resistance to All Elements\n4 to All Skills\nCan equip 1 more Unique Charm\n+1 Set count to Peace of the Black Shroud"
+   }
+  ]
+ },
+ "skills": {
+  "bar": [
+   {
+    "name": "Golem",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/golem.png",
+    "tip": "Golem\nRank 5\nMacabre\nSummon\nMinion\nCooldown: 16 seconds\nLucky Hit: 20%\nPassive: Raise a Golem that attacks for [181%] damage. When your Golem dies, it respawns after 10 seconds.\nActive: Command your Golem to leap to the target area. It becomes Unstoppable, Taunts Nearby enemies, and takes 30% reduced damage for the next 6 seconds. It gains 50% of its Armor as Thorns for the duration.\nModifiers\nCommanding your Golem also grants you Unstoppable for 3 seconds.\nCommanding your Golem grants 3 stacks of Resolve, Overpower, or Ferocity based on whether your Golem type is Bone, Blood, or Iron respectively.\nGolem now raises 3 smaller Golems that deal 60% of normal damage and gain +30% Attack Speed.\nPhysical Damage"
+   },
+   {
+    "name": "Army of the Dead",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/army_of_the_dead.png",
+    "tip": "Army of the Dead\nRank 15\nUltimate\nSummoning\nCooldown: 60 seconds\nLucky Hit: 64%\nCall forth the deep buried dead. Volatile Skeletons emerge over the next 7 seconds that explode when around enemies, dealing [306%] damage and Stunning them for 2 seconds.\nSpawn additional Vile Skeletons if you Cast it again while its active, up to 5 times.\nModifiers\nArmy of the Dead deals x2% increased damage for each minion you have.\nArmy of the Dead has a 50% chance to form a Corpse.\nArmy of the Dead now deals [383%] Cold damage and Freezes enemies instead of Stunning them.\nPhysical Damage"
+   },
+   {
+    "name": "Blood Mist",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/blood_mist.png",
+    "tip": "Blood Mist\nRank 1\nMacabre\nBlood\nCooldown: 24 seconds\nLucky Hit: 9%\nDisperse into a bloody mist, becoming Immune for 3 seconds. You deal [420%] damage to enemies and Heal for [6%] of your Maximum Life over the duration.\nModifiers\nBlood Mist grants +5% Critical Strike Chance for 5 seconds after it ends.\nBlood Mist grants 1 stack of Overpower every second.\nBlood Mist Fortifies you for 30% of your Maximum Life over its duration and forms a Blood Orb every second.\nPhysical Damage"
+   },
+   {
+    "name": "Corpse Tendrils",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/corpse_tendrils.png",
+    "tip": "Corpse Tendrils\nRank 1\nCorpse\nProfane\nCooldown: 11 seconds\nLucky Hit: 30%\nBurst veins out of a Corpse, Slowing enemies by 50% for 1.5 seconds before Pulling them in and dealing [20%] damage.\nModifiers\nYou gain an additional +5% increased Critical Strike Chance for 6 seconds against enemies damaged by Corpse Tendrils.\nCorpse Tendrils gains an additional +40% Lucky Hit Chance.\nCorpse Tendrils is no longer cast on a Corpse and is cast on you instead.\nCorpse Tendrils Fortifies you for 5% of your Maximum Life for each enemy it damages.\nPhysical Damage"
+   },
+   {
+    "name": "Skeleton Warrior",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/skeleton_warrior.png",
+    "tip": "Skeleton Warrior\nRank 15\nCorpse\nSummon\nMinion\nCooldown: 10 seconds\nLucky Hit: 20%\nPassive: Raise a skeletal warrior from a nearby Corpse every 2 seconds, up to a maximum of 4 warriors. Skeletal warriors deal [166%] with each attack.\nActive: Command your skeletal warriors to leap at an enemy and attack.\nModifiers\nSkeletal Warriors heal you for 2% of your Maximum Life whenever they attack.\nSkeleton Warriors have a 30% chance to make enemies Vulnerable for 4 seconds.\nIf all of your skeletal warriors have been Summoned, Skeleton Warrior briefly Summons a Skeleton Priest instead.\nSkeleton Priest empowers your Minions for 8 seconds, increasing their Critical Strike Chance by + [21%] and healing them for 100% of their Maximum Life over the duration.\nPhysical Damage"
+   },
+   {
+    "name": "Skeleton Mage",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/skeleton_mage.png",
+    "tip": "Skeleton Mage\nRank 6\nCore\nSummon\nMinion\nEssence Cost: 30\nLucky Hit: 20%\nRaise a skeletal mage, up to a maximum of 3 mages. Skeletal mages deal [124%] damage with each attack.\nModifiers\nYou gain an additional +5% Critical Strike Chance against enemies damaged by Skeleton Mages.\nSkeleton Mages have a 5% chance to grant 1 stack of Ferocity, Resolve, or Overpower whenever they attack based on whether your Skeleton Mage type is Shadow, Cold, or Bone respectively.\nSkeleton Mage is also a Corpse Skill and requires a Corpse to be raised.\nEach active skeletal mage increases your Essence Regeneration by x [78%].\nShadow Damage"
+   }
+  ],
+  "prime": [],
+  "soulShard": [],
+  "tree": {
+   "478,1152": 15,
+   "532,1295": 1,
+   "495,1357": 1,
+   "347,1210": 1,
+   "1348,1441": 15,
+   "1458,1330": 1,
+   "1552,1497": 1,
+   "1487,1552": 1,
+   "1219,1666": 1,
+   "1285,1609": 1,
+   "1461,1702": 1,
+   "1312,1795": 1,
+   "608,2092": 15,
+   "542,2033": 1,
+   "401,2182": 1,
+   "512,2221": 1,
+   "460,1886": 1,
+   "364,1994": 1,
+   "255,1832": 1,
+   "356,1776": 1,
+   "1072,2423": 10,
+   "1173,2313": 1,
+   "1311,2425": 1,
+   "1210,2538": 1,
+   "738,2422": 1,
+   "635,2311": 1,
+   "530,2479": 1,
+   "642,2533": 1,
+   "737,3239": 1,
+   "867,3379": 1,
+   "682,3444": 1,
+   "606,3306": 1
+  }
+ },
+ "paragon": [
+  {
+   "name": "Starting Board",
+   "glyph": "Abyssal",
+   "x": 0,
+   "y": 0,
+   "rotate": 0,
+   "on": [
+    "2,11",
+    "2,12",
+    "3,12",
+    "4,10",
+    "4,12",
+    "5,10",
+    "5,12",
+    "6,9",
+    "6,10",
+    "6,12",
+    "6,13",
+    "6,14",
+    "6,15",
+    "7,10",
+    "7,11",
+    "7,12",
+    "7,13",
+    "7,14",
+    "8,10",
+    "8,13",
+    "9,9",
+    "9,10",
+    "9,13",
+    "10,9",
+    "10,13",
+    "11,9",
+    "11,13",
+    "12,9",
+    "12,10",
+    "12,12",
+    "12,13",
+    "12,14",
+    "13,13",
+    "14,11",
+    "14,12",
+    "14,13"
+   ]
+  },
+  {
+   "name": "Wither",
+   "glyph": "Gravekeeper",
+   "x": 0,
+   "y": -1,
+   "rotate": 0,
+   "on": [
+    "2,5",
+    "2,6",
+    "2,7",
+    "2,8",
+    "2,9",
+    "2,10",
+    "2,11",
+    "3,6",
+    "4,5",
+    "4,6",
+    "4,7",
+    "4,8",
+    "5,6",
+    "5,8",
+    "5,9",
+    "6,4",
+    "6,5",
+    "6,6",
+    "6,9",
+    "6,10",
+    "6,11",
+    "6,12",
+    "6,13",
+    "7,3",
+    "7,4",
+    "7,13",
+    "8,4",
+    "8,5",
+    "8,12",
+    "8,13",
+    "9,4",
+    "9,5",
+    "11,20",
+    "12,16",
+    "12,20",
+    "13,16",
+    "13,17",
+    "13,18",
+    "13,19",
+    "13,20",
+    "14,16",
+    "15,15",
+    "15,16",
+    "16,12",
+    "16,13",
+    "16,14",
+    "16,15",
+    "17,11",
+    "17,12",
+    "17,13",
+    "17,15",
+    "17,16",
+    "18,13",
+    "18,16",
+    "18,17",
+    "18,18",
+    "19,11",
+    "19,12",
+    "19,13",
+    "20,11"
+   ]
+  },
+  {
+   "name": "Cult Leader",
+   "glyph": "Deadraiser",
+   "x": 1,
+   "y": -1,
+   "rotate": 270,
+   "on": [
+    "2,11",
+    "2,16",
+    "3,11",
+    "3,12",
+    "3,13",
+    "3,14",
+    "3,15",
+    "3,16",
+    "4,16",
+    "5,16",
+    "6,13",
+    "6,14",
+    "6,15",
+    "6,16",
+    "6,17",
+    "6,18",
+    "6,19",
+    "6,20",
+    "7,7",
+    "7,13",
+    "7,19",
+    "8,5",
+    "8,6",
+    "8,7",
+    "8,13",
+    "8,19",
+    "9,7",
+    "9,8",
+    "9,9",
+    "9,12",
+    "9,13",
+    "9,19",
+    "10,9",
+    "10,10",
+    "10,11",
+    "10,12",
+    "10,13",
+    "10,19",
+    "11,9",
+    "11,12",
+    "11,19",
+    "11,20",
+    "12,8",
+    "12,9",
+    "12,12",
+    "12,13",
+    "13,7",
+    "13,8",
+    "13,13",
+    "14,7",
+    "14,13",
+    "15,6",
+    "15,7",
+    "15,13",
+    "15,14",
+    "16,6",
+    "16,13",
+    "17,5",
+    "17,6",
+    "18,3",
+    "18,4",
+    "18,5",
+    "19,2",
+    "19,3",
+    "19,4",
+    "20,3"
+   ]
+  },
+  {
+   "name": "Frailty",
+   "glyph": "Warrior",
+   "x": 1,
+   "y": -2,
+   "rotate": 270,
+   "on": [
+    "2,8",
+    "2,9",
+    "2,10",
+    "2,11",
+    "3,8",
+    "4,8",
+    "4,9",
+    "5,9",
+    "6,8",
+    "6,9",
+    "6,14",
+    "7,8",
+    "7,9",
+    "7,11",
+    "7,12",
+    "7,13",
+    "7,14",
+    "8,9",
+    "8,10",
+    "8,11",
+    "9,3",
+    "9,4",
+    "9,5",
+    "9,6",
+    "9,7",
+    "9,8",
+    "9,9",
+    "10,3",
+    "10,5",
+    "10,6",
+    "11,2",
+    "11,3",
+    "11,5",
+    "11,6",
+    "12,5",
+    "12,6",
+    "12,7",
+    "12,8",
+    "12,9",
+    "12,10",
+    "12,11",
+    "13,11",
+    "14,11",
+    "15,7",
+    "15,11",
+    "15,15",
+    "16,7",
+    "16,8",
+    "16,9",
+    "16,10",
+    "16,11",
+    "16,12",
+    "16,13",
+    "16,14",
+    "16,15",
+    "17,7",
+    "17,15"
+   ]
+  },
+  {
+   "name": "Scent of Death",
+   "glyph": "Mage",
+   "x": 0,
+   "y": -2,
+   "rotate": 90,
+   "on": [
+    "2,11",
+    "3,11",
+    "4,10",
+    "4,11",
+    "5,10",
+    "6,9",
+    "6,10",
+    "6,12",
+    "7,8",
+    "7,9",
+    "7,11",
+    "7,12",
+    "7,14",
+    "8,8",
+    "8,11",
+    "8,13",
+    "8,14",
+    "9,6",
+    "9,7",
+    "9,8",
+    "9,9",
+    "9,10",
+    "9,11",
+    "9,12",
+    "9,13",
+    "9,14",
+    "9,15",
+    "9,16",
+    "10,8",
+    "10,10",
+    "10,12",
+    "10,14",
+    "11,10",
+    "11,11",
+    "11,14",
+    "11,18",
+    "11,19",
+    "11,20",
+    "12,10",
+    "12,18",
+    "13,5",
+    "13,10",
+    "13,17",
+    "13,18",
+    "14,4",
+    "14,5",
+    "14,6",
+    "14,7",
+    "14,8",
+    "14,9",
+    "14,10",
+    "14,11",
+    "14,12",
+    "14,13",
+    "14,14",
+    "14,15",
+    "14,16",
+    "14,17",
+    "15,3",
+    "15,4",
+    "15,5",
+    "15,9",
+    "15,11",
+    "15,17",
+    "15,18",
+    "16,9",
+    "16,11",
+    "17,6",
+    "17,7",
+    "17,8",
+    "17,9",
+    "18,7",
+    "18,8"
+   ]
+  }
+ ]
+}

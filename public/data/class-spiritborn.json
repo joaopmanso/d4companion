@@ -16124,8 +16124,8 @@
   "items": {
    "Harmony of Ebewaka": {
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/harmony_of_ebewaka.png",
-    "rarity": "mythic",
-    "kind": "mythic",
+    "rarity": "unique",
+    "kind": "unique",
     "slot": "Helm",
     "tip": "Harmony of Ebewaka\nMythic Unique Helm\nDexterity\nMaximum Life\nMaximum Resource\nResource Generation\nMaximum Life\nAccording to your secondary Spirit Hall choice, your Skills are all additionally Jaguar, Eagle, Gorilla, or Centipede Skills.\n\nYour Skills deal x [32.5%] increased damage per Spirit type they have.\nSpiritborn\nDropped By:\nBartuc"
    },
@@ -16535,7 +16535,7 @@
     "set": "Kwatli'S Grace",
     "mythic": false,
     "unique": false,
-    "tip": "Berú of Kwatli's Grace\nGorilla Skills\nKwatli's Grace\nPhoba of Kwatli's Grace\nFer of Kwatli's Grace\nMlor of Kwatli's Grace\nLinta of Kwatli's Grace\nBerú of Kwatli's Grace\nKwatli's Grace\n(2) Set: Moving 15 meters increases your Eagle Skill damage by x50% for 8 seconds and reduces your Eagle Skills' active Cooldowns by 2 seconds.\n(3) Set: Gain 30% Damage Reduction while moving and for 1.5 seconds after.\n(5) Set: Gain 35% Movement Speed. Your Eagle Skills deal x225% increased damage while moving and for 1.5 seconds after."
+    "tip": "Berú of Kwatli's Grace\nKwatli's Grace\nPhoba of Kwatli's Grace\nFer of Kwatli's Grace\nMlor of Kwatli's Grace\nLinta of Kwatli's Grace\nBerú of Kwatli's Grace\nKwatli's Grace\n(2) Set: Moving 15 meters increases your Eagle Skill damage by x50% for 8 seconds and reduces your Eagle Skills' active Cooldowns by 2 seconds.\n(3) Set: Gain 30% Damage Reduction while moving and for 1.5 seconds after.\n(5) Set: Gain 35% Movement Speed. Your Eagle Skills deal x225% increased damage while moving and for 1.5 seconds after."
    },
    "Fer of Kwatli's Grace": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/kwatli's_grace.png",

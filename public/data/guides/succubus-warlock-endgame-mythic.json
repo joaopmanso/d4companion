@@ -1,0 +1,822 @@
+{
+ "id": "succubus-warlock-endgame-mythic",
+ "site": "d4builds",
+ "className": "Warlock",
+ "build": "Succubus Abyss Warlokc",
+ "variant": "Mythic",
+ "url": "https://d4builds.gg/builds/succubus-warlock-endgame/?var=0",
+ "updated": "November 30, 2026",
+ "author": "",
+ "checked": "2026-11-30",
+ "tier": "S",
+ "short": "Succubus",
+ "slots": {
+  "helm": {
+   "name": "Helm",
+   "item": {
+    "name": "Rictus of Terror",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/rictus_of_terror.png",
+    "tip": "Rictus of Terror\nMythic Unique Helm\nWillpower\nCooldown Reduction\nMaximum Life\nAbyss Skills\nMaximum Life\nCommand Laalish is now an Ultimate Skill and deals x [156%] increased damage. \nYou gain the effects of the Unfathomable Fragment for free with 100% increased Potency.\nWarlock\nDropped By:\nDuriel"
+   },
+   "affixes": [
+    "willpower",
+    "cdr",
+    "life",
+    "ranks:abyss-skills"
+   ],
+   "affixNames": [
+    "Willpower",
+    "Cooldown Reduction",
+    "Maximum Life",
+    "Abyss Skills",
+    "Horadric Affix"
+   ],
+   "tempers": [
+    [
+     "life",
+     "Worldly Endurance (Defensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Sapphire",
+    "Sapphire"
+   ],
+   "socketArt": {
+    "Sapphire": "https://sunderarmor.com/DIABLO4/Gems/grand-sapphire.png"
+   }
+  },
+  "chest": {
+   "name": "Chest Armor",
+   "item": {
+    "name": "Fleshwrit Carapace",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fleshwrit_carapace.png",
+    "tip": "Fleshwrit Carapace\nMythic Unique Chest Armor\nWillpower\nArmor\nSigil Skills deal x [117%] increased damage. Active Sigils gain 1 kill every second and unused kills are saved when they expire.\nWarlock\nDropped By:\nLord Zir"
+   },
+   "affixes": [
+    "willpower",
+    "armor",
+    "life",
+    "resAll",
+    "damageReduction"
+   ],
+   "affixNames": [
+    "Willpower",
+    "Armor",
+    "Maximum Life",
+    "Resistance To All Elements",
+    "Shadow Of Harash: Damage Reduction While In Shadowform"
+   ],
+   "tempers": [
+    [
+     "life",
+     "Worldly Endurance (Defensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Nagu",
+    "Prid"
+   ],
+   "socketArt": {
+    "Nagu": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+    "Prid": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
+   }
+  },
+  "gloves": {
+   "name": "Gloves",
+   "item": {
+    "name": "Aspect of Calamity",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Aspect of Calamity\nCodex • Warlock\nHex increases your Critical Strike Chance against an enemy by + [10 - 20%] per stack.\n+1 Set count to \nRite of the Nameless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "affixes": [
+    "attackSpeed",
+    "critDamage",
+    "vulnDamage"
+   ],
+   "affixNames": [
+    "Attack Speed",
+    "Shadow Damage Multiplier",
+    "Critical Strike Damage Multiplier",
+    "Vulnerable Damage Multiplier",
+    "Rite Of The Nameless: Occult Skill Damage"
+   ],
+   "tempers": [
+    [
+     "critDamage",
+     "Worldly Finesse (Offensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [],
+   "socketArt": {}
+  },
+  "pants": {
+   "name": "Pants",
+   "item": {
+    "name": "Morlu Fleshward",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/morlu_fleshward.png",
+    "tip": "Morlu Fleshward\nMythic Unique Pants\nWillpower\nRanks to Defensive Skills\nArmor\nMaximum Life\nMaximum Life\nYou cannot recover above [97.5%] of your Maximum Life but your Defensive Skills deal x [520%] increased damage.\nWarlock\nDropped By:\nDuriel"
+   },
+   "affixes": [
+    "willpower",
+    "ranks:defensive-skills",
+    "armor",
+    "life"
+   ],
+   "affixNames": [
+    "Willpower",
+    "Ranks To Defensive Skills",
+    "Armor",
+    "Maximum Life",
+    "Horadric Affix"
+   ],
+   "tempers": [
+    [
+     "life",
+     "Worldly Endurance (Defensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Igni",
+    "Ohm"
+   ],
+   "socketArt": {
+    "Igni": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+    "Ohm": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
+   }
+  },
+  "boots": {
+   "name": "Boots",
+   "item": {
+    "name": "Footfalls of the Waning World",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/footfalls_of_the_waning_world.png",
+    "tip": "Footfalls of the Waning World\nMythic Unique Boots\nWillpower\nAttacks Reduce Evade's Cooldown\nMaximum Life\nWrath Regeneration\nMobility Cooldown Reduction\nYour Evade is now Nether Step and your Evade Cooldown is reduced by [1.3] seconds as you lose or consume Shadowform stacks.\nWarlock\nDropped By:\nAstaroth"
+   },
+   "affixes": [
+    "willpower",
+    "life",
+    "wrathRegen"
+   ],
+   "affixNames": [
+    "Willpower",
+    "Attacks Reduce Evade's Cooldown",
+    "Maximum Life",
+    "Wrath Regeneration",
+    "Horadric Affix"
+   ],
+   "tempers": [],
+   "aspects": [],
+   "sockets": [],
+   "socketArt": {}
+  },
+  "weapon": {
+   "name": "Weapon",
+   "item": {
+    "name": "Aspect of Heresy",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Aspect of Heresy\nCodex • Warlock\nEach different Occult Skill you cast increases all your damage by x [10 - 14%] for 20 seconds.\nWillpower\nLife On Hit\nCritical Strike Damage Multiplier\nMaximum Life\nAttack Speed\nRite of the Nameless\n: Ranks to Occult Skills\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "affixes": [
+    "willpower",
+    "lifeOnHit",
+    "critDamage",
+    "life",
+    "ranks:rite-of-the-nameless-ranks-to-occult-skills"
+   ],
+   "affixNames": [
+    "Weapon Type",
+    "Willpower",
+    "Life On Hit",
+    "Critical Strike Damage Multiplier",
+    "Maximum Life",
+    "Rite Of The Nameless: Ranks To Occult Skills"
+   ],
+   "tempers": [
+    [
+     "attackSpeed",
+     "Worldly Destruction (Weapons)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Amethyst",
+    "Amethyst"
+   ],
+   "socketArt": {
+    "Amethyst": "https://sunderarmor.com/DIABLO4/Gems/grand-amethyst.png"
+   }
+  },
+  "amulet": {
+   "name": "Amulet",
+   "item": {
+    "name": "The Hemat Stone",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/the_hemat_stone.png",
+    "tip": "The Hemat Stone\nBonuses from Command Valloch and Ritualist Fragments have x [133.9%] increased Potency.\nYour Occult Skills deal x [52%] increased damage."
+   },
+   "affixes": [
+    "willpower",
+    "critDamage",
+    "vulnDamage"
+   ],
+   "affixNames": [
+    "Willpower",
+    "Critical Strike Damage Multiplier",
+    "Vulnerable Damage Multiplier",
+    "Shadow Damage Multiplier",
+    "Aspect Of Deeper Shadows",
+    "+1 Set Count To Shadow Of Harash"
+   ],
+   "tempers": [
+    [
+     "cdr",
+     "Worldly Stability (Resource)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Skull"
+   ],
+   "socketArt": {
+    "Skull": "https://sunderarmor.com/DIABLO4/Gems/grand-skull.png"
+   }
+  },
+  "ring1": {
+   "name": "Ring 1",
+   "item": {
+    "name": "Aspect of Inner Calm",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Aspect of Inner Calm\nCodex • Every Class\nWhile standing still, deal up to x [50 - 75%] increased damage.\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Chance\nCooldown Reduction\nCooldown Reduction\n+1 Set count to \nRite of the Nameless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "affixes": [
+    "vulnDamage",
+    "critDamage",
+    "critChance",
+    "cdr"
+   ],
+   "affixNames": [
+    "Vulnerable Damage Multiplier",
+    "Critical Strike Damage Multiplier",
+    "Critical Strike Chance",
+    "Cooldown Reduction",
+    "+1 Set Count To Rite Of The Nameless"
+   ],
+   "tempers": [
+    [
+     "critDamage",
+     "Worldly Finesse (Offensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Ruby"
+   ],
+   "socketArt": {
+    "Ruby": "https://sunderarmor.com/DIABLO4/Gems/grand-ruby.png"
+   }
+  },
+  "ring2": {
+   "name": "Ring 2",
+   "item": {
+    "name": "The Fecund Seal",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/the_fecund_seal.png",
+    "tip": "The Fecund Seal\nUnique Ring\nWillpower\nRanks to Sigil of Summons\nCritical Strike Damage Multiplier\nAll Damage Multipler\nDamage\nSigil of Summons deals x [80 - 100%] increased damage and you can summon up to 3 additional demon swarmers with kills outside the ritual.\nWarlock\nDropped By:\nHarbinger of Hatred"
+   },
+   "affixes": [
+    "willpower",
+    "ranks:sigil-of-summons",
+    "vulnDamage",
+    "critDamage"
+   ],
+   "affixNames": [
+    "Willpower",
+    "Ranks To Sigil Of Summons",
+    "Vulnerable Damage Multiplier",
+    "Critical Strike Damage Multiplier",
+    "+1 Set Count To Fulcrum Of Mefis"
+   ],
+   "tempers": [
+    [
+     "critDamage",
+     "Worldly Finesse (Offensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Topaz"
+   ],
+   "socketArt": {
+    "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
+   }
+  },
+  "empty": {
+   "name": "Empty",
+   "item": {
+    "name": "Offhand",
+    "kind": "unique",
+    "rarity": "unique",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/offhand.png",
+    "tip": ""
+   },
+   "affixes": [],
+   "affixNames": [],
+   "tempers": [],
+   "aspects": [],
+   "sockets": [],
+   "socketArt": {}
+  }
+ },
+ "runes": [
+  {
+   "name": "Igni",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+   "tip": "Igni\nLegendary Rune of Ritual\nGain: 25 Offering\nStores offering every 0.3 seconds. Cast a non-Basic Skill to gain the stored offering. (Up to 500 Offering)."
+  },
+  {
+   "name": "Ohm",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
+   "tip": "Ohm\nLegendary Rune of Invocation\nRequires: 600 Offering (Overflow: Increased Duration)\nCooldown: 2 seconds\nInvoke the Barbarian's War Cry, increasing your damage dealt by x7.5% for 6 seconds."
+  },
+  {
+   "name": "Nagu",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+   "tip": "Nagu\nRare Rune of Ritual\nGain: 100 Offering\nMaintain at least 1 active Summon for 5 seconds, gaining offering for each up to 6 Summon."
+  },
+  {
+   "name": "Prid",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
+   "tip": "Prid\nMagic Rune of Invocation\nRequires: 500 Offering (Overflow: Increase Dark Prison Duration)\nCooldown: 3 seconds\nInvoke the Warlock's Dark Prison Skill, tethering enemies to the area for 3 seconds."
+  }
+ ],
+ "talisman": {
+  "seal": {
+   "name": "Seal of the Diamond Mind",
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal.png",
+   "affix": "",
+   "tip": "Seal of the Diamond Mind of the Diamond Mind\nReduces the number of Charms needed for Set bonuses by 1 (to a minimum of 2)"
+  },
+  "charms": [
+   {
+    "name": "Fer of the Nameless",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/rite_of_the_nameless.png",
+    "set": "Rite of the Nameless",
+    "mythic": false,
+    "affix": "Occult Skills",
+    "tip": "Fer of the Nameless\nOccult Skills\nRite of the Nameless\nPhoba of the Nameless\nFer of the Nameless\nMlor of the Nameless\nLinta of the Nameless\nBerú of the Nameless\nRite of the Nameless\n(2) Set: Casting a Sigil Skill begins a Ritual for 60 seconds that grants x100% damage which intensifies by up to x200% as the Ritual nears its end. Completing Sigils progresses the Ritual by 6 seconds and when the timer ends your next Sigil Skill unleashes the Power Within, making your Occult Skills free to cast for 6 seconds.\n(3) Set: The Ritual grants 20% Damage Reduction that intensifies with the Ritual.\n(5) Set: Casting a Sigil Skill now creates all Base Sigil Skills at once. You deal x200% increased damage to enemies in Base Sigil Skills, doubled while the Power Within is unleashed."
+   },
+   {
+    "name": "Berú of the Nameless",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/rite_of_the_nameless.png",
+    "set": "Rite of the Nameless",
+    "mythic": false,
+    "affix": "Occult Skills",
+    "tip": "Berú of the Nameless\nOccult Skills\nRite of the Nameless\nPhoba of the Nameless\nFer of the Nameless\nMlor of the Nameless\nLinta of the Nameless\nBerú of the Nameless\nRite of the Nameless\n(2) Set: Casting a Sigil Skill begins a Ritual for 60 seconds that grants x100% damage which intensifies by up to x200% as the Ritual nears its end. Completing Sigils progresses the Ritual by 6 seconds and when the timer ends your next Sigil Skill unleashes the Power Within, making your Occult Skills free to cast for 6 seconds.\n(3) Set: The Ritual grants 20% Damage Reduction that intensifies with the Ritual.\n(5) Set: Casting a Sigil Skill now creates all Base Sigil Skills at once. You deal x200% increased damage to enemies in Base Sigil Skills, doubled while the Power Within is unleashed."
+   },
+   {
+    "name": "Fer of Mefis' Fulcrum",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/fulcrum_of_mefis.png",
+    "set": "Fulcrum of Mefis",
+    "mythic": false,
+    "affix": "Occult Skills",
+    "tip": "Fer of Mefis' Fulcrum\nOccult Skills\nFulcrum of Mefis\nPhoba of Mefis' Fulcrum\nFer of Mefis' Fulcrum\nMlor of Mefis' Fulcrum\nLinta of Mefis' Fulcrum\nBerú of Mefis' Fulcrum\nFulcrum of Mefis\n(2) Set: Gain Sadism for 20 seconds as your demons take damage or die, increasing the damage your demons take by 2% per stack. You deal up to 200% more damage to enemies based on how much damage they have done to your demons.\n(3) Set: Sadism sends 2% of the damage you take to each of your demons. Sadism additionally increases enemy aggression towards your demons.\n(5) Set: Sadism increases your Demonology Skill damage by x2% per stack. Killing enemies while at max Sadism has a 25% chance to twist them into one of your equipped Lesser Demon Summons."
+   },
+   {
+    "name": "Night Terror",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
+    "set": "",
+    "mythic": true,
+    "affix": "Occult Skills",
+    "tip": "Night Terror\nOccult Skills\nYour Abyss Skills deal x [7.8%] increased damage for each stack of Shadowform. This bonus is increased by 100% while you have Stealth."
+   },
+   {
+    "name": "Berú of Mefis' Fulcrum",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/fulcrum_of_mefis.png",
+    "set": "Fulcrum of Mefis",
+    "mythic": false,
+    "affix": "Occult Skills",
+    "tip": "Berú of Mefis' Fulcrum\nOccult Skills\nFulcrum of Mefis\nPhoba of Mefis' Fulcrum\nFer of Mefis' Fulcrum\nMlor of Mefis' Fulcrum\nLinta of Mefis' Fulcrum\nBerú of Mefis' Fulcrum\nFulcrum of Mefis\n(2) Set: Gain Sadism for 20 seconds as your demons take damage or die, increasing the damage your demons take by 2% per stack. You deal up to 200% more damage to enemies based on how much damage they have done to your demons.\n(3) Set: Sadism sends 2% of the damage you take to each of your demons. Sadism additionally increases enemy aggression towards your demons.\n(5) Set: Sadism increases your Demonology Skill damage by x2% per stack. Killing enemies while at max Sadism has a 25% chance to twist them into one of your equipped Lesser Demon Summons."
+   },
+   {
+    "name": "Hellfire Torch",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
+    "set": "",
+    "mythic": true,
+    "affix": "20% All Stats",
+    "tip": "Hellfire Torch\n20% All Stats\n20% Resistance to All Elements\n4 to All Skills\nCan equip 1 more Unique Charm\n+1 Set count to Rite of the Nameless"
+   }
+  ]
+ },
+ "skills": {
+  "bar": [
+   {
+    "name": "Sigil of Summons",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/summon_succubus.png",
+    "tip": "Sigil of Summons\nRank 15\nSigil\nDemonology\nSummon\nLesser Demon\nCooldown: 10 seconds\nLucky Hit: 35%\nCreate a binding ritual for 10 seconds that extends the duration of your Summons.\nKilling 8 enemies or Demons within fuels the ritual to summon a demon for 20 seconds which attacks nearby enemies, dealing [204%] damage per hit.\nYou can have up to 3 demons active at once.\nModifiers\nEnemies within Sigil of Summons take x25% increased damage from your Lesser Demon Skills.\nSigil of Summons deals x25% increased damage but requires 25% more kills per summon.\nSigil of Summons now requires 16 kills to summon a Hellwyrm Greater Demon that mimics your Lesser Demon casts by regurgitating related Lesser Demons.\nPhysical Damage"
+   },
+   {
+    "name": "Sigil of Subversion",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/sigil_of_subversion.png",
+    "tip": "Sigil of Subversion\nRank 1\nSigil\nOccult\nAbyss\nCooldown: 10 seconds\nLucky Hit: 20%\nCreate a subversive ritual for 10 seconds that Hexes enemies.\nKilling 8 enemies or Demons within fuels the ritual to send forth shadow trails for [8] seconds that periodically grant you 1 stack of Shadowform every second while in them.\nYou can have up to 3 trails active at once.\nModifiers\nSigil of Subversion trails grant you x20% increased Movement Speed while on them.\nSigil of Subversion trails Slow enemies by 75%.\nSigil of Subversion trails now last 50% longer and extend away when you near their ends. While within a trail your Shadowform loses no stacks while moving."
+   },
+   {
+    "name": "Summon Laalish",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/summon_laalish.png",
+    "tip": "Summon Laalish\nRank 1\nSoul Shard\nDemonology\nAbyss\nSummon\nGreater Demon\nCooldown: 15 seconds\nLucky Hit: 15%\nPassive: Laalish seeks enemies and applies Vulnerable and a 30% Slow to Close enemies that lingers for 4 seconds. When you attack enemies, it moves through the abyss to bite them, dealing [765%] damage.\nActive: Command Laalish to create a Terror Realm for 9 seconds, applying Vulnerable and a 60% Slow to enemies within. Laalish devours enemies within Terror Realm, dealing [255%] damage every 1 second.\nWhile you are within Terror Realm, gain 1 stacks of Shadowform every 0.25 seconds.\nShadow Damage"
+   },
+   {
+    "name": "Summon Vollach",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/summon_vollach.png",
+    "tip": "Summon Vollach\nRank 1\nSoul Shard\nDemonology\nSummon\nGreater Demon\nDominance Cost: 25\nPassive: Valloch increases your Maximum Overpower by 2 and Maximum Wrath by 40.\nActive: Command Valloch to siphon its power to overfill your Overpower by 1 and increase Wrath Regeneration by + [255%] for 10 seconds.\nPhysical Damage"
+   },
+   {
+    "name": "Dark Prison",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dark_prison.png",
+    "tip": "Dark Prison\nRank 10\nDefensive\nOccult\nAbyss\nCooldown: 20 seconds\nLucky Hit: 20%\nCreate a shadowy totem for [10] seconds that chains enemies, Tethering them to the area and preventing them from escaping.\nModifiers\nEnemies within Dark Prison are Weakened.\nHitting enemies within Dark Prison Fortifies you for 1% Maximum Life.\nDark Prison becomes a Hellfire Skill and now creates an aura of fire chains around you, reducing damage coming from outside by 45% and Slowing enemies within by 80%.\nShadow Damage"
+   },
+   {
+    "name": "Sigil of Chaos",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/sigil_of_smoke.png",
+    "tip": "Sigil of Chaos\nRank 1\nSigil\nOccult\nHellfire\nCooldown: 10 seconds\nLucky Hit: 35%\nCreate a destructive ritual for 10 seconds that grants you Volatility while within.\nKilling enemies or Demons within fuels the ritual's chaotic hellfire, increasing the chance for each enemy to explode for [50%] damage on death.\nModifiers\nHitting an enemy with Sigil of Chaos has a 20% chance to trigger the effect on them again.\nSigil of Chaos becomes an Abyss Skill and kills within now send out 2 tendrils of abyssal smoke that deal [36%] damage and pierce through Hexed enemies and apply Vulnerable.\nSacrifice 4% of your Maximum Life to instantly trigger each of Sigil of Chaos' kill costs, up to 48% total.\nFire Damage"
+   }
+  ],
+  "prime": [],
+  "soulShard": [
+   {
+    "shard": "Ritualist Shard",
+    "options": [
+     1
+    ]
+   }
+  ],
+  "tree": {
+   "459,906": 1,
+   "356,720": 1,
+   "255,869": 1,
+   "365,907": 1,
+   "1406,1538": 15,
+   "1519,1482": 1,
+   "1647,1574": 1,
+   "1546,1665": 1,
+   "1182,1636": 15,
+   "1247,1638": 1,
+   "1387,1787": 1,
+   "1321,1825": 1,
+   "609,1684": 1,
+   "506,1558": 1,
+   "366,1649": 1,
+   "467,1742": 1,
+   "739,2426": 5,
+   "681,2316": 1,
+   "533,2372": 1,
+   "644,2538": 1,
+   "1072,2336": 10,
+   "1129,2203": 1,
+   "1315,2298": 1,
+   "1166,2390": 1,
+   "1071,2522": 15,
+   "1137,2463": 1,
+   "1277,2613": 1,
+   "1211,2651": 1
+  }
+ },
+ "paragon": [
+  {
+   "name": "Starting Board",
+   "glyph": "Abyssal",
+   "x": 0,
+   "y": 0,
+   "rotate": 0,
+   "on": [
+    "2,11",
+    "2,12",
+    "3,12",
+    "4,10",
+    "4,12",
+    "5,10",
+    "5,12",
+    "6,8",
+    "6,9",
+    "6,10",
+    "6,12",
+    "6,13",
+    "6,15",
+    "7,6",
+    "7,7",
+    "7,8",
+    "7,10",
+    "7,11",
+    "7,12",
+    "7,13",
+    "7,14",
+    "7,15",
+    "8,8",
+    "8,10",
+    "8,11",
+    "8,13",
+    "9,8",
+    "9,10",
+    "9,13",
+    "10,9",
+    "10,10",
+    "10,12",
+    "10,13",
+    "11,9",
+    "11,10",
+    "11,13",
+    "12,8",
+    "12,9",
+    "12,10",
+    "12,12",
+    "12,13",
+    "12,14",
+    "13,9",
+    "13,13",
+    "14,11",
+    "14,12",
+    "14,13"
+   ]
+  },
+  {
+   "name": "Dynamism",
+   "glyph": "Unbound",
+   "x": 0,
+   "y": -1,
+   "rotate": 0,
+   "on": [
+    "2,11",
+    "3,11",
+    "4,11",
+    "5,11",
+    "6,11",
+    "7,5",
+    "7,6",
+    "7,7",
+    "7,8",
+    "7,9",
+    "7,10",
+    "7,11",
+    "8,5",
+    "8,8",
+    "8,11",
+    "9,5",
+    "9,8",
+    "9,11",
+    "9,12",
+    "10,2",
+    "10,3",
+    "10,4",
+    "10,5",
+    "10,8",
+    "10,10",
+    "10,11",
+    "10,12",
+    "10,13",
+    "11,2",
+    "11,7",
+    "11,8",
+    "11,12",
+    "11,13",
+    "12,11",
+    "12,12",
+    "13,11",
+    "13,12",
+    "14,11",
+    "14,12",
+    "15,11",
+    "16,11",
+    "17,11",
+    "18,11",
+    "19,11",
+    "20,11"
+   ]
+  },
+  {
+   "name": "Dominion",
+   "glyph": "Mastermind",
+   "x": 0,
+   "y": -2,
+   "rotate": 180,
+   "on": [
+    "2,8",
+    "2,9",
+    "2,10",
+    "2,11",
+    "3,8",
+    "3,11",
+    "4,8",
+    "4,10",
+    "4,13",
+    "5,8",
+    "5,9",
+    "5,10",
+    "5,13",
+    "5,14",
+    "6,8",
+    "6,9",
+    "6,12",
+    "6,13",
+    "6,14",
+    "7,6",
+    "7,7",
+    "7,8",
+    "7,9",
+    "7,10",
+    "7,11",
+    "7,14",
+    "7,15",
+    "8,8",
+    "8,10",
+    "8,11",
+    "8,12",
+    "8,13",
+    "8,14",
+    "9,6",
+    "9,7",
+    "9,8",
+    "9,13",
+    "10,6",
+    "10,13",
+    "11,5",
+    "11,6",
+    "11,10",
+    "11,11",
+    "11,12",
+    "11,13",
+    "12,6",
+    "12,11",
+    "13,11",
+    "14,11",
+    "15,7",
+    "15,11",
+    "15,15",
+    "16,7",
+    "16,8",
+    "16,9",
+    "16,10",
+    "16,11",
+    "16,12",
+    "16,13",
+    "16,14",
+    "16,15",
+    "17,7",
+    "17,15"
+   ]
+  },
+  {
+   "name": "Demonic Spicules",
+   "glyph": "Demonologist",
+   "x": -1,
+   "y": -1,
+   "rotate": 270,
+   "on": [
+    "2,11",
+    "3,11",
+    "4,11",
+    "4,12",
+    "4,13",
+    "4,14",
+    "4,15",
+    "5,7",
+    "5,13",
+    "6,6",
+    "6,7",
+    "6,8",
+    "6,13",
+    "7,6",
+    "7,8",
+    "7,9",
+    "7,10",
+    "7,11",
+    "7,12",
+    "7,13",
+    "8,9",
+    "8,13",
+    "9,9",
+    "9,10",
+    "9,13",
+    "10,10",
+    "10,12",
+    "10,13",
+    "11,13",
+    "11,14",
+    "12,10",
+    "12,13",
+    "12,16",
+    "13,8",
+    "13,9",
+    "13,10",
+    "13,11",
+    "13,13",
+    "13,14",
+    "13,15",
+    "13,16",
+    "14,11",
+    "14,12",
+    "14,13",
+    "14,15",
+    "14,16",
+    "15,10",
+    "15,11",
+    "15,13",
+    "16,13",
+    "17,11",
+    "17,12",
+    "17,13",
+    "17,14",
+    "18,11",
+    "19,11",
+    "20,11"
+   ]
+  },
+  {
+   "name": "Overmind",
+   "glyph": "Eldritch Sight",
+   "x": -2,
+   "y": -1,
+   "rotate": 180,
+   "on": [
+    "4,18",
+    "5,15",
+    "5,16",
+    "5,17",
+    "5,18",
+    "6,14",
+    "6,15",
+    "6,16",
+    "6,17",
+    "7,13",
+    "7,14",
+    "7,17",
+    "8,13",
+    "9,13",
+    "10,12",
+    "10,13",
+    "11,2",
+    "11,3",
+    "11,4",
+    "11,5",
+    "11,6",
+    "11,11",
+    "11,12",
+    "12,5",
+    "12,9",
+    "12,10",
+    "12,11",
+    "13,5",
+    "13,6",
+    "13,7",
+    "13,8",
+    "13,9",
+    "14,4",
+    "14,8",
+    "14,9",
+    "15,2",
+    "15,3",
+    "15,4",
+    "15,7",
+    "15,8",
+    "16,2",
+    "16,3",
+    "16,6",
+    "16,8",
+    "16,9",
+    "17,2",
+    "17,3",
+    "17,6",
+    "17,7",
+    "17,8",
+    "18,3",
+    "18,4",
+    "18,5",
+    "18,7",
+    "18,8",
+    "19,4",
+    "19,5",
+    "19,6",
+    "19,7",
+    "20,6",
+    "21,6"
+   ]
+  }
+ ]
+}

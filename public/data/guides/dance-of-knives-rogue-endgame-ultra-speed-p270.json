@@ -5,9 +5,9 @@
  "build": "Shadow DoK Spin2Win Rogue",
  "variant": "Ultra Speed (P270)",
  "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/?var=0",
- "updated": "November 28, 2026",
+ "updated": "November 29, 2026",
  "author": "",
- "checked": "2026-11-29",
+ "checked": "2026-11-30",
  "tier": "A",
  "short": "Shadow Dance of Knives",
  "slots": {
@@ -493,7 +493,7 @@
    },
    {
     "name": "Dance of Knives",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dance_of_knives_star_shards.png",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dance_of_knives.png",
     "tip": "Dance of Knives\nRank 15\nCore\nCutthroat\nImbueable\nChanneled\nEnergy Cost: 25 per second\nLucky Hit: 35%\nChannel to launch knives at surrounding enemies with each knife dealing [133%] damage. Attack Speed increases damage done rather than number of knives thrown.\nModifiers\nDance of Knives Slows enemies hit by 25% for 4 seconds and grants x12% Movement Speed while Channeling.\nDance of Knives gains x20% increased Lucky Hit Chance.\nDance of Knives now throws a fan of 5 knives that each deal [92%] damage.\nPhysical Damage\nRequires Dual Wielded weapons"
    },
    {
@@ -507,7 +507,7 @@
   "tree": {
    "484,1149": 1,
    "353,1251": 1,
-   "447,1389": 1,
+   "391,1353": 1,
    "540,1287": 1,
    "1219,1656": 6,
    "1284,1601": 1,

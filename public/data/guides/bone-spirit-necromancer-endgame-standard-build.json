@@ -1,0 +1,885 @@
+{
+ "id": "bone-spirit-necromancer-endgame-standard-build",
+ "site": "d4builds",
+ "className": "Necromancer",
+ "build": "SKULM-S16-BONE SPIRIT",
+ "variant": "Standard Build",
+ "url": "https://d4builds.gg/builds/bone-spirit-necromancer-endgame/?var=0",
+ "updated": "November 29, 2026",
+ "author": "",
+ "checked": "2026-11-30",
+ "tier": "A",
+ "short": "Bone Spirit",
+ "slots": {
+  "helm": {
+   "name": "Helm",
+   "item": {
+    "name": "Aspect of Hardened Bones",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
+    "tip": "Aspect of Hardened Bones\nNecromancer\nYou gain [15 - 25%] increased Damage Reduction. When you take damage, you have a [5 - 15%] chance to form a Corpse.\nIntelligence\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+   },
+   "affixes": [
+    "intelligence",
+    "life"
+   ],
+   "affixNames": [
+    "Intelligence",
+    "Maximum Life",
+    "Maximum Resource",
+    "Essence Regeneration",
+    "Physical Damage",
+    "Radament's Desecration: Macabre Skill Damage"
+   ],
+   "tempers": [
+    [
+     "life",
+     "Worldly Endurance (Defensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Igni",
+    "Wat"
+   ],
+   "socketArt": {
+    "Igni": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+    "Wat": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
+   }
+  },
+  "chest": {
+   "name": "Chest Armor",
+   "item": {
+    "name": "Vengeful Sinew",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/vengeful_sinew.png",
+    "tip": "Vengeful Sinew\nMythic Unique Chest Armor\nIntelligence\nRanks to Bone Spirit\nMaximum Life\nArmor\nMaximum Life\nShadow Damage\nBone Spirit explodes an additional time, dealing [58.5%] of normal damage.\n\nBone Spirit deals x [52%] increased damage.\nNecromancer\nDropped By:\nButcher"
+   },
+   "affixes": [
+    "intelligence",
+    "ranks:bone-spirit",
+    "life"
+   ],
+   "affixNames": [
+    "Intelligence",
+    "Ranks To Bone Spirit",
+    "Maximum Life",
+    "Maximum Resource",
+    "Physical Damage",
+    "Horadric Affix"
+   ],
+   "tempers": [
+    [
+     "life",
+     "Worldly Endurance (Defensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Poc",
+    "Que"
+   ],
+   "socketArt": {
+    "Poc": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+    "Que": "https://sunderarmor.com/DIABLO4/Runes/invocation.png"
+   }
+  },
+  "gloves": {
+   "name": "Gloves",
+   "item": {
+    "name": "Gravewalker's Hand",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/gravewalker's_hand.png",
+    "tip": "Gravewalker's Hand\nMythic Unique Gloves\nIntelligence\nMaximum Resource\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nPhysical Damage\nYour Essence Generation is increased by [52%]. Your Bone Skills deal x0.5% increased damage for each point of Essence you have when Cast, up to x [104%].\nNecromancer\nDropped By:\nBartuc"
+   },
+   "affixes": [
+    "intelligence",
+    "critDamage",
+    "vulnDamage"
+   ],
+   "affixNames": [
+    "Intelligence",
+    "Maximum Resource",
+    "Critical Strike Damage Multiplier",
+    "Vulnerable Damage Multiplier",
+    "Physical Damage",
+    "Horadric Affix"
+   ],
+   "tempers": [
+    [
+     "critDamage",
+     "Worldly Finesse (Offensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [],
+   "socketArt": {}
+  },
+  "pants": {
+   "name": "Pants",
+   "item": {
+    "name": "Blood Moon Breeches",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/blood_moon_breeches.png",
+    "tip": "Blood Moon Breeches\nUnique Pants\nIntelligence\nCritical Strike Damage Multiplier\nArmor\nResistance to All Elements\nMaximum Life\nYour Summons have a [7 - 10%] chance to randomly inflict Decrepify or Iron Maiden when they deal damage.\n\nYou deal x [50 - 60%] increased Critical Strike Damage to enemies affected by your Curses.\nNecromancer\nDropped By:\nAstaroth"
+   },
+   "affixes": [
+    "intelligence",
+    "critDamage",
+    "life"
+   ],
+   "affixNames": [
+    "Intelligence",
+    "Critical Strike Damage Multiplier",
+    "Maximum Life",
+    "Essence Regeneration",
+    "Physical Damage",
+    "Horadric Affix"
+   ],
+   "tempers": [
+    [
+     "life",
+     "Worldly Endurance (Defensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Topaz",
+    "Topaz"
+   ],
+   "socketArt": {
+    "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
+   }
+  },
+  "boots": {
+   "name": "Boots",
+   "item": {
+    "name": "Necrotic Carapace Aspect",
+    "kind": "aspect",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
+    "tip": "Necrotic Carapace Aspect\nCodex • Necromancer\nGain [10 - 15%] Damage Reduction. When a Corpse is formed from your Skills or your Minions Fortify for 7% of your Maximum Life.\nIntelligence\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
+   },
+   "affixes": [
+    "intelligence"
+   ],
+   "affixNames": [
+    "Intelligence",
+    "Stat 2",
+    "Stat 3",
+    "Stat 4",
+    "Tempering Stat 1",
+    "Horadric Affix"
+   ],
+   "tempers": [],
+   "aspects": [],
+   "sockets": [],
+   "socketArt": {}
+  },
+  "weapon": {
+   "name": "Weapon",
+   "item": {
+    "name": "Aspect of Bursting Bones",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Aspect of Bursting Bones\nCodex • Necromancer\nBone Skills gain x [0.3 - 0.4%] increased damage for every 1 Maximum Essence you have, up to 200.\nWeapon Damage\nIntelligence\nMaximum Life\nCritical Strike Damage Multiplier\nAttack Speed\nPhysical Damage\nRadament's Desecration\n: Macabre Skill Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "affixes": [
+    "weaponDamage",
+    "intelligence",
+    "life",
+    "critDamage"
+   ],
+   "affixNames": [
+    "1h Sword",
+    "Weapon Damage",
+    "Intelligence",
+    "Maximum Life",
+    "Critical Strike Damage Multiplier",
+    "Physical Damage",
+    "Radament's Desecration: Macabre Skill Damage"
+   ],
+   "tempers": [
+    [
+     "attackSpeed",
+     "Worldly Destruction (Weapons)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Skull"
+   ],
+   "socketArt": {
+    "Skull": "https://sunderarmor.com/DIABLO4/Gems/grand-skull.png"
+   }
+  },
+  "amulet": {
+   "name": "Amulet",
+   "item": {
+    "name": "Aspect of the Great Feast",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Aspect of the Great Feast\nNecromancer\nWhile you have active Minions, your Summons deal x [70 - 110%] increased damage, but each Minion Drains 2 Essence from you per second.\n\nWhile you have no active Minions, you deal x [70 - 110%] increased damage, but 14 Essence Drains per second.\nAll Skills\nCritical Strike Damage Multiplier\nPhysical Damage Multiplier\nVulnerable Damage Multiplier\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nAspect of Hewed Flesh\n+1 Set count to \nArt of the Bone Weaver\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "affixes": [
+    "ranksAll",
+    "critDamage",
+    "vulnDamage"
+   ],
+   "affixNames": [
+    "All Skills",
+    "Critical Strike Damage Multiplier",
+    "Physical Damage Multiplier",
+    "Vulnerable Damage Multiplier",
+    "Aspect Of Hewed Flesh",
+    "+1 Set Count To Art Of The Bone Weaver"
+   ],
+   "tempers": [
+    [
+     "luckyHit",
+     "Worldly Stability (Resource)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Diamond"
+   ],
+   "socketArt": {
+    "Diamond": "https://sunderarmor.com/DIABLO4/Gems/grand-diamond.png"
+   }
+  },
+  "ring1": {
+   "name": "Ring 1",
+   "item": {
+    "name": "Aspect of Compound Fracture",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Splinter of Anguish\nSoul Splinter\nJewelry:4375 Fire Resistance\nYou gain +20% Critical Strike Chance and Attack Speed, but your Primary Resource Costs are increased by 30%."
+   },
+   "affixes": [
+    "critChance",
+    "critDamage"
+   ],
+   "affixNames": [
+    "Critical Strike Chance",
+    "Critical Strike Damage Multiplier",
+    "Resource Cost Reduction",
+    "Physical Damage Multiplier",
+    "+1 Set Count To Art Of The Bone Weaver"
+   ],
+   "tempers": [
+    [
+     "luckyHit",
+     "Worldly Stability (Resource)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Ruby"
+   ],
+   "socketArt": {
+    "Ruby": "https://sunderarmor.com/DIABLO4/Gems/grand-ruby.png"
+   }
+  },
+  "ring2": {
+   "name": "Ring 2",
+   "item": {
+    "name": "Splintering Aspect",
+    "kind": "aspect",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Splintering Aspect\nCodex • Necromancer\nBone Skills deal x [50 - 70%] increased damage to Vulnerable enemies.\nWeapon Damage\nIntelligence\nMaximum Life\nCritical Strike Damage Multiplier\nCritical Strike Damage\nPhysical Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "affixes": [
+    "life",
+    "critDamage",
+    "vulnDamage"
+   ],
+   "affixNames": [
+    "All Damage Multiplier",
+    "Maximum Life",
+    "Critical Strike Damage Multiplier",
+    "Vulnerable Damage Multiplier",
+    "+1 Set Count To Art Of The Bone Weaver"
+   ],
+   "tempers": [
+    [
+     "luckyHit",
+     "Worldly Stability (Resource)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Topaz"
+   ],
+   "socketArt": {
+    "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
+   }
+  },
+  "offhand": {
+   "name": "Offhand",
+   "item": {
+    "name": "Lidless Wall",
+    "kind": "mythic",
+    "rarity": "mythic",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/lidless_wall.png",
+    "tip": "Lidless Wall\nUnique Shield\nIntelligence\nCritical Strike Chance\nDamage Reduction\nCooldown Reduction\nCritical Strike Chance\nLucky Hit: While you have an active Bone Storm, hitting an enemy has up to a [35 - 45%] chance to spawn a Bone Storm around their location. \n\nEach Sacrifice bonus increases this chance by 25% and allows you to spawn 1 more Bone Storm. Each active Bone Storm grants x30% Critical Strike Damage, up to x150%.\nNecromancer\nDropped By:\nAndariel"
+   },
+   "affixes": [
+    "intelligence",
+    "critChance",
+    "damageReduction",
+    "armor"
+   ],
+   "affixNames": [
+    "Intelligence",
+    "Critical Strike Chance",
+    "Damage Reduction",
+    "Armor",
+    "Physical Damage",
+    "Horadric Affix"
+   ],
+   "tempers": [
+    [
+     "life",
+     "Worldly Endurance (Defensive)"
+    ]
+   ],
+   "aspects": [],
+   "sockets": [
+    "Topaz"
+   ],
+   "socketArt": {
+    "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
+   }
+  }
+ },
+ "runes": [
+  {
+   "name": "Igni",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+   "tip": "Igni\nLegendary Rune of Ritual\nGain: 25 Offering\nStores offering every 0.3 seconds. Cast a non-Basic Skill to gain the stored offering. (Up to 500 Offering)."
+  },
+  {
+   "name": "Wat",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
+   "tip": "Wat\nRare Rune of Invocation\nRequires: 100 Offering (Overflow: Increase Duration)\nCooldown: 1 seconds\nInvoke the Necromancer's Horrid Decrepify, Slowing enemies, reducing their damage, and letting you Execute them."
+  },
+  {
+   "name": "Poc",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/ritual.png",
+   "tip": "Poc\nRare Rune of Ritual\nGain: 5 Offering\nSpend 5% of your Maximum Resource."
+  },
+  {
+   "name": "Que",
+   "art": "https://sunderarmor.com/DIABLO4/Runes/invocation.png",
+   "tip": "Que\nRare Rune of Invocation\nRequires: 300 Offering (Overflow: Increased Duration)\nCooldown: 1 seconds\nInvoke the Druid's Earthen Bulwark, granting yourself a Barrier."
+  }
+ ],
+ "talisman": {
+  "seal": {
+   "name": "Seal of the Diamond Mind",
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal.png",
+   "affix": "Damage",
+   "tip": "Seal of the Diamond Mind of the Diamond Mind\nDamage\nRadament's Desecration:\nMacabre Skill Damage\nArt of the Bone Weaver:\nBone Skill Damage\nReduces the number of Charms needed for Set bonuses by 1 (to a minimum of 2)"
+  },
+  "charms": [
+   {
+    "name": "Blood-Mad Idol",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
+    "set": "",
+    "mythic": true,
+    "affix": "Poison Resistance",
+    "tip": "Blood-Mad Idol\nPoison Resistance\nBone Skills\nYou are always Berserking but take x200% increased damage as Burning over 8 seconds. While Burning, Berserking grants an additional x [130%] increased damage."
+   },
+   {
+    "name": "Berú of Desecration",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/radament's_desecration.png",
+    "set": "Radament'S Desecration",
+    "mythic": false,
+    "affix": "Poison Resistance",
+    "tip": "Berú of Desecration\nPoison Resistance\nBone Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x70% for 6 seconds. Your base Ultimate Skill casts form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 30% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
+   },
+   {
+    "name": "Mlor of Desecration",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/radament's_desecration.png",
+    "set": "Radament'S Desecration",
+    "mythic": false,
+    "affix": "Fire Resistance",
+    "tip": "Mlor of Desecration\nFire Resistance\nBone Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x70% for 6 seconds. Your base Ultimate Skill casts form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 30% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
+   },
+   {
+    "name": "Linta of the Bone Weaver",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/art_of_the_bone_weaver.png",
+    "set": "Art of the Bone Weaver",
+    "mythic": false,
+    "affix": "Lightning Resistance",
+    "tip": "Linta of the Bone Weaver\nLightning Resistance\nBone Skills\nArt of the Bone Weaver\nPhoba of the Bone Weaver\nFer of the Bone Weaver\nMlor of the Bone Weaver\nLinta of the Bone Weaver\nBerú of the Bone Weaver\nArt of the Bone Weaver\n(2) Set: After spending 100 Essence on Bone Skills you gain Quintessence for 15 seconds. Quintessence increases your Critical Strike Chance by +10% and your Critical Strike Damage by x50%.\n(3) Set: Quintessence also grants 30% Damage Reduction.\n(5) Set: Whenever you gain Quintessence you spray out 12 piercing bone shards in all directions, dealing [X] damage each, generating 3 Essence per enemy hit, and causing enemies hit to take x200% increased damage from your Bone Skills."
+   },
+   {
+    "name": "Linta of Desecration",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/radament's_desecration.png",
+    "set": "Radament'S Desecration",
+    "mythic": false,
+    "affix": "Lightning Resistance",
+    "tip": "Linta of Desecration\nLightning Resistance\nBone Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x70% for 6 seconds. Your base Ultimate Skill casts form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 30% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
+   },
+   {
+    "name": "Hellfire Torch",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
+    "set": "",
+    "mythic": true,
+    "affix": "20% All Stats",
+    "tip": "Hellfire Torch\n20% All Stats\n20% Resistance to All Elements\n4 to All Skills\nCan equip 1 more Unique Charm\n+1 Set count to Radament's Desecration"
+   }
+  ]
+ },
+ "skills": {
+  "bar": [
+   {
+    "name": "Skeleton Mage",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/skeleton_mage.png",
+    "tip": "Skeleton Mage\nRank 6\nCore\nSummon\nMinion\nEssence Cost: 30\nLucky Hit: 20%\nRaise a skeletal mage, up to a maximum of 3 mages. Skeletal mages deal [124%] damage with each attack.\nModifiers\nYou gain an additional +5% Critical Strike Chance against enemies damaged by Skeleton Mages.\nSkeleton Mages have a 5% chance to grant 1 stack of Ferocity, Resolve, or Overpower whenever they attack based on whether your Skeleton Mage type is Shadow, Cold, or Bone respectively.\nSkeleton Mage is also a Corpse Skill and requires a Corpse to be raised.\nEach active skeletal mage increases your Essence Regeneration by x [78%].\nShadow Damage"
+   },
+   {
+    "name": "Bone Storm",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/bone_storm.png",
+    "tip": "Bone Storm\nRank 1\nUltimate\nBone\nCooldown: 60 seconds\nLucky Hit: 40%\nA swirling storm of bones appears around you and your Golem, dealing [400%] to surrounding enemies over 10 seconds.\nModifiers\nBone Storm consumes up to 4 corpses to increase its duration by 2 seconds per corpse.\nCasting Bone Storm grants a Barrier for 50% of your Maximum Life for 10 seconds.\nBone Storm increases your Critical Strike Chance and Cast Speed by + [15%].\nPhysical Damage"
+   },
+   {
+    "name": "Blood Mist",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/blood_mist.png",
+    "tip": "Blood Mist\nRank 1\nMacabre\nBlood\nCooldown: 24 seconds\nLucky Hit: 9%\nDisperse into a bloody mist, becoming Immune for 3 seconds. You deal [420%] damage to enemies and Heal for [6%] of your Maximum Life over the duration.\nModifiers\nBlood Mist grants +5% Critical Strike Chance for 5 seconds after it ends.\nBlood Mist grants 1 stack of Overpower every second.\nBlood Mist Fortifies you for 30% of your Maximum Life over its duration and forms a Blood Orb every second.\nPhysical Damage"
+   },
+   {
+    "name": "Corpse Tendrils",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/corpse_tendrils.png",
+    "tip": "Corpse Tendrils\nRank 1\nCorpse\nProfane\nCooldown: 11 seconds\nLucky Hit: 30%\nBurst veins out of a Corpse, Slowing enemies by 50% for 1.5 seconds before Pulling them in and dealing [20%] damage.\nModifiers\nYou gain an additional +5% increased Critical Strike Chance for 6 seconds against enemies damaged by Corpse Tendrils.\nCorpse Tendrils gains an additional +40% Lucky Hit Chance.\nCorpse Tendrils is no longer cast on a Corpse and is cast on you instead.\nCorpse Tendrils Fortifies you for 5% of your Maximum Life for each enemy it damages.\nPhysical Damage"
+   },
+   {
+    "name": "Bone Prison",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/bone_prison_life_imprisonment.png",
+    "tip": "Bone Prison\nRank 15\nMacabre\nBone\nCooldown: 15 seconds\nUnearth a prison of bone with X Life that surrounds the target area for [8.4] seconds.\nModifiers\nCasting Bone Prison generates 50 Essence. Trapping a Boss generates an additional 25 Essence.\nBone Prison grants 1 stack of Resolve for each enemy trapped.\nBone Prison becomes a Blood Skill, casting the prison around you.\nWhile standing within it your Essence Generation and Cast Speed are increased by [51%] , but it drains 5% of your Maximum Life every second."
+   },
+   {
+    "name": "Bone Spirit",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/bone_spirit.png",
+    "tip": "Bone Spirit\nRank 15\nMacabre\nBone\nCharges: 2\nCharge Cooldown: 12 seconds\nLucky Hit: 33%\nConjure a spirit of bone that seeks enemies and explodes, dealing [383%] damage.\nModifiers\nBone Spirit becomes a Core Skill, costs 30 Essence, and no longer has a Cooldown.\nBone Spirit will consume all of your remaining Essence on cast, dealing x3% increased damage for each point of Essence consumed.\nEvery second, your next Bone Spirit deals x10% increased damage, up to x30%.\nBone Spirit becomes a Darkness Skill that deals\nShadow damage.\nBone Spirit leaves behind a pool of Desecrated Ground when it explodes, dealing [638%] Corrupting damage.\nPhysical Damage"
+   }
+  ],
+  "prime": [],
+  "soulShard": [],
+  "tree": {
+   "849,1036": 1,
+   "960,979": 1,
+   "1090,1074": 1,
+   "987,1165": 1,
+   "478,1152": 7,
+   "533,1245": 1,
+   "439,1399": 1,
+   "346,1257": 1,
+   "1219,1666": 1,
+   "1330,1609": 1,
+   "1461,1702": 1,
+   "1357,1795": 1,
+   "866,1886": 15,
+   "969,1778": 1,
+   "1070,1944": 1,
+   "1007,1998": 1,
+   "460,1886": 1,
+   "364,1994": 1,
+   "255,1832": 1,
+   "356,1776": 1,
+   "606,1680": 10,
+   "468,1737": 1,
+   "402,1702": 1,
+   "552,1552": 1,
+   "1072,2423": 5,
+   "1173,2313": 1,
+   "1311,2425": 1,
+   "1210,2538": 1,
+   "738,2422": 1,
+   "635,2311": 1,
+   "530,2479": 1,
+   "642,2533": 1,
+   "1069,3240": 15,
+   "1201,3352": 1,
+   "1127,3446": 1,
+   "939,3332": 1
+  }
+ },
+ "paragon": [
+  {
+   "name": "Starting Board",
+   "glyph": "Territorial",
+   "x": 0,
+   "y": 0,
+   "rotate": 0,
+   "on": [
+    "2,11",
+    "2,12",
+    "3,12",
+    "4,10",
+    "4,12",
+    "5,10",
+    "5,12",
+    "6,9",
+    "6,10",
+    "6,12",
+    "6,13",
+    "6,14",
+    "6,15",
+    "7,10",
+    "7,11",
+    "7,12",
+    "7,13",
+    "7,14",
+    "8,10",
+    "8,13",
+    "9,9",
+    "9,10",
+    "9,13",
+    "10,9",
+    "10,13",
+    "11,9",
+    "11,13",
+    "12,9",
+    "12,10",
+    "12,12",
+    "12,13",
+    "12,14",
+    "13,13",
+    "14,11",
+    "14,12",
+    "14,13"
+   ]
+  },
+  {
+   "name": "Bone Graft",
+   "glyph": "Essence",
+   "x": 0,
+   "y": -1,
+   "rotate": 0,
+   "on": [
+    "4,18",
+    "5,15",
+    "5,17",
+    "5,18",
+    "6,14",
+    "6,15",
+    "6,16",
+    "6,17",
+    "7,8",
+    "7,9",
+    "7,10",
+    "7,11",
+    "7,13",
+    "7,14",
+    "7,17",
+    "8,7",
+    "8,8",
+    "8,9",
+    "8,11",
+    "8,13",
+    "9,11",
+    "9,12",
+    "9,13",
+    "10,11",
+    "11,2",
+    "11,11",
+    "11,12",
+    "12,2",
+    "12,3",
+    "12,4",
+    "12,5",
+    "12,9",
+    "12,10",
+    "12,11",
+    "13,5",
+    "13,6",
+    "13,7",
+    "13,8",
+    "13,9",
+    "13,15",
+    "14,5",
+    "14,6",
+    "14,8",
+    "14,12",
+    "14,13",
+    "14,14",
+    "14,15",
+    "15,2",
+    "15,3",
+    "15,4",
+    "15,5",
+    "15,8",
+    "15,11",
+    "15,12",
+    "16,1",
+    "16,2",
+    "16,3",
+    "16,5",
+    "16,6",
+    "16,8",
+    "16,11",
+    "17,3",
+    "17,4",
+    "17,6",
+    "17,7",
+    "17,8",
+    "17,9",
+    "17,10",
+    "17,11",
+    "18,5",
+    "18,8",
+    "18,9",
+    "18,11",
+    "19,5",
+    "19,6",
+    "19,7",
+    "19,8",
+    "19,11",
+    "20,5",
+    "20,6",
+    "20,11"
+   ]
+  },
+  {
+   "name": "Flesh-eater",
+   "glyph": "Gravekeeper",
+   "x": -1,
+   "y": -1,
+   "rotate": 0,
+   "on": [
+    "7,5",
+    "7,6",
+    "7,7",
+    "7,8",
+    "8,5",
+    "8,6",
+    "8,8",
+    "8,11",
+    "8,12",
+    "8,13",
+    "9,5",
+    "9,8",
+    "9,11",
+    "9,12",
+    "10,8",
+    "10,10",
+    "10,11",
+    "10,12",
+    "10,13",
+    "10,14",
+    "10,15",
+    "10,16",
+    "10,17",
+    "10,18",
+    "10,19",
+    "10,20",
+    "11,2",
+    "11,7",
+    "11,8",
+    "11,12",
+    "11,13",
+    "11,20",
+    "12,2",
+    "12,3",
+    "12,4",
+    "12,5",
+    "12,8",
+    "12,11",
+    "12,13",
+    "13,5",
+    "13,8",
+    "13,11",
+    "13,12",
+    "13,13",
+    "14,5",
+    "14,8",
+    "14,11",
+    "14,12",
+    "14,13",
+    "15,5",
+    "15,6",
+    "15,7",
+    "15,8",
+    "15,9",
+    "15,10",
+    "15,11",
+    "16,11",
+    "17,11",
+    "17,12",
+    "17,13",
+    "17,14",
+    "17,15",
+    "17,16",
+    "18,11",
+    "18,16",
+    "19,11",
+    "19,16",
+    "20,11"
+   ]
+  },
+  {
+   "name": "Scent of Death",
+   "glyph": "Eliminator",
+   "x": -1,
+   "y": 0,
+   "rotate": 0,
+   "on": [
+    "2,11",
+    "3,11",
+    "4,10",
+    "4,11",
+    "5,10",
+    "6,9",
+    "6,10",
+    "6,12",
+    "7,8",
+    "7,9",
+    "7,11",
+    "7,12",
+    "7,14",
+    "8,8",
+    "8,11",
+    "8,13",
+    "8,14",
+    "9,6",
+    "9,7",
+    "9,8",
+    "9,9",
+    "9,10",
+    "9,11",
+    "9,12",
+    "9,13",
+    "9,14",
+    "9,15",
+    "9,16",
+    "10,8",
+    "10,11",
+    "10,12",
+    "10,14",
+    "11,10",
+    "11,11",
+    "11,14",
+    "12,10",
+    "13,5",
+    "13,10",
+    "13,17",
+    "14,4",
+    "14,5",
+    "14,6",
+    "14,7",
+    "14,8",
+    "14,9",
+    "14,10",
+    "14,11",
+    "14,12",
+    "14,13",
+    "14,14",
+    "14,15",
+    "14,16",
+    "14,17",
+    "15,3",
+    "15,4",
+    "15,5",
+    "15,9",
+    "15,11",
+    "15,13",
+    "15,17",
+    "15,18",
+    "16,7",
+    "16,9",
+    "16,11",
+    "16,13",
+    "17,6",
+    "17,7",
+    "17,8",
+    "17,9",
+    "17,13",
+    "17,14",
+    "17,15",
+    "18,7",
+    "18,8"
+   ]
+  },
+  {
+   "name": "Frailty",
+   "glyph": "Imbiber",
+   "x": -2,
+   "y": -1,
+   "rotate": 90,
+   "on": [
+    "2,8",
+    "2,9",
+    "2,10",
+    "2,11",
+    "3,8",
+    "4,8",
+    "5,8",
+    "5,12",
+    "5,13",
+    "6,7",
+    "6,8",
+    "6,9",
+    "6,10",
+    "6,11",
+    "6,12",
+    "6,13",
+    "6,14",
+    "7,7",
+    "7,8",
+    "7,9",
+    "7,11",
+    "7,14",
+    "7,15",
+    "7,16",
+    "8,7",
+    "8,8",
+    "8,9",
+    "8,13",
+    "8,14",
+    "8,15",
+    "9,6",
+    "9,7",
+    "9,13",
+    "10,5",
+    "10,6",
+    "10,11",
+    "10,13",
+    "11,5",
+    "11,6",
+    "11,11",
+    "11,12",
+    "11,13",
+    "12,5",
+    "12,6",
+    "12,11",
+    "13,11",
+    "14,11",
+    "15,7",
+    "15,11",
+    "15,15",
+    "16,7",
+    "16,8",
+    "16,9",
+    "16,10",
+    "16,11",
+    "16,12",
+    "16,13",
+    "16,14",
+    "16,15",
+    "17,7",
+    "17,15"
+   ]
+  }
+ ]
+}

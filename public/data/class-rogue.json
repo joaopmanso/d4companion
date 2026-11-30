@@ -15955,7 +15955,9 @@
   "Grenadier": "Rare Glyph\nVersatility (Lvl 150)\nBonus:\nGrants + [477%] bonus to all Magic nodes within range.\nAdditional Bonus:\nNon-Basic and Non-Core Skills deal x25% increased damage.\nRequirements (within radius):\n50 / 40 Dexterity\nLegendary Bonus:\nIncrease damage by x [15.4%].",
   "Fluidity": "Rare Glyph\nVersatility (Lvl 150)\nBonus:\nGrants + [477%] bonus to all Magic nodes within range.\nAdditional Bonus:\nNon-Basic and Non-Core Skills deal x25% increased damage.\nRequirements (within radius):\n50 / 40 Dexterity\nLegendary Bonus:\nIncrease damage by x [15.4%].",
   "Snare": "Rare Glyph\nTracker (Lvl 150)\nBonus:\nFor every 5 Intelligence purchased within range, you deal + [24.1%] increased damage to Poisoned targets.\nAdditional Bonus:\nPoisoning damage effects last x40% longer.\nRequirements (within radius):\n74 / 25 Intelligence\nLegendary Bonus:\nIncrease damage by x [15.4%].",
-  "Eclipse": "Rare Glyph\nTracker (Lvl 150)\nBonus:\nFor every 5 Intelligence purchased within range, you deal + [24.1%] increased damage to Poisoned targets.\nAdditional Bonus:\nPoisoning damage effects last x40% longer.\nRequirements (within radius):\n74 / 25 Intelligence\nLegendary Bonus:\nIncrease damage by x [15.4%]."
+  "Eclipse": "Rare Glyph\nTracker (Lvl 150)\nBonus:\nFor every 5 Intelligence purchased within range, you deal + [24.1%] increased damage to Poisoned targets.\nAdditional Bonus:\nPoisoning damage effects last x40% longer.\nRequirements (within radius):\n74 / 25 Intelligence\nLegendary Bonus:\nIncrease damage by x [15.4%].",
+  "Nightstalker": "Rare Glyph\nTracker (Lvl 150)\nBonus:\nFor every 5 Intelligence purchased within range, you deal + [24.1%] increased damage to Poisoned targets.\nAdditional Bonus:\nPoisoning damage effects last x40% longer.\nRequirements (within radius):\n74 / 25 Intelligence\nLegendary Bonus:\nIncrease damage by x [15.4%].",
+  "Explosive": "Rare Glyph\nVersatility (Lvl 150)\nBonus:\nGrants + [477%] bonus to all Magic nodes within range.\nAdditional Bonus:\nNon-Basic and Non-Core Skills deal x25% increased damage.\nRequirements (within radius):\n50 / 40 Dexterity\nLegendary Bonus:\nIncrease damage by x [15.4%]."
  },
  "tips": {
   "Cowl of the Nameless": "Cowl of the Nameless\nMythic Unique Helm\nDexterity\nRanks to Imbuements Skills\nMaximum Life\nCooldown Reduction\nMaximum Life\nLucky Hit: Imbued Skills have up to a 40% chance to trigger a large explosion, dealing 75% of the damage dealt and applying the Imbuement effect to each enemy it hits with x [195%] Potency.\nRogue\nDropped By:\nButcher",
@@ -16102,7 +16104,17 @@
   "The Umbracrux": "The Umbracrux\nUnique 1h Dagger\nWeapon Damage\nDexterity\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nCritical Strike Chance\nYour Subterfuge Skills create an attackable Shade Totem for [6 - 8] seconds. Any base damage it takes is replicated onto surrounding enemies at 50% effectiveness.\n\nThis effect is treated as a Trap Skill. You may only have 1 Shade Totem active at a time.\nRogue\nDropped By:\nLord Zir",
   "The Maestro": "The Maestro\nUnique 1h Dagger\nWeapon Damage\nRanks to Twisting Blades\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nTwisting Blades impales an extra set of blades into its target, dealing x [45 - 60%] increased damage and creating additional blades that return to you.\nRogue\nDropped By:\nGrigoire",
   "Twisting Blades": "Twisting Blades\nRank 15\nCore\nImbueable\nCutthroat\nEnergy Cost: 30\nLucky Hit: 33%\nImpale an enemy with your blades, dealing [107%] damage. After 1.5 seconds the blades return to you, piercing enemies for [250%] damage.\nModifiers\nTwisting Blades' initial impale Executes enemies. Twisting Blades' return damage is also increased by x20%.\nTwisting Blades deals x20% increased damage to Crowd Controlled or Weakened enemies.\nTwisting Blades now cleaves and spirals outward around you for a short time after they return, dealing [99%] damage per hit.\nPhysical Damage\nRequires Dual Wielded weapons",
-  "Banished Lord's Talisman": "Banished Lord's Talisman\nCutthroat Skills\nAfter you spend 275 of your Primary Resource, gain 4 stacks of Overpower. Consuming Overpower increases your Critical Strike damage by x [87.1%] for 8 seconds."
+  "Banished Lord's Talisman": "Banished Lord's Talisman\nCutthroat Skills\nAfter you spend 275 of your Primary Resource, gain 4 stacks of Overpower. Consuming Overpower increases your Critical Strike damage by x [87.1%] for 8 seconds.",
+  "Toxic Alchemist's Aspect": "Toxic Alchemist's Aspect\nRogue\nLucky Hit: Shadow damage has up to a 75% chance to create a toxic explosion that applies [X] Poisoning damage over 5 seconds to the target and surrounding enemies. You deal x [40 - 60%] increased Non-Physical damage to enemies affected by this Poison.\nDexterity\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+  "Conceited Aspect": "Conceited Aspect\nEvery Class\nDeal x [40 - 60%] increased damage while you have a Barrier active.\nDexterity\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+  "Heir of Perdition": "Heir of Perdition\nMythic Unique Helm\n151 Primary Core Stat\n25% Movement Speed\nMaximum Resolve Stacks\nSuccumb to hatred and earn Mother's Favor. Slaughtering enemies briefly steals +15% Critical Strike Chance from surrounding allies with Mother's Favor. Mother's Favor always grants you x15% increased damage.",
+  "Aspect of Glynn's Anvil": "Aspect of Glynn's Anvil\nRogue\nYour maximum Resolve is increased by 2 and you gain [3 - 4%] Damage Reduction per Resolve up to x40%.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Resolve Stacks\nHelm, Chest, Pants, Shield, Amulet (+50%)",
+  "Aspect of Piercing Cold": "Aspect of Piercing Cold\nCodex • Rogue\nYou apply x [30 - 50%] more Chill and deal x20% increased damage to Chilled enemies.\nDexterity\nMaximum Life\nArmor\nMovement Speed\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
+  "Ring of Starless Skies": "Ring of Starless Skies\nMythic Unique Ring\n151 Primary Core Stat\n18.75% Attack Speed\nCritical Strike Damage\nSpending your Primary Resource reduces the Resource cost of your Skills and increases your damage by x10% for 3 seconds, up to x50%.",
+  "Misericorde": "Misericorde\nUnique 1h Sword\nAll Damage Multiplier\nCooldown Reduction\nCritical Strike Damage Multiplier\nDexterity\nCritical Strike Chance\nLucky Hit: Dealing damage to an enemy affected by a Trap Skill has up to a 40% chance to:\n- Reduce the active Cooldowns of your Trap Skills by 30%\n- Increase your Trap Skill damage by x [9 - 12%] for 10 seconds, up to x [45 - 60%].\nRogue\nDropped By:\nBartuc",
+  "Trapper's Aspect": "Trapper's Aspect\nCodex • Rogue\nTrap Skills deal x [40 - 60%] increased damage to Vulnerable enemies.\nCooldown Reduction\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nTraps Arm Faster\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+  "Aspect of Alchemical Advantage": "Aspect of Alchemical Advantage\nRogue\nDealing Non-Physical damage increases your Attack Speed and Lucky Hit Chance by + [4 - 6%] for 8 seconds, up to + [40 - 60%].\nCooldown Reduction\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCooldown Reduction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+  "El'druin, Sword of Justice": "El'druin, Sword of Justice\nMythic Unique 1h Sword\nIndestructible\n179 Weapon Damage\n37.5% All Damage Multiplier\nCritical Strike Chance\nAttacks will smite enemies with less than [22 - 35%] Health."
  },
  "catalog": {
   "items": {
@@ -16188,7 +16200,7 @@
     "rarity": "mythic",
     "kind": "mythic",
     "slot": "Helm",
-    "tip": "Harlequin Crest\nMythic Unique Helm\n151 Primary Core Stat\n2500 Maximum Life\nMaximum Resolve Stacks\nGain +6 Ranks to all Skills."
+    "tip": "Harlequin Crest\nMythic Unique Helm\n182 Primary Core Stat\n2500 Maximum Life\nMaximum Life\nResistance to All Elements\nMaximum Life\nGain +6 Ranks to all Skills."
    },
    "Tyrael's Might": {
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/tyrael's_might.png",
@@ -16411,8 +16423,8 @@
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
     "rarity": "legendary",
     "kind": "aspect",
-    "slot": "Ranged Weapon",
-    "tip": "Trickster's Aspect\nCodex • Rogue\nTrap and Grenade Skills deal x [40 - 60%] increased damage.\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nDexterity\nMaximum Life\nCritical Strike Chance\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "slot": "Ring 2",
+    "tip": "Trickster's Aspect\nCodex • Rogue\nTrap and Grenade Skills deal x [40 - 60%] increased damage.\nAll Damage Multiplier\nCritical Strike Chance\nVulnerable Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Damage\nAspect of Mending Obscurity\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "Crushing Aspect": {
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
@@ -16707,6 +16719,27 @@
     "kind": "mythic",
     "slot": "Gloves",
     "tip": "Fists of Fate\nImbuement Skills\nYour attacks randomly deal 1% to [250 - 300%] of their normal damage."
+   },
+   "Toxic Alchemist's Aspect": {
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "rarity": "legendary",
+    "kind": "aspect",
+    "slot": "Ring 1",
+    "tip": "Toxic Alchemist's Aspect\nRogue\nLucky Hit: Shadow damage has up to a 75% chance to create a toxic explosion that applies [X] Poisoning damage over 5 seconds to the target and surrounding enemies. You deal x [40 - 60%] increased Non-Physical damage to enemies affected by this Poison.\nDexterity\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "Conceited Aspect": {
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "rarity": "legendary",
+    "kind": "aspect",
+    "slot": "Ring 2",
+    "tip": "Conceited Aspect\nEvery Class\nDeal x [40 - 60%] increased damage while you have a Barrier active.\nDexterity\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "Misericorde": {
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/misericorde.png",
+    "rarity": "unique",
+    "kind": "unique",
+    "slot": "Dual-Wield Weapon 1",
+    "tip": "Misericorde\nUnique 1h Sword\nAll Damage Multiplier\nCooldown Reduction\nCritical Strike Damage Multiplier\nDexterity\nCritical Strike Chance\nLucky Hit: Dealing damage to an enemy affected by a Trap Skill has up to a 40% chance to:\n- Reduce the active Cooldowns of your Trap Skills by 30%\n- Increase your Trap Skill damage by x [9 - 12%] for 10 seconds, up to x [45 - 60%].\nRogue\nDropped By:\nBartuc"
    }
   },
   "charms": {
@@ -16799,7 +16832,7 @@
     "set": "Applied Alchemy",
     "mythic": false,
     "unique": false,
-    "tip": "Berú of Applied Alchemy\nApplied Alchemy\nPhoba of Applied Alchemy\nFer of Applied Alchemy\nMlor of Applied Alchemy\nLinta of Applied Alchemy\nBerú of Applied Alchemy\nApplied Alchemy\n(2) Set: Your Grenade and Trap Skills deal x60% increased damage. Casting a Grenade or Trap Skill reduces the active Cooldown of your Grenade and Trap Skills by 1 second.\n(3) Set: Gain 5% Damage Reduction for every Grenade or Trap Skill Casted within the last 12 seconds, up to 5%.\n(5) Set: Casting a Grenade or Trap Skill triggers a cluster of exploding Stun Grenades that deal [X] total Physical damage and Stun enemies for 1 second. Enemies hit by Stun Grenades take x250% increased damage from your Grenade and Trap Skills for 6 seconds."
+    "tip": "Berú of Applied Alchemy\nTrap Skills\nApplied Alchemy\nPhoba of Applied Alchemy\nFer of Applied Alchemy\nMlor of Applied Alchemy\nLinta of Applied Alchemy\nBerú of Applied Alchemy\nApplied Alchemy\n(2) Set: Your Grenade and Trap Skills deal x60% increased damage. Casting a Grenade or Trap Skill reduces the active Cooldown of your Grenade and Trap Skills by 1 second.\n(3) Set: Gain 5% Damage Reduction for every Grenade or Trap Skill Casted within the last 12 seconds, up to 5%.\n(5) Set: Casting a Grenade or Trap Skill triggers a cluster of exploding Stun Grenades that deal [X] total Physical damage and Stun enemies for 1 second. Enemies hit by Stun Grenades take x250% increased damage from your Grenade and Trap Skills for 6 seconds."
    },
    "Fer of Applied Alchemy": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/applied_alchemy.png",

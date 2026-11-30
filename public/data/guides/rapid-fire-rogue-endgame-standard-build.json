@@ -5,32 +5,32 @@
  "build": "Rapid Fire - Rogue",
  "variant": "Standard Build",
  "url": "https://d4builds.gg/builds/rapid-fire-rogue-endgame/?var=0",
- "updated": "July 10, 2026",
+ "updated": "November 29, 2026",
  "author": "",
- "checked": "2026-10-30",
- "tier": "",
- "short": "Rapid Fire - Rogue",
+ "checked": "2026-11-30",
+ "tier": "A",
+ "short": "Rapid Fire",
  "slots": {
   "helm": {
    "name": "Helm",
    "item": {
-    "name": "Harlequin Crest",
-    "kind": "mythic",
-    "rarity": "mythic",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/harlequin_crest.png",
-    "tip": "Harlequin Crest\nMythic Unique Helm\n151 Primary Core Stat\n2500 Maximum Life\nMaximum Resolve Stacks\nGain +6 Ranks to all Skills."
+    "name": "Crown of Lucion",
+    "kind": "unique",
+    "rarity": "unique",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/crown_of_lucion.png",
+    "tip": "Crown of Lucion\nMythic Unique Helm\nPrimary Core Stat\nShadow Imbuement\nResource Generation\nCooldown Reduction\nMaximum Life\nEach time you use a Skill with a Primary Resource Cost, gain x [9.75%] increased damage and Resource Cost is increased by +30% for 6 seconds, stacking up to 6 times.\nDropped By:\nAll Bosses, \nAstaroth"
    },
    "affixes": [
     "dexterity",
     "life",
-    "resAll",
-    "armor"
+    "ranks:imbuement-skills"
    ],
    "affixNames": [
-    "242 Primary Core Stat",
-    "3500 Maximum Life",
-    "Resistance To All Elements",
-    "Armor"
+    "Primary Core Stat",
+    "Resource Cost Reduction",
+    "Maximum Life",
+    "Imbuement Skills",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -51,11 +51,11 @@
   "chest": {
    "name": "Chest Armor",
    "item": {
-    "name": "Aspect of Heavenly Strength",
+    "name": "Aspect of Debilitating Toxins",
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
-    "tip": "Aspect of Heavenly Strength\nRogue\nWhile wielding a Two Handed Weapon, gain [20 - 30%] Damage Reduction.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Life\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+    "tip": "Aspect of Debilitating Toxins\nCodex • Rogue\nYou gain [20 - 30%] Damage Reduction, and Poisoned enemies deal 15% less damage to you.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Life\nSpellbound Steel\n: Poison Damage\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
@@ -67,7 +67,8 @@
     "Dexterity",
     "Maximum Life",
     "Armor",
-    "Resistance To All Elements"
+    "Resistance To All Elements",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -88,22 +89,24 @@
   "gloves": {
    "name": "Gloves",
    "item": {
-    "name": "Aspect of Frozen Memories",
-    "kind": "legendary",
-    "rarity": "legendary",
-    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Frozen Memories\nRogue\nCold damage deals x [30 - 45%] increased damage to Chilled enemies, this bonus is tripled against Frozen enemies.\nCritical Strike Damage Multiplier\nAll Damage Multiplier\nDexterity\nMaximum Life\nCritical Strike Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "name": "Fists of Fate",
+    "kind": "unique",
+    "rarity": "unique",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/fists_of_fate.png",
+    "tip": "Fists of Fate\nImbuement Skills\nYour attacks randomly deal 1% to [250 - 300%] of their normal damage."
    },
    "affixes": [
+    "dexterity",
+    "luckyHit",
     "critDamage",
-    "vulnDamage",
-    "dexterity"
+    "vulnDamage"
    ],
    "affixNames": [
+    "Primary Core Stat",
+    "Lucky Hit Chance",
     "Critical Strike Damage Multiplier",
-    "All Damage Multiplier",
     "Vulnerable Damage Multiplier",
-    "Dexterity"
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -122,19 +125,20 @@
     "kind": "unique",
     "rarity": "unique",
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/shrouded_gift.png",
-    "tip": "Shrouded Gift\nUnique Pants\nDexterity\nMovement Speed\nMaximum Life\nResistance to All Elements\nMaximum Life\nWhenever you gain Stealth, you also gain Concealment. Gain [25 - 30%] Damage Reduction while Stealthed and for 8 seconds after breaking it.\nRogue\nDropped By:\nHarbinger of Hatred"
+    "tip": "Shrouded Gift\nMythic Unique Pants\nDexterity\nMovement Speed\nMaximum Life\nResistance to All Elements\nMaximum Life\nWhenever you gain Stealth, you also gain Concealment. Gain [39%] Damage Reduction while Stealthed and for 8 seconds after breaking it.\nRogue\nDropped By:\nHarbinger of Hatred"
    },
    "affixes": [
     "dexterity",
     "movementSpeed",
     "life",
-    "resAll"
+    "armor"
    ],
    "affixNames": [
     "Dexterity",
     "Movement Speed",
     "Maximum Life",
-    "Resistance To All Elements"
+    "Armor",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -154,23 +158,23 @@
   "boots": {
    "name": "Boots",
    "item": {
-    "name": "Aspect of Mending Obscurity",
-    "kind": "legendary",
-    "rarity": "legendary",
-    "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
-    "tip": "Aspect of Mending Obscurity\nCodex • Rogue\nWhen entering Stealth and every second while Stealthed, you Heal for [10.5 - 15%] of your Maximum Life. Breaking Stealth Fortifies you for [7 - 10%] of your Maximum Life.\nDexterity\nMaximum Life\nArmor\nResistance to All Elements\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
+    "name": "Assassin's Stride",
+    "kind": "unique",
+    "rarity": "unique",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/assassin's_stride.png",
+    "tip": "Assassin's Stride\nMythic Unique Boots\nDexterity\nRanks to Shadow Imbue\nMovement Speed\nMaximum Life\nMovement Speed\nShadow Imbuement gains x [78%] increased potency and Mobility Skills are always Shadow Imbued.\n\nLucky Hit: Damaging an Elite or Boss with a Mobility Skill has up to a [78%] chance to instantly trigger a free Shadow Imbuement\nexplosion.\nRogue\nDropped By:\nAndariel"
    },
    "affixes": [
     "dexterity",
-    "life",
-    "armor",
+    "ranks:shadow-imbue",
     "resAll"
    ],
    "affixNames": [
     "Dexterity",
-    "Maximum Life",
-    "Armor",
-    "Resistance To All Elements"
+    "Ranks To Shadow Imbue",
+    "Attacks Reduce Evade's Cooldown",
+    "Resistance To All Elements",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -185,22 +189,24 @@
   "ranged-weapon": {
    "name": "Ranged Weapon",
    "item": {
-    "name": "Skyhunter",
-    "kind": "unique",
-    "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/skyhunter.png",
-    "tip": "Skyhunter\nUnique Bow\nWeapon Damage\nRanks to Rapid Fire\nAll Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Chance\nEvery consecutive Cast of Rapid Fire increases the amount of arrows it fires by 2, up to 6. Rapid Fire deals x [80 - 100%] increased damage.\nRogue\nDropped By:\nLord Zir"
+    "name": "Crushing Aspect",
+    "kind": "aspect",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Crushing Aspect\nCodex • Rogue\nWhile Fortified, you deal x [45 - 65%] increased damage.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nImbuement Potency\n+1 Set count to \nSpellbound Steel\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
-    "weaponDamage",
-    "ranks:rapid-fire",
+    "dexterity",
+    "life",
     "critDamage"
    ],
    "affixNames": [
-    "Weapon Damage",
-    "Ranks To Rapid Fire",
+    "Weapon Type",
+    "Dexterity",
+    "Maximum Life",
     "All Damage Multiplier",
-    "Critical Strike Damage Multiplier"
+    "Critical Strike Damage Multiplier",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -220,11 +226,11 @@
   "amulet": {
    "name": "Amulet",
    "item": {
-    "name": "Ferocious Aspect",
-    "kind": "aspect",
+    "name": "Aspect of Malice",
+    "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Splinter of the Mother\nSoul Splinter\nJewelry:4375 Physical Resistance\nYou are Unhindered. Touching enemies makes them Vulnerable for 10 seconds. After touching 250 enemies, you are Stunned for 4 seconds."
+    "tip": "Aspect of Malice\nCodex • Rogue\nYou deal x [40 - 55%] increased damage to Vulnerable enemies, and x [15 - 20%] increased damage to Knocked Down enemies.\nAll Skills\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDamage Over Time Multiplier\nImbuement Potency\nEarthstriker's Aspect\n+1 Set count to \nLegacy of the Sightless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critDamage",
@@ -235,7 +241,8 @@
     "Critical Strike Damage Multiplier",
     "All Damage Multiplier",
     "Vulnerable Damage Multiplier",
-    "Dexterity"
+    "Dexterity",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -256,22 +263,24 @@
   "ring1": {
    "name": "Ring 1",
    "item": {
-    "name": "Signet of Pelghain",
-    "kind": "unique",
-    "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/signet_of_pelghain.png",
-    "tip": "Splinter of Pain\nSoul Splinter\nJewelry:4375 Poison Resistance\nYou gain 25% Damage Reduction, but you lose 30% Movement Speed."
+    "name": "Toxic Alchemist's Aspect",
+    "kind": "aspect",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Toxic Alchemist's Aspect\nRogue\nLucky Hit: Shadow damage has up to a 75% chance to create a toxic explosion that applies [X] Poisoning damage over 5 seconds to the target and surrounding enemies. You deal x [40 - 60%] increased Non-Physical damage to enemies affected by this Poison.\nDexterity\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
+    "critChance",
     "critDamage",
     "vulnDamage"
    ],
    "affixNames": [
-    "Primary Core Stat",
-    "All Damage Multiplier",
+    "Dexterity",
+    "Critical Strike Chance",
     "Critical Strike Damage Multiplier",
-    "Vulnerable Damage Multiplier"
+    "Vulnerable Damage Multiplier",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -290,23 +299,24 @@
   "ring2": {
    "name": "Ring 2",
    "item": {
-    "name": "Scoundrel's Kiss",
-    "kind": "unique",
-    "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/scoundrel's_kiss.png",
-    "tip": "Splinter of Sin\nSoul Splinter\nJewelry:4375 Lightning Resistance\nYou gain +50% Maximum Health, but your Maximum Primary Resource is reduced by 30%."
+    "name": "Conceited Aspect",
+    "kind": "aspect",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Conceited Aspect\nEvery Class\nDeal x [40 - 60%] increased damage while you have a Barrier active.\nDexterity\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "dexterity",
-    "attackSpeed",
+    "critChance",
     "critDamage",
     "vulnDamage"
    ],
    "affixNames": [
     "Dexterity",
-    "Attack Speed",
+    "Critical Strike Chance",
     "Critical Strike Damage Multiplier",
-    "Vulnerable Damage Multiplier"
+    "Vulnerable Damage Multiplier",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -325,22 +335,23 @@
   "dual-wield-weapon-1": {
    "name": "Dual-Wield Weapon 1",
    "item": {
-    "name": "Azurewrath",
+    "name": "Etna's Lost Dagger",
     "kind": "unique",
     "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/azurewrath.png",
-    "tip": "Azurewrath\nUnique 1h Sword\nDexterity\nMaximum Life\nAll Damage Multiplier\nCritical Strike Damage Multiplier\nCritical Strike Chance\nAfter Freeze expires, enemies take [120 - 150%] of the damage you dealt to them while Frozen.\nDropped By:\nAll Bosses, \nBartuc"
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/etna's_lost_dagger.png",
+    "tip": "Etna's Lost Dagger\nMythic Unique 1h Dagger\nWeapon Damage\nRanks to Imbuements Skills\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nDeal 2 different types of Non-Physical damage increases the Potency of your Imbuement Skills by x [78%] and Non-Physical damage by x [78%] for 8 seconds.\n\nBasic Skills are now Imbueable.\nRogue\nDropped By:\nHarbinger of Hatred"
    },
    "affixes": [
     "dexterity",
-    "life",
+    "ranks:imbuements-skills",
     "critDamage"
    ],
    "affixNames": [
     "Dexterity",
-    "Maximum Life",
+    "Ranks To Imbuements Skills",
     "Critical Strike Damage Multiplier",
-    "All Damage Multiplier"
+    "All Damage Multiplier",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -363,7 +374,7 @@
     "kind": "legendary",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Imitated Imbuement\nRogue\nYour Shadow Clones and Shades also mimic the Imbuements applied to your Skills.\n\nCasting an Imbuement Skill increases your Non-physical damage by x [40 - 60%] for 9 seconds.\nDexterity\nMaximum Life\nDamage Over Time Multiplier\nAll Damage Multiplier\nImbuement Potency\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of Imitated Imbuement\nRogue\nYour Shadow Clones and Shades also mimic the Imbuements applied to your Skills.\n\nCasting an Imbuement Skill increases your Non-physical damage by x [40 - 60%] for 9 seconds.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nImbuement Potency\n+1 Set count to \nSpellbound Steel\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critDamage",
@@ -375,7 +386,8 @@
     "Critical Strike Damage Multiplier",
     "All Damage Multiplier",
     "Maximum Life",
-    "Dexterity"
+    "Dexterity",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -415,32 +427,36 @@
   }
  ],
  "talisman": {
-  "seal": null,
+  "seal": {
+   "name": "Seal of the Diamond Mind",
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal.png",
+   "affix": "",
+   "tip": "Seal of the Diamond Mind of the Diamond Mind\nReduces the number of Charms needed for Set bonuses by 1 (to a minimum of 2)"
+  },
   "charms": [
    {
-    "name": "Berú of the Sightless",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/legacy_of_the_sightless.png",
-    "set": "Legacy of the Sightless",
+    "name": "Berú of Spellbound Steel",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/spellbound_steel.png",
+    "set": "Spellbound Steel",
     "mythic": false,
     "affix": "Lucky Hit: Chance to Deal Fire Damage",
-    "tip": "Berú of the Sightless\nLucky Hit: Chance to Deal Fire Damage\nCore Skills\nLegacy of the Sightless\nPhoba of the Sightless\nFer of the Sightless\nMlor of the Sightless\nLinta of the Sightless\nBerú of the Sightless\nLegacy of the Sightless\n(2) Set: Entering Stealth reduces any of your Ultimate Skills' active Cooldowns by 6 seconds and breaking Stealth grants x60% increased damage for 6 seconds.\n(3) Set: Using an Ultimate Skill resets Concealment's Cooldown. Concealment gains all of its Side Upgrades and also grants 60% Damage Reduction while active and then 30% for 6 seconds after.\n(5) Set: Gain a permanent Shadow Clone, which can now also Cast Death Trap and Rain of Arrows. Breaking Stealth now grants an additional x250% increased damage."
+    "tip": "Berú of Spellbound Steel\nLucky Hit: Chance to Deal Fire Damage\nCore Skills\nSpellbound Steel\nPhoba of Spellbound Steel\nFer of Spellbound Steel\nMlor of Spellbound Steel\nLinta of Spellbound Steel\nBerú of Spellbound Steel\nSpellbound Steel\n(2) Set: Lucky Hit: Imbued Skills have up to a 50% chance to activate Inner Sight. While Inner Sight is active, Imbueable Skills are Shadow Imbued by default. Imbued Skills deal x60% increased damage.\n(3) Set: Automatically drink a free Healing Potion every 4 seconds. Drinking a Healing Potion increases your Maximum Life by 40% for 8 seconds.\n(5) Set: Your Imbuements gain all of their Side Upgrades, their potency is increased by x200%, and grant +50% Lucky Hit Chance while active. While Inner Sight is active, your Imbueable Skills apply all Imbuements."
    },
    {
-    "name": "Fer of the Sightless",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/legacy_of_the_sightless.png",
-    "set": "Legacy of the Sightless",
+    "name": "Fer of Spellbound Steel",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/spellbound_steel.png",
+    "set": "Spellbound Steel",
     "mythic": false,
     "affix": "Lucky Hit: Chance to Deal Holy Damage",
-    "tip": "Fer of the Sightless\nLucky Hit: Chance to Deal Holy Damage\nCore Skills\nLegacy of the Sightless\nPhoba of the Sightless\nFer of the Sightless\nMlor of the Sightless\nLinta of the Sightless\nBerú of the Sightless\nLegacy of the Sightless\n(2) Set: Entering Stealth reduces any of your Ultimate Skills' active Cooldowns by 6 seconds and breaking Stealth grants x60% increased damage for 6 seconds.\n(3) Set: Using an Ultimate Skill resets Concealment's Cooldown. Concealment gains all of its Side Upgrades and also grants 60% Damage Reduction while active and then 30% for 6 seconds after.\n(5) Set: Gain a permanent Shadow Clone, which can now also Cast Death Trap and Rain of Arrows. Breaking Stealth now grants an additional x250% increased damage."
+    "tip": "Fer of Spellbound Steel\nLucky Hit: Chance to Deal Holy Damage\nCore Skills\nSpellbound Steel\nPhoba of Spellbound Steel\nFer of Spellbound Steel\nMlor of Spellbound Steel\nLinta of Spellbound Steel\nBerú of Spellbound Steel\nSpellbound Steel\n(2) Set: Lucky Hit: Imbued Skills have up to a 50% chance to activate Inner Sight. While Inner Sight is active, Imbueable Skills are Shadow Imbued by default. Imbued Skills deal x60% increased damage.\n(3) Set: Automatically drink a free Healing Potion every 4 seconds. Drinking a Healing Potion increases your Maximum Life by 40% for 8 seconds.\n(5) Set: Your Imbuements gain all of their Side Upgrades, their potency is increased by x200%, and grant +50% Lucky Hit Chance while active. While Inner Sight is active, your Imbueable Skills apply all Imbuements."
    },
    {
-    "name": "Gladiator's Triumph",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
+    "name": "Hellfire Torch",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
     "set": "",
-    "mythic": false,
-    "unique": true,
-    "affix": "",
-    "tip": "Gladiator's Triumph\nThe first direct damage you deal to an enemy is a guaranteed Critical Strike. When a Marksman Skill first Critically Strikes, it gains x [90 - 120%] increased damage, and you gain 1 Overpower. This can stack up to 4 over your Maximum Overpower."
+    "mythic": true,
+    "affix": "20% All Stats",
+    "tip": "Hellfire Torch\n20% All Stats\n20% Resistance to All Elements\n4 to All Skills\nCan equip 1 more Unique Charm\n+1 Set count to Spellbound Steel"
    },
    {
     "name": "Linta of the Sightless",
@@ -471,24 +487,24 @@
  "skills": {
   "bar": [
    {
-    "name": "Cold Imbuement",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/cold_imbuement.png",
-    "tip": "Cold Imbuement\nRank 15\nImbuement\nCooldown: 20 seconds\nLucky Hit: 33%\nImbue your weapons with frigid energies for 6 seconds. While Imbued, your Imbueable Skills deal Cold damage, Chill enemies for [103%] per hit, and Weaken enemies for 4 seconds.\nModifiers\nCold Imbued Skills grant 4 Energy when hitting an enemy for the first time.\nWhen Cold Imbuement Chills an enemy, you have a 25% chance to gain 1 stack of Resolve.\nCold Imbued Skills cause enemies to become Vulnerable for 4 seconds. Cold Imbuement's Duration is increased by x [128%]."
+    "name": "Shadow Imbuement",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/shadow_imbuement.png",
+    "tip": "Shadow Imbuement\nRank 15\nImbuement\nCooldown: 20 seconds\nLucky Hit: 33%\nImbue your weapons with festering shadows for 6 seconds. While imbued, your Imbueable Skills deal Shadow damage and infect enemies for 6 seconds. Infected enemies explode on death, dealing [102%] damage to all surrounding enemies.\nIf the infection expires before the enemy dies, it will deal [153%] damage to only that enemy.\nModifiers\nWhen Shadow Imbuement's infection expires, Shadow Imbuement's duration is increased by 0.5 seconds, up to 5 seconds.\nCasting Shadow Imbuement grants 2 stacks of Overpower.\nPassive: Shadow Imbuement's Cooldown is reduced by 0.5 seconds each time you kill an enemy.\nAny enemies you infect with Shadow Imbuement take [102%] damage every second until the infection ceases.\nShadow Imbuement is now also a Cutthroat Skill.\nShadow Damage"
    },
    {
     "name": "Dash",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dash.png",
-    "tip": "Dash\nRank 1\nAgility\nImbueable\nCutthroat\nMobility\nCharges: 2\nCharge Cooldown: 12 seconds\nLucky Hit: 25%\nDash forward and slash enemies for [65%] damage. Any enemies hit are Slowed by 30% for 4 seconds.\nModifiers\nEnemies you Dash through become Weakened for 4 seconds.\nDash has 1 additional Charge and its Charge Cooldown is reduced by 3 seconds.\nAt the end of Dash, you enter Stealth for 4 seconds and gain 1 stack of Ferocity, increased by 1 per 5 Skill Ranks.\nPhysical Damage\nRequires Dual Wielded weapons"
+    "tip": "Dash\nRank 6\nAgility\nImbueable\nCutthroat\nMobility\nCharges: 2\nCharge Cooldown: 12 seconds\nLucky Hit: 25%\nDash forward and slash enemies for [101%] damage. Any enemies hit are Slowed by 30% for 4 seconds.\nModifiers\nDamaging enemies with Dash increases their chance to be Critically Struck by +5% for 8 seconds.\nDash has 1 additional Charge and its Charge Cooldown is reduced by 3 seconds.\nAt the end of Dash, you enter Stealth for 4 seconds and gain 1 stack of Ferocity, increased by 1 per 5 Skill Ranks.\nPhysical Damage\nRequires Dual Wielded weapons"
    },
    {
     "name": "Smoke Grenade",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/smoke_grenade.png",
-    "tip": "Smoke Grenade\nRank 1\nSubterfuge\nGrenade\nCooldown: 10 seconds\nLucky Hit: 25%\nThrow a smoky concoction at enemies that deals [90%] damage and Dazes them for 4 seconds.\nModifiers\nSmoke Grenade's size is increased by 25%.\nSmoke Grenade gains 1 Charge or costs 10 less Energy.\nSmoke Grenade no longer Dazes enemies and instead creates a cloud of shadows at your feet. While within the cloud, you gain + [5%] Critical Strike Chance and Stealth once every 1 second."
+    "tip": "Smoke Grenade\nRank 15\nSubterfuge\nGrenade\nCooldown: 10 seconds\nLucky Hit: 25%\nThrow a smoky concoction at enemies that deals [230%] damage and Dazes them for 4 seconds.\nModifiers\nSmoke Grenade's size is increased by 25%.\nSmoke Grenade gains 1 Charge or costs 10 less Energy.\nSmoke Grenade no longer Dazes enemies and instead creates a cloud of shadows at your feet. While within the cloud, you gain + [7%] Critical Strike Chance and Stealth once every 1 second."
    },
    {
-    "name": "Concealment",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/concealment.png",
-    "tip": "Concealment\nRank 6\nSubterfuge\nCooldown: 16 seconds\nVanish from sight, gaining an advanced form of Stealth for 5 seconds that will not be removed by taking damage.\nConcealment also makes you Unstoppable, grants + [36%] Movement Speed, and Unhindered for its duration.\nUsing an attack Skill during Concealment will break Concealment.\nModifiers\nEntering Concealment Fortifies you for [23.8%] of your Maximum Life over 5 seconds. Breaking Concealment Knocks Down Close enemies for 2 seconds."
+    "name": "Dark Shroud",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dark_shroud.png",
+    "tip": "Dark Shroud\nRank 1\nSubterfuge\nCooldown: 20 seconds\nSurround yourself with up to 5 protective shadows. Gain + [8%] Resistance to All per active shadow. If you have the maximum amount of shadows, direct damage is reduced by 20%. Each time you take direct damage, a shadow is consumed.\nModifiers\nEach active Dark Shroud shadow grants you x5% Movement Speed.\nDark Shroud shadows have a 15% chance to not be consumed.\nDark Shroud no longer grants Resistance to All Elements, but instead grants you x [15%] increased Energy Regeneration per shadow."
    },
    {
     "name": "Rapid Fire",
@@ -498,7 +514,7 @@
    {
     "name": "Shadow Clone",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/shadow_clone.png",
-    "tip": "Shadow Clone\nRank 15\nUltimate\nSummoning\nCutthroat\nCooldown: 60 seconds\nYour shadow mimicks your actions for 15 seconds. This Shadow Clone deals [56%] of your damage.\nModifiers\nCasting Shadow Clone makes all Nearby enemies Weakened and Vulnerable for 6 seconds.\nShadow Clone's Cooldown is reduced by 10 seconds.\nShadow Clone becomes a Marksman Skill and now summons a stationary shadow that fires 3 piercing arrows every 1 seconds. Each arrow deals [51%] damage.\nShadow Clone gains 2 additional Charges, and its Cooldown is reduced by 20 seconds. You may have up to 3 Shadow Clones active at a time.\nPhysical Damage"
+    "tip": "Shadow Clone\nRank 1\nUltimate\nSummoning\nCutthroat\nCooldown: 60 seconds\nYour shadow mimicks your actions for 15 seconds. This Shadow Clone deals [40%] of your damage.\nModifiers\nCasting Shadow Clone makes all Nearby enemies Weakened and Vulnerable for 6 seconds.\nShadow Clone's Cooldown is reduced by 10 seconds.\nShadow Clone becomes a Marksman Skill and a Trap Skill and now summons a stationary shadow that fires 3 piercing arrows every 1 seconds. Each arrow deals [20%] damage.\nShadow Clone gains 2 additional Charges, and its Cooldown is reduced by 20 seconds. You may have up to 3 Shadow Clones active at a time.\nPhysical Damage"
    },
    {
     "name": "Preparation",
@@ -512,25 +528,28 @@
    "851,1031": 15,
    "962,976": 1,
    "1055,1123": 1,
-   "990,1160": 1,
+   "943,1158": 1,
    "1219,1656": 1,
+   "1284,1601": 1,
    "1424,1747": 1,
    "1360,1784": 1,
    "614,1673": 15,
    "512,1547": 1,
    "410,1581": 1,
    "473,1731": 1,
-   "468,1877": 3,
+   "468,1877": 1,
    "265,1820": 1,
    "615,2078": 1,
    "548,2024": 1,
    "375,2117": 1,
    "520,2207": 1,
-   "741,2408": 15,
-   "640,2300": 1,
-   "540,2354": 1,
-   "603,2520": 1,
-   "743,3054": 15,
+   "741,2408": 1,
+   "502,2408": 1,
+   "1074,2504": 1,
+   "1311,2538": 1,
+   "1073,2316": 15,
+   "1313,2282": 1,
+   "743,3054": 14,
    "640,2924": 1,
    "540,2999": 1,
    "650,3182": 1
@@ -539,7 +558,7 @@
  "paragon": [
   {
    "name": "Starting Board",
-   "glyph": "Devious",
+   "glyph": "Versatility",
    "x": 0,
    "y": 0,
    "rotate": 0,
@@ -573,6 +592,7 @@
     "11,10",
     "11,13",
     "12,9",
+    "12,10",
     "12,12",
     "12,13",
     "13,13",
@@ -583,7 +603,7 @@
   },
   {
    "name": "Exploit Weakness",
-   "glyph": "Control",
+   "glyph": "Nightstalker",
    "x": 0,
    "y": -1,
    "rotate": 270,
@@ -619,13 +639,12 @@
     "11,14",
     "12,4",
     "12,5",
-    "12,6",
     "12,9",
     "12,10",
-    "13,6",
+    "13,5",
     "13,9",
-    "14,6",
-    "15,6",
+    "14,5",
+    "15,5",
     "16,3",
     "16,4",
     "16,5",
@@ -645,7 +664,7 @@
   },
   {
    "name": "Eldritch Bounty",
-   "glyph": "Assassin",
+   "glyph": "Efficacy",
    "x": 1,
    "y": -1,
    "rotate": 270,
@@ -659,23 +678,23 @@
     "3,16",
     "4,16",
     "5,16",
+    "6,13",
+    "6,14",
+    "6,15",
     "6,16",
+    "6,17",
+    "6,18",
     "6,19",
-    "7,16",
-    "7,19",
+    "6,20",
+    "7,13",
+    "7,20",
     "8,6",
     "8,7",
-    "8,15",
-    "8,16",
-    "8,17",
-    "8,18",
-    "8,19",
+    "8,13",
     "8,20",
     "9,7",
     "9,8",
     "9,13",
-    "9,14",
-    "9,15",
     "9,20",
     "10,8",
     "10,9",
@@ -712,88 +731,90 @@
    ]
   },
   {
-   "name": "Leyrana's Instinct",
-   "glyph": "Canny",
+   "name": "Danse Macabre",
+   "glyph": "Headhunter",
    "x": 1,
    "y": -2,
-   "rotate": 180,
+   "rotate": 90,
    "on": [
-    "2,11",
-    "3,11",
-    "4,11",
-    "4,18",
-    "5,11",
-    "5,16",
-    "5,17",
-    "5,18",
-    "6,11",
+    "6,8",
+    "6,13",
     "6,14",
-    "6,15",
-    "6,16",
     "7,8",
-    "7,9",
-    "7,10",
     "7,11",
     "7,13",
-    "7,14",
+    "8,8",
+    "8,9",
+    "8,10",
     "8,11",
+    "8,12",
     "8,13",
-    "9,11",
     "9,13",
-    "10,11",
     "10,13",
-    "11,11",
-    "11,12",
     "11,13",
-    "11,14",
-    "11,15",
-    "11,16",
     "11,17",
-    "11,18",
-    "11,19",
     "11,20",
-    "12,9",
-    "12,10",
     "12,11",
+    "12,12",
+    "12,13",
+    "12,14",
     "12,15",
-    "13,6",
-    "13,7",
-    "13,8",
-    "13,9",
-    "13,15",
-    "14,5",
-    "14,6",
-    "14,13",
-    "14,14",
-    "14,15",
-    "15,5",
-    "16,3",
-    "16,5",
-    "16,6",
-    "17,3",
-    "17,4",
-    "17,5",
-    "18,5",
-    "19,5",
-    "19,6"
+    "12,16",
+    "12,17",
+    "12,20",
+    "13,11",
+    "13,17",
+    "13,18",
+    "13,19",
+    "13,20",
+    "14,11",
+    "15,7",
+    "15,8",
+    "15,11",
+    "16,7",
+    "16,8",
+    "16,9",
+    "16,10",
+    "16,11",
+    "16,12",
+    "16,13",
+    "16,14",
+    "17,7",
+    "17,8",
+    "17,9",
+    "18,9",
+    "19,9",
+    "20,9",
+    "20,10",
+    "20,11"
    ]
   },
   {
    "name": "Cheap Shot",
-   "glyph": "Headhunter",
+   "glyph": "Canny",
    "x": 0,
    "y": -2,
-   "rotate": 270,
+   "rotate": 90,
    "on": [
+    "2,11",
+    "3,11",
+    "4,11",
+    "5,11",
+    "6,11",
     "7,5",
     "7,6",
     "7,7",
     "7,8",
+    "7,9",
+    "7,10",
+    "7,11",
     "8,6",
     "8,8",
+    "8,11",
     "9,8",
     "9,11",
     "10,8",
+    "10,10",
     "10,11",
     "10,12",
     "10,13",
@@ -804,10 +825,9 @@
     "12,13",
     "13,8",
     "13,11",
+    "13,12",
     "13,13",
     "14,8",
-    "14,11",
-    "14,12",
     "14,13",
     "14,14",
     "14,15",
@@ -815,20 +835,12 @@
     "15,6",
     "15,7",
     "15,8",
-    "15,9",
-    "15,10",
-    "15,11",
     "15,15",
-    "16,11",
     "16,15",
-    "17,11",
     "17,15",
     "17,16",
-    "18,11",
     "18,16",
-    "19,11",
-    "19,16",
-    "20,11"
+    "19,16"
    ]
   }
  ]

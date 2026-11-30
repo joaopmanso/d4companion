@@ -5,30 +5,33 @@
  "build": "Golem - Necromancer",
  "variant": "Standard Build",
  "url": "https://d4builds.gg/builds/golem-necromancer-endgame/?var=0",
- "updated": "September 19, 2026",
+ "updated": "November 29, 2026",
  "author": "",
- "checked": "2026-10-30",
- "tier": "B",
+ "checked": "2026-11-30",
+ "tier": "A",
  "short": "Golem",
  "slots": {
   "helm": {
    "name": "Helm",
    "item": {
-    "name": "Leoric's Crown",
-    "kind": "mythic",
-    "rarity": "mythic",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/leoric's_crown.png",
-    "tip": "Leoric's Crown\nMythic Unique Helm\nPrimary Core Stat\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Life\nThis item counts as Jewelery and increases the effect of any gem socketed into the helm by x [130%]."
+    "name": "The Undercrown",
+    "kind": "unique",
+    "rarity": "unique",
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/the_undercrown.png",
+    "tip": "The Undercrown\nUnique Helm\nIntelligence\nRanks to Minion Skills\nMaximum Life\nArmor\nMaximum Life\nCold Damage\nYour maximum number of Skeleton Warriors and Skeleton Mages is increased by [2 - 4].\n\nCommanding Skeleton Warriors also causes Skeleton Mages to focus the same target for 5 seconds.\nNecromancer\nDropped By:\nDuriel"
    },
    "affixes": [
     "intelligence",
-    "cdr"
+    "ranks:minion-skills",
+    "armor",
+    "life"
    ],
    "affixNames": [
-    "Primary Core Stat",
-    "Stat 2",
-    "Essence Regeneration",
-    "Cooldown Reduction"
+    "Intelligence",
+    "Ranks To Minion Skills",
+    "Armor",
+    "Maximum Life",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -38,36 +41,34 @@
    ],
    "aspects": [],
    "sockets": [
-    "Splinter of Hellfire",
-    "Splinter of Pain"
+    "Topaz",
+    "Topaz"
    ],
    "socketArt": {
-    "Splinter of Hellfire": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_hellfire.png",
-    "Splinter of Pain": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_pain.png"
+    "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
    }
   },
   "chest": {
    "name": "Chest Armor",
    "item": {
-    "name": "Enigma",
-    "kind": "runeword",
-    "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/d4_chest_armor.png",
-    "tip": "Enigma\nUnique Chest Armor\nRanks to All Skills\nMaximum Resource\nDamage Reduction\nMaximum Life\nArmor\nJahIthBer\nMaximum Life\nYour Evade is now Sorcerer's Teleport and costs 33 Primary Resource."
+    "name": "Aspect of Disobedience",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
+    "tip": "Aspect of Disobedience\nCodex • Every Class\nYour Damage over Time grants you [1 - 1.5%] Damage Reduction for 2 seconds, stacking up to 30 times.\nIntelligence\nMaximum Life\nMaximum Resource\nResource Cost Reduction\nMaximum Life\nShadow Damage\nRathma's Waking Touch\n: Minion Damage\nHelm, Chest, Pants, Shield, Amulet (+50%)"
    },
    "affixes": [
-    "ranksAll",
-    "movementSpeed",
-    "damageReduction",
+    "intelligence",
+    "ranks:macabre-skills",
     "life",
     "armor"
    ],
    "affixNames": [
-    "Ranks To All Skills",
-    "Movement Speed",
-    "Damage Reduction",
+    "Intelligence",
+    "Macabre Skills",
     "Maximum Life",
-    "Armor"
+    "Armor",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -97,13 +98,14 @@
    "affixes": [
     "critDamage",
     "vulnDamage",
-    "critChance"
+    "intelligence"
    ],
    "affixNames": [
     "Critical Strike Damage Multiplier",
     "Vulnerable Damage Multiplier",
     "All Damage Multiplier",
-    "Critical Strike Chance"
+    "Intelligence",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -127,14 +129,15 @@
    "affixes": [
     "intelligence",
     "critDamage",
-    "armor",
+    "life",
     "resAll"
    ],
    "affixNames": [
     "Intelligence",
     "Critical Strike Damage Multiplier",
-    "Armor",
-    "Resistance To All Elements"
+    "Maximum Life",
+    "Resistance To All Elements",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -171,7 +174,8 @@
     "Intelligence",
     "Maximum Life",
     "Armor",
-    "Movement Speed"
+    "Movement Speed",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -195,13 +199,15 @@
    "affixes": [
     "weaponDamage",
     "ranks:golem",
-    "critDamage"
+    "critDamage",
+    "intelligence"
    ],
    "affixNames": [
     "Weapon Damage",
     "Ranks To Golem",
     "Critical Strike Damage Multiplier",
-    "All Damage Multiplier"
+    "Intelligence",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -231,17 +237,19 @@
    "affixes": [
     "critDamage",
     "vulnDamage",
+    "cdr",
     "intelligence"
    ],
    "affixNames": [
     "Critical Strike Damage Multiplier",
     "Vulnerable Damage Multiplier",
-    "All Damage Multiplier",
-    "Intelligence"
+    "Cooldown Reduction",
+    "Intelligence",
+    "+1 Set Count To Radament's Desecration"
    ],
    "tempers": [
     [
-     "luckyHit",
+     "cdr",
      "Worldly Stability (Resource)"
     ]
    ],
@@ -249,10 +257,10 @@
     "Exploiter's Aspect"
    ],
    "sockets": [
-    "Splinter of Anguish"
+    "Ruby"
    ],
    "socketArt": {
-    "Splinter of Anguish": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_anguish.png"
+    "Ruby": "https://sunderarmor.com/DIABLO4/Gems/grand-ruby.png"
    }
   },
   "ring1": {
@@ -267,60 +275,64 @@
    "affixes": [
     "critDamage",
     "vulnDamage",
-    "critChance"
+    "cdr",
+    "intelligence"
    ],
    "affixNames": [
     "Critical Strike Damage Multiplier",
     "Vulnerable Damage Multiplier",
-    "All Damage Multiplier",
-    "Critical Strike Chance"
+    "Cooldown Reduction",
+    "Intelligence",
+    "+1 Set Count To Radament's Desecration"
    ],
    "tempers": [
     [
-     "critDamage",
-     "Worldly Finesse (Offensive)"
+     "cdr",
+     "Worldly Stability (Resource)"
     ]
    ],
    "aspects": [],
    "sockets": [
-    "Splinter of the Black Soulstone"
+    "Topaz"
    ],
    "socketArt": {
-    "Splinter of the Black Soulstone": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_the_black_soulstone.png"
+    "Topaz": "https://sunderarmor.com/DIABLO4/Gems/grand-topaz.png"
    }
   },
   "ring2": {
    "name": "Ring 2",
    "item": {
-    "name": "Pact of Bone",
-    "kind": "unique",
-    "rarity": "unique",
-    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/pact_of_bone.png",
-    "tip": "Splinter of Sin\nSoul Splinter\nJewelry:4375 Lightning Resistance\nYou gain +50% Maximum Health, but your Maximum Primary Resource is reduced by 30%."
+    "name": "Aspect of Gloom",
+    "kind": "legendary",
+    "rarity": "legendary",
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "tip": "Aspect of Gloom\nCodex • Necromancer\nWhen you damage enemies with Darkness Skills, they take x [15 - 20%] increased damage from your Darkness Skills for 2 seconds, stacking up to 4 times.\nShadow Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage Multiplier\nMaximum Life\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nShadow Damage\n+1 Set count to \nRathma's Waking Touch\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "intelligence",
     "critDamage",
-    "vulnDamage"
+    "vulnDamage",
+    "cdr"
    ],
    "affixNames": [
     "Intelligence",
     "Critical Strike Damage Multiplier",
     "Vulnerable Damage Multiplier",
-    "All Damage Multiplier"
+    "Cooldown Reduction",
+    "+1 Set Count To Peace Of The Black Shroud"
    ],
    "tempers": [
     [
-     "critDamage",
-     "Worldly Finesse (Offensive)"
+     "cdr",
+     "Worldly Stability (Resource)"
     ]
    ],
    "aspects": [],
    "sockets": [
-    "Splinter of Sin"
+    "Emerald"
    ],
    "socketArt": {
-    "Splinter of Sin": "https://sunderarmor.com/DIABLO4/Gems/splinter_of_sin.png"
+    "Emerald": "https://sunderarmor.com/DIABLO4/Gems/grand-emerald.png"
    }
   },
   "offhand": {
@@ -342,7 +354,8 @@
     "Intelligence",
     "Critical Strike Chance",
     "Damage Reduction",
-    "Cooldown Reduction"
+    "Cooldown Reduction",
+    "Horadric Affix"
    ],
    "tempers": [
     [
@@ -382,7 +395,12 @@
   }
  ],
  "talisman": {
-  "seal": null,
+  "seal": {
+   "name": "Seal of the Diamond Mind",
+   "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal.png",
+   "affix": "",
+   "tip": "Seal of the Diamond Mind of the Diamond Mind\nReduces the number of Charms needed for Set bonuses by 1 (to a minimum of 2)"
+  },
   "charms": [
    {
     "name": "Berú of Desecration",
@@ -390,7 +408,7 @@
     "set": "Radament'S Desecration",
     "mythic": false,
     "affix": "Macabre Skills",
-    "tip": "Berú of Desecration\nMacabre Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x50% for 6 seconds. Your Ultimate Skills form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 15% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
+    "tip": "Berú of Desecration\nMacabre Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x70% for 6 seconds. Your base Ultimate Skill casts form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 30% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
    },
    {
     "name": "Fer of Desecration",
@@ -398,7 +416,7 @@
     "set": "Radament'S Desecration",
     "mythic": false,
     "affix": "Macabre Skills",
-    "tip": "Fer of Desecration\nMacabre Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x50% for 6 seconds. Your Ultimate Skills form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 15% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
+    "tip": "Fer of Desecration\nMacabre Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x70% for 6 seconds. Your base Ultimate Skill casts form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 30% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
    },
    {
     "name": "Bloodless Scream",
@@ -406,32 +424,32 @@
     "set": "",
     "mythic": false,
     "unique": true,
-    "affix": "",
-    "tip": "Bloodless Scream\nYour Darkness Skills Chill enemies for up to 100% and deal x [100 - 125%] increased damage to Frozen enemies and bosses.\n\nEvery 800 times you damage enemies with Darkness Skills, all Nearby enemies are Feared for 0.25 seconds before Freezing for 3 more seconds."
+    "affix": "Macabre Skills",
+    "tip": "Bloodless Scream\nMacabre Skills\nYour Darkness Skills Chill enemies for up to 100% and deal x [100 - 125%] increased damage to Frozen enemies and bosses.\n\nEvery 800 times you damage enemies with Darkness Skills, all Nearby enemies are Feared for 0.25 seconds before Freezing for 3 more seconds."
    },
    {
-    "name": "Linta of Desecration",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/radament's_desecration.png",
-    "set": "Radament'S Desecration",
-    "mythic": false,
-    "affix": "Macabre Skills",
-    "tip": "Linta of Desecration\nMacabre Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x50% for 6 seconds. Your Ultimate Skills form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 15% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
+    "name": "Hellfire Torch",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
+    "set": "",
+    "mythic": true,
+    "affix": "20% All Stats",
+    "tip": "Hellfire Torch\n20% All Stats\n20% Resistance to All Elements\n4 to All Skills\nCan equip 1 more Unique Charm\n+1 Set count to Peace of the Black Shroud"
    },
    {
-    "name": "Mlor of Desecration",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/radament's_desecration.png",
-    "set": "Radament'S Desecration",
+    "name": "Berú of the Black Shroud",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/peace_of_the_black_shroud.png",
+    "set": "Peace of the Black Shroud",
     "mythic": false,
     "affix": "Macabre Skills",
-    "tip": "Mlor of Desecration\nMacabre Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x50% for 6 seconds. Your Ultimate Skills form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 15% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
+    "tip": "Berú of the Black Shroud\nMacabre Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
    },
    {
-    "name": "Phoba of Desecration",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/radament's_desecration.png",
-    "set": "Radament'S Desecration",
+    "name": "Fer of the Black Shroud",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/peace_of_the_black_shroud.png",
+    "set": "Peace of the Black Shroud",
     "mythic": false,
     "affix": "Macabre Skills",
-    "tip": "Phoba of Desecration\nMacabre Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x50% for 6 seconds. Your Ultimate Skills form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 15% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
+    "tip": "Fer of the Black Shroud\nMacabre Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
    }
   ]
  },
@@ -455,77 +473,34 @@
    {
     "name": "Bone Storm",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/bone_storm.png",
-    "tip": "Bone Storm\nRank 15\nUltimate\nBone\nCooldown: 60 seconds\nLucky Hit: 40%\nA swirling storm of bones appears around you and your Golem, dealing [1020%] to surrounding enemies over 10 seconds.\nModifiers\nBone Storm increases your Damage Reduction by 10%.\nCasting Bone Storm grants a Barrier for 50% of your Maximum Life for 10 seconds.\nBone Storm increases your Critical Strike Chance and Cast Speed by + [38%].\nPhysical Damage"
+    "tip": "Bone Storm\nRank 1\nUltimate\nBone\nCooldown: 60 seconds\nLucky Hit: 40%\nA swirling storm of bones appears around you and your Golem, dealing [400%] to surrounding enemies over 10 seconds.\nModifiers\nBone Storm consumes up to 4 corpses to increase its duration by 2 seconds per corpse.\nCasting Bone Storm grants a Barrier for 50% of your Maximum Life for 10 seconds.\nBone Storm increases your Critical Strike Chance and Cast Speed by + [15%].\nPhysical Damage"
    },
    {
     "name": "Golem",
     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/golem.png",
-    "tip": "Golem\nRank 15\nMacabre\nSummon\nMinion\nCooldown: 16 seconds\nLucky Hit: 20%\nPassive: Raise a Golem that attacks for [319%] damage. When your Golem dies, it respawns after 10 seconds.\nActive: Command your Golem to leap to the target area. It becomes Unstoppable, Taunts Nearby enemies, and takes 30% reduced damage for the next 6 seconds. It gains 50% of its Armor as Thorns for the duration.\nModifiers\nGolem deals x30% increased damage to Vulnerable enemies.\nCommanding your Golem grants 3 stacks of Resolve, Overpower, or Ferocity based on whether your Golem type is Bone, Blood, or Iron respectively.\nGolem now raises 3 smaller Golems that deal 60% of normal damage and gain +30% Attack Speed.\nPhysical Damage"
+    "tip": "Golem\nRank 5\nMacabre\nSummon\nMinion\nCooldown: 16 seconds\nLucky Hit: 20%\nPassive: Raise a Golem that attacks for [181%] damage. When your Golem dies, it respawns after 10 seconds.\nActive: Command your Golem to leap to the target area. It becomes Unstoppable, Taunts Nearby enemies, and takes 30% reduced damage for the next 6 seconds. It gains 50% of its Armor as Thorns for the duration.\nModifiers\nCommanding your Golem also grants you Unstoppable for 3 seconds.\nCommanding your Golem grants 3 stacks of Resolve, Overpower, or Ferocity based on whether your Golem type is Bone, Blood, or Iron respectively.\nGolem now raises 3 smaller Golems that deal 60% of normal damage and gain +30% Attack Speed.\nPhysical Damage"
    },
    {
-    "name": "Blight",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/blight_whirlpool.png",
-    "tip": "Blight\nRank 1\nCore\nDarkness\nEssence Cost: 20\nLucky Hit: 40%\nUnleash concentrated blight that deals [40%] damage and leaves behind a defiled area, dealing [210%] Corrupting damage over 6 seconds.\nModifiers\nBlight's Size is increased by 35%.\nBlight has an additional 20% Lucky Hit Chance.\nBlight deals Cold and Frostbite damage and its Essence cost is reduced by 10.\nIts defiled area Pulls In enemies and Chills for 15% every second.\nShadow Damage"
+    "name": "Corpse Tendrils",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/corpse_tendrils.png",
+    "tip": "Corpse Tendrils\nRank 1\nCorpse\nProfane\nCooldown: 11 seconds\nLucky Hit: 30%\nBurst veins out of a Corpse, Slowing enemies by 50% for 1.5 seconds before Pulling them in and dealing [20%] damage.\nModifiers\nYou gain an additional +5% increased Critical Strike Chance for 6 seconds against enemies damaged by Corpse Tendrils.\nCorpse Tendrils gains an additional +40% Lucky Hit Chance.\nCorpse Tendrils is no longer cast on a Corpse and is cast on you instead.\nCorpse Tendrils Fortifies you for 5% of your Maximum Life for each enemy it damages.\nPhysical Damage"
    }
   ],
-  "prime": [
-   {
-    "name": "Siege Engine",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/siege-engine.png",
-    "main": false,
-    "tip": "Siege Engine\nPrime Evil Power\nIce of Excidium has a chance to grant Attunement while in the Undercity."
-   },
-   {
-    "name": "Cold Blood",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/cold-blood.png",
-    "main": false,
-    "tip": "Cold Blood\nPrime Evil Power\nIce of Excidium generates 50 Primary Resource."
-   },
-   {
-    "name": "Grisly Trophies",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/grisly-trophies.png",
-    "main": false,
-    "tip": "Grisly Trophies\nPrime Evil Power\nIce of Exidium causes Bosses to have a 30% chance to drop an additional Boss Trophy when killed."
-   },
-   {
-    "name": "Ice of Excidium",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/ice-of-excidium.png",
-    "main": true,
-    "tip": "Ice of Excidium\nMain Prime Evil Power\nBaal's power bursts forth from you, periodically unleashing a blast of ice, dealing X Cold damage and smaller projectiles that deal X damage."
-   },
-   {
-    "name": "Seizing Frost",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/seizing-frost.png",
-    "main": false,
-    "tip": "Seizing Frost\nPrime Evil Power\nIce of Exidium Chills enemies for 10% and makes them Vulnerable for 5 seconds. Smaller projectiles Chill for half as much."
-   },
-   {
-    "name": "Shattered Flesh",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/shattered-flesh.png",
-    "main": false,
-    "tip": "Shattered Flesh\nPrime Evil Power\nWhen an enemy is first hit by Ice of Exidiumm it deals an additonal 20% of their Maximum Life over 4 seconds. This damage cannot be increased."
-   },
-   {
-    "name": "Thrill of Ruin",
-    "icon": "https://sunderarmor.com/DIABLO4/PrimeEvilPowers/thrill-of-ruin.png",
-    "main": false,
-    "tip": "Thrill of Ruin\nPrime Evil Power\nKilling enemies can fill you with Thrill of Ruin for 5 seconds, dramatically increasing the number of Ice of Exidium blasts you unleash."
-   }
-  ],
+  "prime": [],
   "soulShard": [],
   "tree": {
    "849,1036": 1,
    "960,979": 1,
    "1090,1074": 1,
    "987,1165": 1,
-   "666,1154": 1,
-   "792,1256": 1,
-   "700,1397": 1,
-   "605,1293": 1,
    "1348,1441": 15,
    "1458,1330": 1,
    "1552,1497": 1,
    "1487,1552": 1,
+   "1219,1666": 1,
+   "1285,1609": 1,
+   "1421,1758": 1,
+   "1357,1795": 1,
    "608,2092": 15,
    "495,2034": 1,
    "404,2072": 1,
@@ -541,7 +516,7 @@
    "738,2422": 1,
    "635,2311": 1,
    "530,2479": 1,
-   "597,2532": 1,
+   "642,2533": 1,
    "1069,3240": 15,
    "1202,3306": 1,
    "1127,3446": 1,

@@ -17596,7 +17596,8 @@
   "Leap": "Leap\nRank 1\nBrawling\nMobility\nMartial\nFury Generate: 15\nCooldown: 17 seconds\nLucky Hit: 66%\nLeap forward and then slam down, dealing [55%] damage and Slowing surrounding enemies by 70% for 3 seconds.\nModifiers\nLeap now generates 20 Fury.\nLeap deals x20% increased damage and Knocks Down enemies for 1 second.\nLeap Summons 3 Ancients that Leap at a random enemy and deal [14%] damage.\nPhysical Damage\nRequires any complete Arsenal weapon",
   "2h Sword": "2h Sword\n+20% of direct damage you deal is inflicted as Bleeding damage over 5 seconds.\nYou deal x15% increased Bleeding damage.",
   "Cut to the Bone Aspect": "Cut to the Bone Aspect\nCodex • Barbarian\nYour Damage Over Time effects deal x [40 - 60%] increased damage to Vulnerable enemies.\nVulnerable Damage Multiplier\nStrength\nCooldown Reduction\nDamage Over Time Multiplier\nCooldown Reduction\n+1 Set count to \nBloodletter's Flow\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
-  "Linta of the Bloodletter": "Linta of the Bloodletter\nCore Skills\nBloodletter's Flow\nPhoba of the Bloodletter\nFer of the Bloodletter\nMlor of the Bloodletter\nLinta of the Bloodletter\nBerú of the Bloodletter\nBloodletter's Flow\n(2) Set: Your Bleeding effects last x80% longer and make enemies Vulnerable.\n(3) Set: Gain 30% Maximum Life and 500 Life on Hit.\n(5) Set: Casting a skill that applies Bleeding to enemies has 10% chance to Rupture them for x200% increased damage. Enemies take x200% increased Bleeding damage."
+  "Linta of the Bloodletter": "Linta of the Bloodletter\nCore Skills\nBloodletter's Flow\nPhoba of the Bloodletter\nFer of the Bloodletter\nMlor of the Bloodletter\nLinta of the Bloodletter\nBerú of the Bloodletter\nBloodletter's Flow\n(2) Set: Your Bleeding effects last x80% longer and make enemies Vulnerable.\n(3) Set: Gain 30% Maximum Life and 500 Life on Hit.\n(5) Set: Casting a skill that applies Bleeding to enemies has 10% chance to Rupture them for x200% increased damage. Enemies take x200% increased Bleeding damage.",
+  "Ugly Bastard Helm": "Ugly Bastard Helm\nUnique Helm\nStrength\nFire Damage Multiplier\nMaximum Resource\nCooldown Reduction\nMaximum Life\nWhile Wrath of the Berserker is active, you deal x [40 - 60%] increased Fire damage.\nBarbarian\nDropped By:\nHarbinger of Hatred"
  },
  "catalog": {
   "items": {
@@ -17660,7 +17661,7 @@
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
     "rarity": "legendary",
     "kind": "aspect",
-    "slot": "Dual-Wield Weapon 1",
+    "slot": "Ring 1",
     "tip": "Splinter of the Black Soulstone\nSoul Splinter\nJewelry:50 All Stats\nYour kills absorbs a soul for 10 seconds. Each soul increases your damage by x2.5%, but increases your damage taken by 1%. This effect can stack up to 200 times, but does not refresh."
    },
    "Writhing Aspect": {
@@ -18012,6 +18013,13 @@
     "kind": "aspect",
     "slot": "Ring 2",
     "tip": "Cut to the Bone Aspect\nCodex • Barbarian\nYour Damage Over Time effects deal x [40 - 60%] increased damage to Vulnerable enemies.\nVulnerable Damage Multiplier\nStrength\nCooldown Reduction\nDamage Over Time Multiplier\nCooldown Reduction\n+1 Set count to \nBloodletter's Flow\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "Ugly Bastard Helm": {
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/ugly_bastard_helm.png",
+    "rarity": "unique",
+    "kind": "unique",
+    "slot": "Helm",
+    "tip": "Ugly Bastard Helm\nUnique Helm\nStrength\nFire Damage Multiplier\nMaximum Resource\nCooldown Reduction\nMaximum Life\nWhile Wrath of the Berserker is active, you deal x [40 - 60%] increased Fire damage.\nBarbarian\nDropped By:\nHarbinger of Hatred"
    }
   },
   "charms": {
@@ -18020,7 +18028,7 @@
     "set": "Sescheron'S Fury",
     "mythic": false,
     "unique": false,
-    "tip": "Mlor of Sescheron's Fury\nBrawling Skills\nSescheron's Fury\nPhoba of Sescheron's Fury\nFer of Sescheron's Fury\nMlor of Sescheron's Fury\nLinta of Sescheron's Fury\nBerú of Sescheron's Fury\nSescheron's Fury\n(2) Set: While at or above 100 Fury, you become Colossal, losing 50% Cast Speed but gaining 20% Character and Skill Size and x120% increased damage.\n(3) Set: You gain an additional 10 Fury when hit and 30% Maximum Life.\n(5) Set: Your Maximum Fury is increased by 50. Colossal further increases Skill size to 50%, and damage to x600%."
+    "tip": "Mlor of Sescheron's Fury\nBrawling Skills\nSescheron's Fury\nPhoba of Sescheron's Fury\nFer of Sescheron's Fury\nMlor of Sescheron's Fury\nLinta of Sescheron's Fury\nBerú of Sescheron's Fury\nSescheron's Fury\n(2) Set: While at or above 100 Fury, you become Colossal, losing 25% Cast Speed but gaining 20% Character and Skill Size and x80% increased damage.\n(3) Set: You gain an additional 10 Fury when hit and 40% Maximum Life.\n(5) Set: Your Maximum Fury is increased by 50. Colossal further increases Skill size to 50%, and damage to x500%."
    },
    "Linta of the Crucible": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/berserker's_crucible.png",
@@ -18041,7 +18049,7 @@
     "set": "Berserker'S Crucible",
     "mythic": false,
     "unique": false,
-    "tip": "Mlor of the Crucible\nMartial Skill\nBerserker's Crucible\nPhoba of the Crucible\nFer of the Crucible\nMlor of the Crucible\nLinta of the Crucible\nBerú of the Crucible\nBerserker's Crucible\n(2) Set: Berserking's damage bonus is increased by x50% and it also grants +20% Cast Speed.\n(3) Set: Gain 30% Damage Reduction while Berserking.\n(5) Set: You gain stacking bonuses the longer you stay Berserking: - 5 seconds - x200% Damage and 30% Fury Cost Reduction. - 10 seconds - 10 Fury Per Second and 10% Cooldown Reduction. - 20 seconds - Every 5 seconds, trigger a random Shout Skill. - 60 seconds - x10% increased damage against Elites."
+    "tip": "Mlor of the Crucible\nBrawling Skills\nBerserker's Crucible\nPhoba of the Crucible\nFer of the Crucible\nMlor of the Crucible\nLinta of the Crucible\nBerú of the Crucible\nBerserker's Crucible\n(2) Set: Berserking's damage bonus is increased by x50% and it also grants +20% Cast Speed.\n(3) Set: Gain 30% Damage Reduction while Berserking.\n(5) Set: You gain stacking bonuses the longer you stay Berserking: - 5 seconds - x200% Damage and 30% Fury Cost Reduction. - 10 seconds - 10 Fury Per Second and 10% Cooldown Reduction. - 20 seconds - Every 5 seconds, trigger a random Shout Skill. - 60 seconds - x10% increased damage against Elites."
    },
    "Berú of Sescheron's Fury": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/sescheron's_fury.png",

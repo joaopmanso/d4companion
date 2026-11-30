@@ -5,9 +5,9 @@
  "build": "Rain of Arrows RoA Rogue",
  "variant": "Immortal Rogue (3 Unique Charms)",
  "url": "https://d4builds.gg/builds/rain-of-arrows-rogue-endgame/?var=1",
- "updated": "November 26, 2026",
+ "updated": "November 30, 2026",
  "author": "",
- "checked": "2026-11-28",
+ "checked": "2026-11-30",
  "tier": "S",
  "short": "Rain of Arrows",
  "slots": {
@@ -442,12 +442,12 @@
     "tip": "Fer of the Sightless\nMaximum Resource\nLegacy of the Sightless\nPhoba of the Sightless\nFer of the Sightless\nMlor of the Sightless\nLinta of the Sightless\nBerú of the Sightless\nLegacy of the Sightless\n(2) Set: Entering Stealth reduces any of your Ultimate Skills' active Cooldowns by 6 seconds and breaking Stealth grants x60% increased damage for 6 seconds.\n(3) Set: Using an Ultimate Skill resets Concealment's Cooldown. Concealment gains all of its Side Upgrades and also grants 60% Damage Reduction while active and then 30% for 6 seconds after.\n(5) Set: Gain a permanent Shadow Clone, which can now also Cast Death Trap and Rain of Arrows. Breaking Stealth now grants an additional x250% increased damage."
    },
    {
-    "name": "Mlor of the Sightless",
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/legacy_of_the_sightless.png",
-    "set": "Legacy of the Sightless",
-    "mythic": false,
+    "name": "Hellfire Torch",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
+    "set": "",
+    "mythic": true,
     "affix": "Maximum Resource",
-    "tip": "Mlor of the Sightless\nMaximum Resource\nLegacy of the Sightless\nPhoba of the Sightless\nFer of the Sightless\nMlor of the Sightless\nLinta of the Sightless\nBerú of the Sightless\nLegacy of the Sightless\n(2) Set: Entering Stealth reduces any of your Ultimate Skills' active Cooldowns by 6 seconds and breaking Stealth grants x60% increased damage for 6 seconds.\n(3) Set: Using an Ultimate Skill resets Concealment's Cooldown. Concealment gains all of its Side Upgrades and also grants 60% Damage Reduction while active and then 30% for 6 seconds after.\n(5) Set: Gain a permanent Shadow Clone, which can now also Cast Death Trap and Rain of Arrows. Breaking Stealth now grants an additional x250% increased damage."
+    "tip": "Hellfire Torch\nMaximum Resource\n20% All Stats\n20% Resistance to All Elements\n4 to All Skills\nCan equip 1 more Unique Charm\n+1 Set count to Legacy of the Sightless"
    },
    {
     "name": "Phoba of the Sightless",

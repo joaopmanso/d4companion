@@ -21611,7 +21611,10 @@
   "Entropy": "Rare Glyph\nEldritch Sight (Lvl 150)\nBonus:\nFor every 5 Willpower purchased within range, you deal + [6.2%] increased damage to Vulnerable targets.\nAdditional Bonus:\nDealing damage to a Vulnerable target increases your damage by x3% for 20 seconds, up to x18%.\nRequirements (within radius):\n80 / 40 Willpower\nLegendary Bonus:\nIncrease damage to Vulnerable targets by x [15.4%].",
   "": "Glyph Socket",
   "Eliminator": "Rare Glyph\nEldritch Sight (Lvl 150)\nBonus:\nFor every 5 Willpower purchased within range, you deal + [6.2%] increased damage to Vulnerable targets.\nAdditional Bonus:\nDealing damage to a Vulnerable target increases your damage by x3% for 20 seconds, up to x18%.\nRequirements (within radius):\n80 / 40 Willpower\nLegendary Bonus:\nIncrease damage to Vulnerable targets by x [15.4%].",
-  "Archfiend": "Rare Glyph\nDemonologist (Lvl 150)\nBonus:\nFor every 5 Willpower purchased within range, you deal + [12.1%] increased damage with Demonology Skills.\nAdditional Bonus:\nYou gain x17% increased damage while you have a Greater Demon summoned.\nRequirements (within radius):\n100 / 40 Willpower\nLegendary Bonus:\nIncrease Demonology Skill damage by [15.4%]."
+  "Archfiend": "Rare Glyph\nDemonologist (Lvl 150)\nBonus:\nFor every 5 Willpower purchased within range, you deal + [12.1%] increased damage with Demonology Skills.\nAdditional Bonus:\nYou gain x17% increased damage while you have a Greater Demon summoned.\nRequirements (within radius):\n100 / 40 Willpower\nLegendary Bonus:\nIncrease Demonology Skill damage by [15.4%].",
+  "Control": "Rare Glyph\nEldritch Sight (Lvl 150)\nBonus:\nFor every 5 Willpower purchased within range, you deal + [6.2%] increased damage to Vulnerable targets.\nAdditional Bonus:\nDealing damage to a Vulnerable target increases your damage by x3% for 20 seconds, up to x18%.\nRequirements (within radius):\n105 / 40 Willpower\nLegendary Bonus:\nIncrease damage to Vulnerable targets by x [15.4%].",
+  "Blood Frenzy": "Rare Glyph\nMastermind (Lvl 150)\nBonus:\nFor every 5 Willpower purchased within range, you deal + [6.2%] increased damage with Abyss Skills.\nAdditional Bonus:\nYou deal x18% increased damage while in Shadowform.\nRequirements (within radius):\n90 / 40 Willpower\nLegendary Bonus:\nIncrease Abyss Skill damage by [15.4%].",
+  "Guzzler": "Rare Glyph\nDemonologist (Lvl 150)\nBonus:\nFor every 5 Willpower purchased within range, you deal + [12.1%] increased damage with Demonology Skills.\nAdditional Bonus:\nYou gain x17% increased damage while you have a Greater Demon summoned.\nRequirements (within radius):\n100 / 40 Willpower\nLegendary Bonus:\nIncrease Demonology Skill damage by [15.4%]."
  },
  "tips": {
   "Rictus of Terror": "Rictus of Terror\nMythic Unique Helm\nWillpower\nCooldown Reduction\nMaximum Life\nAbyss Skills\nMaximum Life\nCommand Laalish is now an Ultimate Skill and deals x [156%] increased damage. \nYou gain the effects of the Unfathomable Fragment for free with 100% increased Potency.\nWarlock\nDropped By:\nDuriel",
@@ -21744,7 +21747,20 @@
   "Aspect of Reanimation": "Aspect of Reanimation\nCodex • Warlock\nYour Summons gain increased damage while alive, up to x [60 - 90%] after 10 seconds.\nWillpower\nCritical Strike Damage Multiplier\nAll Damage Multipler\nRanks to All Skills\nMaximum Life\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
   "The Fecund Seal": "The Fecund Seal\nUnique Ring\nWillpower\nRanks to Sigil of Summons\nCritical Strike Damage Multiplier\nAll Damage Multipler\nDamage\nSigil of Summons deals x [80 - 100%] increased damage and you can summon up to 3 additional demon swarmers with kills outside the ritual.\nWarlock\nDropped By:\nHarbinger of Hatred",
   "Fiend of Abaddon": "Fiend of Abaddon\nRank 15\nUltimate\nDemonology\nSummon\nGreater Demon\nCooldown: 60 seconds\nLucky Hit: 22%\nSummon a massive fiend for 15 seconds that attacks enemies, dealing [893%] damage per swipe.\nModifiers\nFiend of Abaddon deals x2% increased damage for each Nearby enemy present when it is summoned, up to x60%.\nFiend of Abaddon deals x25% increased damage against Elite enemies and Bosses.\nIf an enemy survives more than 5 hits from Fiend of Abaddon then each subsequent hit increases its damage versus that target by x5% and extends its lifetime by 2 seconds, up to 60 seconds.\nPhysical Damage",
-  "Demonic Swipe-v2": "Demonic Swipe\nRank 1\nBasic\nDemonology\nHellfire\nShapeshifting\nArchfiend\nLucky Hit: 10%\nAttack an enemy, dealing [75%] damage."
+  "Demonic Swipe-v2": "Demonic Swipe\nRank 1\nBasic\nDemonology\nHellfire\nShapeshifting\nArchfiend\nLucky Hit: 10%\nAttack an enemy, dealing [75%] damage.",
+  "Morlu Fleshward": "Morlu Fleshward\nMythic Unique Pants\nWillpower\nRanks to Defensive Skills\nArmor\nMaximum Life\nMaximum Life\nYou cannot recover above [97.5%] of your Maximum Life but your Defensive Skills deal x [520%] increased damage.\nWarlock\nDropped By:\nDuriel",
+  "Aspect of Heresy": "Aspect of Heresy\nCodex • Warlock\nEach different Occult Skill you cast increases all your damage by x [10 - 14%] for 20 seconds.\nWillpower\nLife On Hit\nCritical Strike Damage Multiplier\nMaximum Life\nAttack Speed\nRite of the Nameless\n: Ranks to Occult Skills\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+  "Fer of Mefis' Fulcrum": "Fer of Mefis' Fulcrum\nOccult Skills\nFulcrum of Mefis\nPhoba of Mefis' Fulcrum\nFer of Mefis' Fulcrum\nMlor of Mefis' Fulcrum\nLinta of Mefis' Fulcrum\nBerú of Mefis' Fulcrum\nFulcrum of Mefis\n(2) Set: Gain Sadism for 20 seconds as your demons take damage or die, increasing the damage your demons take by 2% per stack. You deal up to 200% more damage to enemies based on how much damage they have done to your demons.\n(3) Set: Sadism sends 2% of the damage you take to each of your demons. Sadism additionally increases enemy aggression towards your demons.\n(5) Set: Sadism increases your Demonology Skill damage by x2% per stack. Killing enemies while at max Sadism has a 25% chance to twist them into one of your equipped Lesser Demon Summons.",
+  "Squirt's Blouse": "Squirt's Blouse\nUnique Chest Armor\nPrimary Core Stat\nGold Drop Rate\nMaximum Life\nMaximum Resource\nMaximum Life\nWhile not taking Damage, you take up to 50% and deal up to x [30 - 50%] more damage. This bonus is reset upon losing Life.",
+  "Nefarious Aspect": "Nefarious Aspect\nCodex • Warlock\nWhile you have Shadowform, all incoming Direct Damage is converted into Shadow Damage and has a [20 - 40%] chance to steal Unstoppable from your attacker. While you have Stealth, Small Missiles pass through you harmlessly.\nWillpower\nMaximum Life\nArmor\nResistance to All Elements\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
+  "Melted Heart of Selig": "Melted Heart of Selig\nMythic Unique Amulet\n225 Primary Core Stat\n25% Resource Generation\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nAspect of Deeper Shadows\nDamage is dealt to your Primary Resource before Life and damage taken this way is drastically reduced.\n\nYour Primary Resource is increased by [58 - 77%] but Maximum Life is reduced by 75%.",
+  "Aspect of the Moonrise": "Aspect of the Moonrise\nEvery Class\nDamaging an enemy with a Basic Skill grants you +4% Attack Speed for 10 seconds, stacking up to 5 times. Upon reaching maximum stacks, you enter a Vampiric Bloodrage, gaining x [60 - 80%] Basic Skill damage and 15% Movement Speed for 10 seconds.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nAttack Speed\nCritical Strike Damage\n+1 Set count to \nShadow of Harash\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+  "Shard of Verathiel": "Shard of Verathiel\nMaximum Resource\nBasic Skills deal x [70 - 100%] increased damage but additionally cost 25 Primary Resource.",
+  "Tyrael's Might": "Tyrael's Might\nMythic Unique Chest Armor\n151 Primary Core Stat\n100 Resistance to All Elements\nGain 20% Damage Reduction.\nWhile at full Life, your Skills unleash a divine barrage dealing [X] damage.",
+  "Aspect of Dominance": "Aspect of Dominance\nEvery Class\nCrowd Controlling an enemy grants [1 - 2] Resolve.\nWillpower\nMaximum Life\nArmor\nResistance to All Elements\nBarrier Generation\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
+  "Aspect of Mutilation": "Aspect of Mutilation\nCodex • Warlock\nIf you fail to Eviscerate an enemy you still apply [20 - 30%] of its Bleeding damage for 3 seconds.\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+  "Aspect of Adaptability": "Aspect of Adaptability\nEvery Class\nBasic Skills generate [15 - 25] additional Primary Resource, once per Skill.\nWillpower\nMaximum Life\nAttack Speed\nDamage Over Time Multiplier\nDamage Over Time\nRing, Amulet (+50%)",
+  "Ceh": "Ceh\nMagic Rune of Invocation\nRequires: 100 Offering (Overflow: Summon Multiple Wolves)\nCooldown: 1 seconds\nSummon a Spirit Wolf to attack enemies for 8 seconds."
  },
  "catalog": {
   "items": {
@@ -21830,7 +21846,7 @@
     "rarity": "unique",
     "kind": "unique",
     "slot": "Pants",
-    "tip": "Tibault's Will\nUnique Pants\nPrimary Core Stat\nMaximum Life\nArmor\nFire Resistance\nFire Resistance\nYou deal x [15 - 20%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
+    "tip": "Tibault's Will\nUnique Pants\nPrimary Core Stat\nMaximum Life\nCommand Fallen\nArmor\nMaximum Life\nYou deal x [15 - 20%] increased damage and gain 25 Primary Resource Regeneration while Unstoppable and for 5 seconds after.\nDropped By:\nAll Bosses"
    },
    "Aspect of Cauterization": {
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
@@ -21927,14 +21943,14 @@
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
     "rarity": "legendary",
     "kind": "legendary",
-    "slot": "Ring 1",
-    "tip": "Splinter of Sin\nSoul Splinter\nJewelry:4375 Lightning Resistance\nYou gain +50% Maximum Health, but your Maximum Primary Resource is reduced by 30%."
+    "slot": "Weapon",
+    "tip": "Aspect of Heresy\nCodex • Warlock\nEach different Occult Skill you cast increases all your damage by x [10 - 14%] for 20 seconds.\nWillpower\nLife On Hit\nCritical Strike Damage Multiplier\nMaximum Life\nAttack Speed\nRite of the Nameless\n: Ranks to Occult Skills\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "Aspect of Calamity": {
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
     "rarity": "legendary",
     "kind": "legendary",
-    "slot": "Ring 2",
+    "slot": "Gloves",
     "tip": "Aspect of Calamity\nCodex • Warlock\nHex increases your Critical Strike Chance against an enemy by + [10 - 20%] per stack.\n+1 Set count to \nRite of the Nameless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "Offhand": {
@@ -21967,10 +21983,10 @@
    },
    "The Hemat Stone": {
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/the_hemat_stone.png",
-    "rarity": "unique",
-    "kind": "unique",
+    "rarity": "mythic",
+    "kind": "mythic",
     "slot": "Amulet",
-    "tip": "The Hemat Stone\nBonuses from Command Valloch and the Ritualist Shard and its Fragments have 200% increased Potency. Your Occult Skills deal x [25 - 40%] increased damage."
+    "tip": "The Hemat Stone\nBonuses from Command Valloch and Ritualist Fragments have x [133.9%] increased Potency.\nYour Occult Skills deal x [52%] increased damage."
    },
    "Crushing Aspect": {
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
@@ -22054,7 +22070,7 @@
     "rarity": "legendary",
     "kind": "legendary",
     "slot": "Ring 1",
-    "tip": "Aspect of the Moonrise\nEvery Class\nDamaging an enemy with a Basic Skill grants you +4% Attack Speed for 10 seconds, stacking up to 5 times. Upon reaching maximum stacks, you enter a Vampiric Bloodrage, gaining x [40 - 60%] Basic Skill damage and 15% Movement Speed for 10 seconds.\nWillpower\nAttack Speed\nVulnerable Damage Multiplier\nDamage Over Time Multiplier\nDamage Over Time\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Aspect of the Moonrise\nEvery Class\nDamaging an enemy with a Basic Skill grants you +4% Attack Speed for 10 seconds, stacking up to 5 times. Upon reaching maximum stacks, you enter a Vampiric Bloodrage, gaining x [60 - 80%] Basic Skill damage and 15% Movement Speed for 10 seconds.\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nAttack Speed\nCritical Strike Damage\n+1 Set count to \nShadow of Harash\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "Aspect of Adaptability": {
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/resource.png",
@@ -22282,9 +22298,9 @@
    },
    "The Fecund Seal": {
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/the_fecund_seal.png",
-    "rarity": "unique",
-    "kind": "unique",
-    "slot": "Ring 1",
+    "rarity": "mythic",
+    "kind": "mythic",
+    "slot": "Ring 2",
     "tip": "The Fecund Seal\nUnique Ring\nWillpower\nRanks to Sigil of Summons\nCritical Strike Damage Multiplier\nAll Damage Multipler\nDamage\nSigil of Summons deals x [80 - 100%] increased damage and you can summon up to 3 additional demon swarmers with kills outside the ritual.\nWarlock\nDropped By:\nHarbinger of Hatred"
    },
    "Aspect of Disobedience": {
@@ -22335,6 +22351,34 @@
     "kind": "mythic",
     "slot": "Amulet",
     "tip": "Night Terror\nYour Abyss Skills deal x [7.8%] increased damage for each stack of Shadowform. This bonus is increased by 100% while you have Stealth."
+   },
+   "Morlu Fleshward": {
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/morlu_fleshward.png",
+    "rarity": "mythic",
+    "kind": "mythic",
+    "slot": "Pants",
+    "tip": "Morlu Fleshward\nMythic Unique Pants\nWillpower\nRanks to Defensive Skills\nArmor\nMaximum Life\nMaximum Life\nYou cannot recover above [97.5%] of your Maximum Life but your Defensive Skills deal x [520%] increased damage.\nWarlock\nDropped By:\nDuriel"
+   },
+   "Squirt's Blouse": {
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/squirt's_blouse.png",
+    "rarity": "unique",
+    "kind": "unique",
+    "slot": "Chest Armor",
+    "tip": "Squirt's Blouse\nUnique Chest Armor\nPrimary Core Stat\nGold Drop Rate\nMaximum Life\nMaximum Resource\nMaximum Life\nWhile not taking Damage, you take up to 50% and deal up to x [30 - 50%] more damage. This bonus is reset upon losing Life."
+   },
+   "Nefarious Aspect": {
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
+    "rarity": "legendary",
+    "kind": "aspect",
+    "slot": "Boots",
+    "tip": "Nefarious Aspect\nCodex • Warlock\nWhile you have Shadowform, all incoming Direct Damage is converted into Shadow Damage and has a [20 - 40%] chance to steal Unstoppable from your attacker. While you have Stealth, Small Missiles pass through you harmlessly.\nWillpower\nMaximum Life\nArmor\nResistance to All Elements\nMovement Speed\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
+   },
+   "Melted Heart of Selig": {
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/melted_heart_of_selig.png",
+    "rarity": "mythic",
+    "kind": "mythic",
+    "slot": "Amulet",
+    "tip": "Melted Heart of Selig\nMythic Unique Amulet\n225 Primary Core Stat\n25% Resource Generation\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nAspect of Deeper Shadows\nDamage is dealt to your Primary Resource before Life and damage taken this way is drastically reduced.\n\nYour Primary Resource is increased by [58 - 77%] but Maximum Life is reduced by 75%."
    }
   },
   "charms": {
@@ -22546,14 +22590,28 @@
     "set": "",
     "mythic": false,
     "unique": true,
-    "tip": "Seed of Horazon\nYour Demonology Skills deal x [0.4 - 0.5%] increased damage per Wrath you have and you take + [0.13 - 0.17%] reduced damage per Dominance you have."
+    "tip": "Seed of Horazon\nMaximum Resource\nYour Demonology Skills deal x [0.4 - 0.5%] increased damage per Wrath you have and you take + [0.13 - 0.17%] reduced damage per Dominance you have."
    },
    "Berú of Mefis' Fulcrum": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/fulcrum_of_mefis.png",
     "set": "Fulcrum of Mefis",
     "mythic": false,
     "unique": false,
-    "tip": "Berú of Mefis' Fulcrum\nFulcrum of Mefis\nPhoba of Mefis' Fulcrum\nFer of Mefis' Fulcrum\nMlor of Mefis' Fulcrum\nLinta of Mefis' Fulcrum\nBerú of Mefis' Fulcrum\nFulcrum of Mefis\n(2) Set: Gain Sadism for 20 seconds as your demons take damage or die, increasing the damage your demons take by 2% per stack. You deal up to 200% more damage to enemies based on how much damage they have done to your demons.\n(3) Set: Sadism sends 2% of the damage you take to each of your demons. Sadism additionally increases enemy aggression towards your demons.\n(5) Set: Sadism increases your Demonology Skill damage by x2% per stack. Killing enemies while at max Sadism has a 25% chance to twist them into one of your equipped Lesser Demon Summons."
+    "tip": "Berú of Mefis' Fulcrum\nOccult Skills\nFulcrum of Mefis\nPhoba of Mefis' Fulcrum\nFer of Mefis' Fulcrum\nMlor of Mefis' Fulcrum\nLinta of Mefis' Fulcrum\nBerú of Mefis' Fulcrum\nFulcrum of Mefis\n(2) Set: Gain Sadism for 20 seconds as your demons take damage or die, increasing the damage your demons take by 2% per stack. You deal up to 200% more damage to enemies based on how much damage they have done to your demons.\n(3) Set: Sadism sends 2% of the damage you take to each of your demons. Sadism additionally increases enemy aggression towards your demons.\n(5) Set: Sadism increases your Demonology Skill damage by x2% per stack. Killing enemies while at max Sadism has a 25% chance to twist them into one of your equipped Lesser Demon Summons."
+   },
+   "Fer of Mefis' Fulcrum": {
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/fulcrum_of_mefis.png",
+    "set": "Fulcrum of Mefis",
+    "mythic": false,
+    "unique": false,
+    "tip": "Fer of Mefis' Fulcrum\nOccult Skills\nFulcrum of Mefis\nPhoba of Mefis' Fulcrum\nFer of Mefis' Fulcrum\nMlor of Mefis' Fulcrum\nLinta of Mefis' Fulcrum\nBerú of Mefis' Fulcrum\nFulcrum of Mefis\n(2) Set: Gain Sadism for 20 seconds as your demons take damage or die, increasing the damage your demons take by 2% per stack. You deal up to 200% more damage to enemies based on how much damage they have done to your demons.\n(3) Set: Sadism sends 2% of the damage you take to each of your demons. Sadism additionally increases enemy aggression towards your demons.\n(5) Set: Sadism increases your Demonology Skill damage by x2% per stack. Killing enemies while at max Sadism has a 25% chance to twist them into one of your equipped Lesser Demon Summons."
+   },
+   "Shard of Verathiel": {
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
+    "set": "",
+    "mythic": false,
+    "unique": true,
+    "tip": "Shard of Verathiel\nMaximum Resource\nBasic Skills deal x [70 - 100%] increased damage but additionally cost 25 Primary Resource."
    }
   },
   "seals": {
@@ -22564,6 +22622,10 @@
    "Seal of the Diamond Mind": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal.png",
     "tip": "Seal of the Diamond Mind of the Diamond Mind\nReduces the number of Charms needed for Set bonuses by 1 (to a minimum of 2)"
+   },
+   "Mythic Seal": {
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal.png",
+    "tip": "Mythic Seal of the Golden Epiphany\nYou can equip up to 3 Unique Charms."
    }
   },
   "runes": {

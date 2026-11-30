@@ -19117,9 +19117,12 @@
   "Golem": "Rare Glyph\nImbiber (Lvl 150)\nBonus:\nFor every 5 Willpower purchased within range, you deal + [23%] increased damage while Healthy.\nAdditional Bonus:\nYou gain x5% increased damage and +5% increased Potion Healing for each missing Health Potion, up to x20% each.\nRequirements (within radius):\n32 / 25 Willpower\nLegendary Bonus:\nIncrease damage while Healthy by x [18%].",
   "Deadraiser": "Rare Glyph\nDeadraiser (Lvl 150)\nBonus:\nParagon nodes within range gain + [318%] bonus to their Minion damage and damage reduction modifiers.\nAdditional Bonus:\nEach time your Summons deal damage to an enemy, that enemy takes x1% increased damage from you for 10 seconds, up to x15%.\nRequirements (within radius):\n40 / 40 Intelligence\nLegendary Bonus:\nIncrease damage by x [15.4%].",
   "Darkness": "Rare Glyph\nBlood-drinker (Lvl 150)\nBonus:\nGrants + [477%] bonus to all Magic nodes within range.\nAdditional Bonus:\nBlood Orbs Fortify you for 3% of your Maximum Life. Gain x15% Blood damage.\nRequirements (within radius):\n50 / 40 Intelligence\nLegendary Bonus:\nIncrease damage by x [15.4%].",
-  "Mage": "Rare Glyph\nBlood-drinker (Lvl 150)\nBonus:\nGrants + [477%] bonus to all Magic nodes within range.\nAdditional Bonus:\nBlood Orbs Fortify you for 3% of your Maximum Life. Gain x15% Blood damage.\nRequirements (within radius):\n50 / 40 Intelligence\nLegendary Bonus:\nIncrease damage by x [15.4%].",
+  "Mage": "Rare Glyph\nGravekeeper (Lvl 150)\nBonus:\nGrants + [397.5%] bonus to all Rare nodes within range.\nAdditional Bonus:\nYou deal x3% increased damage, up to x18%, for every Close Corpse.\nRequirements (within radius):\n29 / 25 Dexterity\nLegendary Bonus:\nYou deal x [28.5%] increased damage to Healthy and Injured enemies.",
   "Corporeal": "Rare Glyph\nEssence (Lvl 150)\nBonus:\nFor every 5 Dexterity purchased within range, you deal + [24.1%] increased Critical Strike Damage.\nAdditional Bonus:\nCritical Strikes deal x22% increased damage to enemies that are not Healthy.\nRequirements (within radius):\n39 / 25 Dexterity\nLegendary Bonus:\nIncrease Critical Strike Damage by x [20%].",
-  "Dominate": "Rare Glyph\nImbiber (Lvl 150)\nBonus:\nFor every 5 Willpower purchased within range, you deal + [23%] increased damage while Healthy.\nAdditional Bonus:\nYou gain x5% increased damage and +5% increased Potion Healing for each missing Health Potion, up to x20% each.\nRequirements (within radius):\n32 / 25 Willpower\nLegendary Bonus:\nIncrease damage while Healthy by x [18%]."
+  "Dominate": "Rare Glyph\nImbiber (Lvl 150)\nBonus:\nFor every 5 Willpower purchased within range, you deal + [23%] increased damage while Healthy.\nAdditional Bonus:\nYou gain x5% increased damage and +5% increased Potion Healing for each missing Health Potion, up to x20% each.\nRequirements (within radius):\n32 / 25 Willpower\nLegendary Bonus:\nIncrease damage while Healthy by x [18%].",
+  "Territorial": "Rare Glyph\nEssence (Lvl 150)\nBonus:\nFor every 5 Dexterity purchased within range, you deal + [24.1%] increased Critical Strike Damage.\nAdditional Bonus:\nCritical Strikes deal x22% increased damage to enemies that are not Healthy.\nRequirements (within radius):\n39 / 25 Dexterity\nLegendary Bonus:\nIncrease Critical Strike Damage by x [20%].",
+  "Warrior": "Rare Glyph\nGravekeeper (Lvl 150)\nBonus:\nGrants + [397.5%] bonus to all Rare nodes within range.\nAdditional Bonus:\nYou deal x3% increased damage, up to x18%, for every Close Corpse.\nRequirements (within radius):\n29 / 25 Dexterity\nLegendary Bonus:\nYou deal x [28.5%] increased damage to Healthy and Injured enemies.",
+  "Exhumation": "Rare Glyph\nEliminator (Lvl 150)\nBonus:\nGrants + [140.5%] bonus to all Normal nodes within range.\nAdditional Bonus:\nYou deal x10 increased damage to Elites.\nRequirements (within radius):\n40 / 40 Intelligence\nLegendary Bonus:\nIncrease damage to Elites by x [20%]."
  },
  "tips": {
   "Leoric's Crown": "Leoric's Crown\nMythic Unique Helm\nPrimary Core Stat\nMaximum Life\nArmor\nResistance to All Elements\nMaximum Life\nThis item counts as Jewelery and increases the effect of any gem socketed into the helm by x [130%].",
@@ -19243,7 +19246,20 @@
   "Cruor's Embrace": "Cruor's Embrace\nUnique Gloves\nIntelligence\nRanks to Blood Surge\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nDamage Per Overpower Stack\nCasting Blood Surge picks up 4 Blood Orbs around you to expel smaller blood novas, dealing [80 - 100%] of normal damage.\nNecromancer\nDropped By:\nLord Zir",
   "Blood Surge": "Blood Surge\nRank 15\nCore\nBlood\nEssence Cost: 30\nLucky Hit: 12%\nDraw blood from enemies, dealing [51%] damage, then expel a blood nova, dealing [319%] damage.\nBlood Surge's nova damage is increased by x5% per enemy drained, up to x50%.\nModifiers\nBlood Surge deals x25% increased damage while you are Healthy.\nBlood Surge Weakens enemies for 4 seconds.\nBlood Surge expels smaller blood novas on your Minions, dealing [51%] damage.\nBlood Surge's minion nova damage is increased by x5% for each enemy drawn from, up to x50%.\nPhysical Damage",
   "Deathless Visage": "Deathless Visage\nUnique Helm\nIntelligence\nRanks to Bone Spear\nArmor\nResistance to All Elements\nMaximum Life\nCritical Strikes with Bone Spear form an echo that bursts, dealing x [60 - 70%] of its normal damage.\n\nBone Spear deals x [60 - 70%] increased Critical Strike Damage.\nNecromancer\nDropped By:\nBeast in Ice",
-  "Bone Spear": "Bone Spear\nRank 15\nCore\nBone\nEssence Cost: 25\nLucky Hit: 50%\nConjure a bone spear from the ground that pierces enemies, dealing [408%] damage.\nModifiers\nBone Spear deals x40% increased damage to the first enemy hit.\nBone Spear deals x5% increased Critical Strike Damage per stack of Resolve, up to x40%.\nBone Spear becomes a Blood Skill that deals [408%] damage.\nCasting Bone Spear consumes a nearby Corpse and conjures a second Bone Spear from it, dealing 100% of normal damage.\nPhysical Damage"
+  "Bone Spear": "Bone Spear\nRank 15\nCore\nBone\nEssence Cost: 25\nLucky Hit: 50%\nConjure a bone spear from the ground that pierces enemies, dealing [408%] damage.\nModifiers\nBone Spear deals x40% increased damage to the first enemy hit.\nBone Spear deals x5% increased Critical Strike Damage per stack of Resolve, up to x40%.\nBone Spear becomes a Blood Skill that deals [408%] damage.\nCasting Bone Spear consumes a nearby Corpse and conjures a second Bone Spear from it, dealing 100% of normal damage.\nPhysical Damage",
+  "Gravewalker's Hand": "Gravewalker's Hand\nMythic Unique Gloves\nIntelligence\nMaximum Resource\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nPhysical Damage\nYour Essence Generation is increased by [52%]. Your Bone Skills deal x0.5% increased damage for each point of Essence you have when Cast, up to x [104%].\nNecromancer\nDropped By:\nBartuc",
+  "Necrotic Carapace Aspect": "Necrotic Carapace Aspect\nCodex • Necromancer\nGain [10 - 15%] Damage Reduction. When a Corpse is formed from your Skills or your Minions Fortify for 7% of your Maximum Life.\nIntelligence\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)",
+  "Aspect of Bursting Bones": "Aspect of Bursting Bones\nCodex • Necromancer\nBone Skills gain x [0.3 - 0.4%] increased damage for every 1 Maximum Essence you have, up to 200.\nWeapon Damage\nIntelligence\nMaximum Life\nCritical Strike Damage Multiplier\nAttack Speed\nPhysical Damage\nRadament's Desecration\n: Macabre Skill Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+  "Aspect of the Great Feast": "Aspect of the Great Feast\nNecromancer\nWhile you have active Minions, your Summons deal x [70 - 110%] increased damage, but each Minion Drains 2 Essence from you per second.\n\nWhile you have no active Minions, you deal x [70 - 110%] increased damage, but 14 Essence Drains per second.\nAll Skills\nCritical Strike Damage Multiplier\nPhysical Damage Multiplier\nVulnerable Damage Multiplier\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nAspect of Hewed Flesh\n+1 Set count to \nArt of the Bone Weaver\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+  "Aspect of Disobedience": "Aspect of Disobedience\nCodex • Every Class\nYour Damage over Time grants you [1 - 1.5%] Damage Reduction for 2 seconds, stacking up to 30 times.\nIntelligence\nMaximum Life\nMaximum Resource\nResource Cost Reduction\nMaximum Life\nShadow Damage\nRathma's Waking Touch\n: Minion Damage\nHelm, Chest, Pants, Shield, Amulet (+50%)",
+  "Requiem Aspect": "Requiem Aspect\nCodex • Necromancer\nYou gain [7 - 10] Maximum Essence per active Minion.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nShadow Damage Multiplier\nMaximum Life\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nShadow Damage\n+1 Set count to \nRathma's Waking Touch\nRing, Amulet (+50%)",
+  "Aspect of Gloom": "Aspect of Gloom\nCodex • Necromancer\nWhen you damage enemies with Darkness Skills, they take x [15 - 20%] increased damage from your Darkness Skills for 2 seconds, stacking up to 4 times.\nShadow Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage Multiplier\nMaximum Life\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nShadow Damage\n+1 Set count to \nRathma's Waking Touch\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+  "Emerald": "Emerald\nGem\nWeapon:+x32% Poison Damage Multiplier\nArmor:150 Dexterity\nJewelry:4375 Poison Resistance",
+  "Berú of the Black Shroud": "Berú of the Black Shroud\nMacabre Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you.",
+  "Fer of the Black Shroud": "Fer of the Black Shroud\nMacabre Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you.",
+  "Heir of Perdition": "Heir of Perdition\nMythic Unique Helm\n151 Primary Core Stat\n25% Movement Speed\nMaximum Resolve Stacks\nSuccumb to hatred and earn Mother's Favor. Slaughtering enemies briefly steals +15% Critical Strike Chance from surrounding allies with Mother's Favor. Mother's Favor always grants you x15% increased damage.",
+  "Phoba of the Black Shroud": "Phoba of the Black Shroud\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 75% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x175% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you.",
+  "Howl from Below": "Howl from Below\nUnique Gloves\nIntelligence\nAttack Speed\nAll Damage Multiplier\nIntelligence\nCritical Strike Damage\nInstead of detonating immediately, Corpse Explosion now Summons a Volatile Skeleton that charges at a random enemy and explodes.\n\nCorpse Explosion deals x [70 - 90%] increased damage.\nNecromancer\nDropped By:\nBeast in Ice"
  },
  "catalog": {
   "items": {
@@ -19326,8 +19342,8 @@
    },
    "Blood Moon Breeches": {
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/blood_moon_breeches.png",
-    "rarity": "unique",
-    "kind": "unique",
+    "rarity": "mythic",
+    "kind": "mythic",
     "slot": "Pants",
     "tip": "Blood Moon Breeches\nUnique Pants\nIntelligence\nCritical Strike Damage Multiplier\nArmor\nResistance to All Elements\nMaximum Life\nYour Summons have a [7 - 10%] chance to randomly inflict Decrepify or Iron Maiden when they deal damage.\n\nYou deal x [50 - 60%] increased Critical Strike Damage to enemies affected by your Curses.\nNecromancer\nDropped By:\nAstaroth"
    },
@@ -19368,8 +19384,8 @@
    },
    "Lidless Wall": {
     "art": "https://sunderarmor.com/DIABLO4/Uniques/2/lidless_wall.png",
-    "rarity": "unique",
-    "kind": "unique",
+    "rarity": "mythic",
+    "kind": "mythic",
     "slot": "Offhand",
     "tip": "Lidless Wall\nUnique Shield\nIntelligence\nCritical Strike Chance\nDamage Reduction\nCooldown Reduction\nCritical Strike Chance\nLucky Hit: While you have an active Bone Storm, hitting an enemy has up to a [35 - 45%] chance to spawn a Bone Storm around their location. \n\nEach Sacrifice bonus increases this chance by 25% and allows you to spawn 1 more Bone Storm. Each active Bone Storm grants x30% Critical Strike Damage, up to x150%.\nNecromancer\nDropped By:\nAndariel"
    },
@@ -19545,7 +19561,7 @@
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
     "rarity": "legendary",
     "kind": "aspect",
-    "slot": "Weapon",
+    "slot": "Ring 2",
     "tip": "Splintering Aspect\nCodex • Necromancer\nBone Skills deal x [50 - 70%] increased damage to Vulnerable enemies.\nWeapon Damage\nIntelligence\nMaximum Life\nCritical Strike Damage Multiplier\nCritical Strike Damage\nPhysical Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "Aspect of Compound Fracture": {
@@ -19559,7 +19575,7 @@
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
     "rarity": "legendary",
     "kind": "legendary",
-    "slot": "Ring 2",
+    "slot": "Weapon",
     "tip": "Splinter of Pain\nSoul Splinter\nJewelry:4375 Poison Resistance\nYou gain 25% Damage Reduction, but you lose 30% Movement Speed."
    },
    "Aspect of Hardened Bones": {
@@ -19596,6 +19612,69 @@
     "kind": "unique",
     "slot": "Gloves",
     "tip": "Cruor's Embrace\nUnique Gloves\nIntelligence\nRanks to Blood Surge\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nDamage Per Overpower Stack\nCasting Blood Surge picks up 4 Blood Orbs around you to expel smaller blood novas, dealing [80 - 100%] of normal damage.\nNecromancer\nDropped By:\nLord Zir"
+   },
+   "Gravewalker's Hand": {
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/gravewalker's_hand.png",
+    "rarity": "mythic",
+    "kind": "mythic",
+    "slot": "Gloves",
+    "tip": "Gravewalker's Hand\nMythic Unique Gloves\nIntelligence\nMaximum Resource\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCritical Strike Damage\nPhysical Damage\nYour Essence Generation is increased by [52%]. Your Bone Skills deal x0.5% increased damage for each point of Essence you have when Cast, up to x [104%].\nNecromancer\nDropped By:\nBartuc"
+   },
+   "Necrotic Carapace Aspect": {
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/utility.png",
+    "rarity": "legendary",
+    "kind": "aspect",
+    "slot": "Boots",
+    "tip": "Necrotic Carapace Aspect\nCodex • Necromancer\nGain [10 - 15%] Damage Reduction. When a Corpse is formed from your Skills or your Minions Fortify for 7% of your Maximum Life.\nIntelligence\nHelm, Chest, Gloves, Boots, Shield, Amulet (+50%)"
+   },
+   "Aspect of Bursting Bones": {
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "rarity": "legendary",
+    "kind": "legendary",
+    "slot": "Weapon",
+    "tip": "Aspect of Bursting Bones\nCodex • Necromancer\nBone Skills gain x [0.3 - 0.4%] increased damage for every 1 Maximum Essence you have, up to 200.\nWeapon Damage\nIntelligence\nMaximum Life\nCritical Strike Damage Multiplier\nAttack Speed\nPhysical Damage\nRadament's Desecration\n: Macabre Skill Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "Aspect of the Great Feast": {
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "rarity": "legendary",
+    "kind": "legendary",
+    "slot": "Amulet",
+    "tip": "Aspect of the Great Feast\nNecromancer\nWhile you have active Minions, your Summons deal x [70 - 110%] increased damage, but each Minion Drains 2 Essence from you per second.\n\nWhile you have no active Minions, you deal x [70 - 110%] increased damage, but 14 Essence Drains per second.\nAll Skills\nCritical Strike Damage Multiplier\nPhysical Damage Multiplier\nVulnerable Damage Multiplier\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nAspect of Hewed Flesh\n+1 Set count to \nArt of the Bone Weaver\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "Aspect of Disobedience": {
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/defensive.png",
+    "rarity": "legendary",
+    "kind": "legendary",
+    "slot": "Chest Armor",
+    "tip": "Aspect of Disobedience\nCodex • Every Class\nYour Damage over Time grants you [1 - 1.5%] Damage Reduction for 2 seconds, stacking up to 30 times.\nIntelligence\nMaximum Life\nMaximum Resource\nResource Cost Reduction\nMaximum Life\nShadow Damage\nRathma's Waking Touch\n: Minion Damage\nHelm, Chest, Pants, Shield, Amulet (+50%)"
+   },
+   "Bloodless Scream": {
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/bloodless_scream.png",
+    "rarity": "mythic",
+    "kind": "mythic",
+    "slot": "2H Weapon",
+    "tip": "Bloodless Scream\nYour Darkness Skills Chill enemies for up to 100% and deal x [100 - 125%] increased damage to Frozen enemies and bosses.\n\nEvery 800 times you damage enemies with Darkness Skills, all Nearby enemies are Feared for 0.25 seconds before Freezing for 3 more seconds."
+   },
+   "Requiem Aspect": {
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/resource.png",
+    "rarity": "legendary",
+    "kind": "aspect",
+    "slot": "Ring 1",
+    "tip": "Requiem Aspect\nCodex • Necromancer\nYou gain [7 - 10] Maximum Essence per active Minion.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nShadow Damage Multiplier\nMaximum Life\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nShadow Damage\n+1 Set count to \nRathma's Waking Touch\nRing, Amulet (+50%)"
+   },
+   "Aspect of Gloom": {
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "rarity": "legendary",
+    "kind": "legendary",
+    "slot": "Ring 2",
+    "tip": "Aspect of Gloom\nCodex • Necromancer\nWhen you damage enemies with Darkness Skills, they take x [15 - 20%] increased damage from your Darkness Skills for 2 seconds, stacking up to 4 times.\nShadow Damage Multiplier\nCritical Strike Chance\nCritical Strike Damage Multiplier\nMaximum Life\nLucky Hit: Up to a 15% Chance to Restore X Primary Resource\nShadow Damage\n+1 Set count to \nRathma's Waking Touch\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+   },
+   "Howl from Below": {
+    "art": "https://sunderarmor.com/DIABLO4/Uniques/2/howl_from_below.png",
+    "rarity": "unique",
+    "kind": "unique",
+    "slot": "Gloves",
+    "tip": "Howl from Below\nUnique Gloves\nIntelligence\nAttack Speed\nAll Damage Multiplier\nIntelligence\nCritical Strike Damage\nInstead of detonating immediately, Corpse Explosion now Summons a Volatile Skeleton that charges at a random enemy and explodes.\n\nCorpse Explosion deals x [70 - 90%] increased damage.\nNecromancer\nDropped By:\nBeast in Ice"
    }
   },
   "charms": {
@@ -19614,11 +19693,11 @@
     "tip": "Linta of the Blood Binder\nBlood Skills\nWord of the Blood Binder\nPhoba of the Blood Binder\nFer of the Blood Binder\nMlor of the Blood Binder\nLinta of the Blood Binder\nBerú of the Blood Binder\nWord of the Blood Binder\n(2) Set: Your Blood Skills Fortify you for 5% of your Maximum Life on cast and deal x60% increased damage while Fortify is actively healing you.\n(3) Set: Every percentage of Fortified Life you gain also increases your Maximum Life by an equal percentage for 20 seconds, up to 50%.\n(5) Set: Your Basic, Core, and Ultimate Blood skills drain 3% of your Maximum Life on Cast to trigger twice. Your Blood Skills deal x100% increased damage."
    },
    "Blood-Mad Idol": {
-    "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/mythic_charm.png",
     "set": "",
-    "mythic": false,
-    "unique": true,
-    "tip": "Blood-Mad Idol\nBlood Skills\nLucky Hit: Chance to Freeze\nYou are always Berserking but take x200% increased damage as Burning over 8 seconds. While Burning, Berserking grants an additional x [80 - 100%] increased damage."
+    "mythic": true,
+    "unique": false,
+    "tip": "Blood-Mad Idol\nPoison Resistance\nBone Skills\nYou are always Berserking but take x200% increased damage as Burning over 8 seconds. While Burning, Berserking grants an additional x [130%] increased damage."
    },
    "Phoba of the Blood Binder": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/word_of_the_blood_binder.png",
@@ -19632,7 +19711,7 @@
     "set": "",
     "mythic": true,
     "unique": false,
-    "tip": "Hellfire Torch\nLucky Hit: Chance to Freeze\n20% All Stats\n20% Resistance to All Elements\n4 to All Skills\nCan equip 1 more Unique Charm\n+1 Set count to Word of the Blood Binder"
+    "tip": "Hellfire Torch\n20% All Stats\n20% Resistance to All Elements\n4 to All Skills\nCan equip 1 more Unique Charm\n+1 Set count to Radament's Desecration"
    },
    "Red Blessing": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
@@ -19646,35 +19725,35 @@
     "set": "Radament'S Desecration",
     "mythic": false,
     "unique": false,
-    "tip": "Berú of Desecration\nMacabre Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x50% for 6 seconds. Your Ultimate Skills form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 15% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
+    "tip": "Berú of Desecration\nPoison Resistance\nBone Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x70% for 6 seconds. Your base Ultimate Skill casts form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 30% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
    },
    "Fer of Desecration": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/radament's_desecration.png",
     "set": "Radament'S Desecration",
     "mythic": false,
     "unique": false,
-    "tip": "Fer of Desecration\nMacabre Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x50% for 6 seconds. Your Ultimate Skills form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 15% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
+    "tip": "Fer of Desecration\nMacabre Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x70% for 6 seconds. Your base Ultimate Skill casts form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 30% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
    },
    "Bloodless Scream": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
     "set": "",
     "mythic": false,
     "unique": true,
-    "tip": "Bloodless Scream\nYour Darkness Skills Chill enemies for up to 100% and deal x [100 - 125%] increased damage to Frozen enemies and bosses.\n\nEvery 800 times you damage enemies with Darkness Skills, all Nearby enemies are Feared for 0.25 seconds before Freezing for 3 more seconds."
+    "tip": "Bloodless Scream\nMacabre Skills\nYour Darkness Skills Chill enemies for up to 100% and deal x [100 - 125%] increased damage to Frozen enemies and bosses.\n\nEvery 800 times you damage enemies with Darkness Skills, all Nearby enemies are Feared for 0.25 seconds before Freezing for 3 more seconds."
    },
    "Linta of Desecration": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/radament's_desecration.png",
     "set": "Radament'S Desecration",
     "mythic": false,
     "unique": false,
-    "tip": "Linta of Desecration\nMacabre Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x50% for 6 seconds. Your Ultimate Skills form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 15% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
+    "tip": "Linta of Desecration\nLightning Resistance\nBone Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x70% for 6 seconds. Your base Ultimate Skill casts form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 30% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
    },
    "Mlor of Desecration": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/radament's_desecration.png",
     "set": "Radament'S Desecration",
     "mythic": false,
     "unique": false,
-    "tip": "Mlor of Desecration\nMacabre Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x50% for 6 seconds. Your Ultimate Skills form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 15% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
+    "tip": "Mlor of Desecration\nFire Resistance\nBone Skills\nRadament's Desecration\nPhoba of Desecration\nFer of Desecration\nMlor of Desecration\nLinta of Desecration\nBerú of Desecration\nRadament's Desecration\n(2) Set: Forming or consuming a Corpse reduces the Essence costs and Cooldowns of your Profane and Macabre Skills by 25% and increases their damage by x70% for 6 seconds. Your base Ultimate Skill casts form 10 Corpses over their duration.\n(3) Set: When you form or consume a Corpse you gain 30% Damage Reduction for 6 seconds. Enemies Close to your Corpses will be afflicted with Decrepify and Iron Maiden.\n(5) Set: Your Profane and Macabre Skills deal x250% increased damage. Your Ultimate Skills are also Profane or Macabre Skills."
    },
    "Phoba of Desecration": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/radament's_desecration.png",
@@ -19688,21 +19767,21 @@
     "set": "Peace of the Black Shroud",
     "mythic": false,
     "unique": false,
-    "tip": "Berú of the Black Shroud\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 75% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x175% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
+    "tip": "Berú of the Black Shroud\nMacabre Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
    },
    "Fer of the Black Shroud": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/peace_of_the_black_shroud.png",
     "set": "Peace of the Black Shroud",
     "mythic": false,
     "unique": false,
-    "tip": "Fer of the Black Shroud\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 75% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x175% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
+    "tip": "Fer of the Black Shroud\nMacabre Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
    },
    "Linta of the Black Shroud": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/peace_of_the_black_shroud.png",
     "set": "Peace of the Black Shroud",
     "mythic": false,
     "unique": false,
-    "tip": "Linta of the Black Shroud\nAll Stats\nDarkness Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 75% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x175% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
+    "tip": "Linta of the Black Shroud\nLightning Resistance\nDarkness Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
    },
    "Phoba of the Black Shroud": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/peace_of_the_black_shroud.png",
@@ -19716,7 +19795,7 @@
     "set": "Peace of the Black Shroud",
     "mythic": false,
     "unique": false,
-    "tip": "Mlor of the Black Shroud\nAll Stats\nDarkness Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 75% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x175% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
+    "tip": "Mlor of the Black Shroud\nPoison Resistance\nDarkness Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
    },
    "Berú of the Blood Binder": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/word_of_the_blood_binder.png",
@@ -19737,7 +19816,7 @@
     "set": "Rathma'S Waking Touch",
     "mythic": false,
     "unique": false,
-    "tip": "Fer of the Waking Touch\nCritical Strike Damage\nAll Stats\nRathma's Waking Touch\nPhoba of the Waking Touch\nFer of the Waking Touch\nMlor of the Waking Touch\nLinta of the Waking Touch\nBerú of the Waking Touch\nRathma's Waking Touch\n(2) Set: Gain x60% Summoning Damage. Each time your Minions deal direct damage, reduce the Cooldown of Army of the Dead by 0.25 seconds.\n(3) Set: 35% of the damage you take is redirected to your Minions.\n(5) Set: Gain x200% Summoning Damage. While Army of the Dead is active, your Minions are larger, gain x100% increased Life, and gain 25% Attack Speed."
+    "tip": "Fer of the Waking Touch\nBone Skills\nRathma's Waking Touch\nPhoba of the Waking Touch\nFer of the Waking Touch\nMlor of the Waking Touch\nLinta of the Waking Touch\nBerú of the Waking Touch\nRathma's Waking Touch\n(2) Set: Gain x60% Summoning Damage. Each time your Minions deal direct damage, reduce the Cooldown of Army of the Dead by 0.25 seconds.\n(3) Set: 35% of the damage you take is redirected to your Minions.\n(5) Set: Gain x200% Summoning Damage. While Army of the Dead is active, your Minions are larger, gain x100% increased Life, and gain 25% Attack Speed."
    },
    "Phoba of the Waking Touch": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/rathma's_waking_touch.png",
@@ -19751,21 +19830,21 @@
     "set": "Rathma'S Waking Touch",
     "mythic": false,
     "unique": false,
-    "tip": "Linta of the Waking Touch\nAll Stats\nMinion Skills\nRathma's Waking Touch\nPhoba of the Waking Touch\nFer of the Waking Touch\nMlor of the Waking Touch\nLinta of the Waking Touch\nBerú of the Waking Touch\nRathma's Waking Touch\n(2) Set: Gain x60% Summoning Damage. Each time your Minions deal direct damage, reduce the Cooldown of Army of the Dead by 0.25 seconds.\n(3) Set: 35% of the damage you take is redirected to your Minions.\n(5) Set: Gain x200% Summoning Damage. While Army of the Dead is active, your Minions are larger, gain x100% increased Life, and gain 25% Attack Speed."
+    "tip": "Linta of the Waking Touch\nFire Resistance\nMaximum Resource\nRathma's Waking Touch\nPhoba of the Waking Touch\nFer of the Waking Touch\nMlor of the Waking Touch\nLinta of the Waking Touch\nBerú of the Waking Touch\nRathma's Waking Touch\n(2) Set: Gain x60% Summoning Damage. Each time your Minions deal direct damage, reduce the Cooldown of Army of the Dead by 0.25 seconds.\n(3) Set: 35% of the damage you take is redirected to your Minions.\n(5) Set: Gain x200% Summoning Damage. While Army of the Dead is active, your Minions are larger, gain x100% increased Life, and gain 25% Attack Speed."
    },
    "Berú of the Waking Touch": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/rathma's_waking_touch.png",
     "set": "Rathma'S Waking Touch",
     "mythic": false,
     "unique": false,
-    "tip": "Berú of the Waking Touch\nCritical Strike Damage\nAll Stats\nRathma's Waking Touch\nPhoba of the Waking Touch\nFer of the Waking Touch\nMlor of the Waking Touch\nLinta of the Waking Touch\nBerú of the Waking Touch\nRathma's Waking Touch\n(2) Set: Gain x60% Summoning Damage. Each time your Minions deal direct damage, reduce the Cooldown of Army of the Dead by 0.25 seconds.\n(3) Set: 35% of the damage you take is redirected to your Minions.\n(5) Set: Gain x200% Summoning Damage. While Army of the Dead is active, your Minions are larger, gain x100% increased Life, and gain 25% Attack Speed."
+    "tip": "Berú of the Waking Touch\nBone Skills\nRathma's Waking Touch\nPhoba of the Waking Touch\nFer of the Waking Touch\nMlor of the Waking Touch\nLinta of the Waking Touch\nBerú of the Waking Touch\nRathma's Waking Touch\n(2) Set: Gain x60% Summoning Damage. Each time your Minions deal direct damage, reduce the Cooldown of Army of the Dead by 0.25 seconds.\n(3) Set: 35% of the damage you take is redirected to your Minions.\n(5) Set: Gain x200% Summoning Damage. While Army of the Dead is active, your Minions are larger, gain x100% increased Life, and gain 25% Attack Speed."
    },
    "Mlor of the Waking Touch": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/rathma's_waking_touch.png",
     "set": "Rathma'S Waking Touch",
     "mythic": false,
     "unique": false,
-    "tip": "Mlor of the Waking Touch\nAll Stats\nMinion Skills\nRathma's Waking Touch\nPhoba of the Waking Touch\nFer of the Waking Touch\nMlor of the Waking Touch\nLinta of the Waking Touch\nBerú of the Waking Touch\nRathma's Waking Touch\n(2) Set: Gain x60% Summoning Damage. Each time your Minions deal direct damage, reduce the Cooldown of Army of the Dead by 0.25 seconds.\n(3) Set: 35% of the damage you take is redirected to your Minions.\n(5) Set: Gain x200% Summoning Damage. While Army of the Dead is active, your Minions are larger, gain x100% increased Life, and gain 25% Attack Speed."
+    "tip": "Mlor of the Waking Touch\nFire Resistance\nMaximum Resource\nRathma's Waking Touch\nPhoba of the Waking Touch\nFer of the Waking Touch\nMlor of the Waking Touch\nLinta of the Waking Touch\nBerú of the Waking Touch\nRathma's Waking Touch\n(2) Set: Gain x60% Summoning Damage. Each time your Minions deal direct damage, reduce the Cooldown of Army of the Dead by 0.25 seconds.\n(3) Set: 35% of the damage you take is redirected to your Minions.\n(5) Set: Gain x200% Summoning Damage. While Army of the Dead is active, your Minions are larger, gain x100% increased Life, and gain 25% Attack Speed."
    },
    "Berú of the Bone Weaver": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/art_of_the_bone_weaver.png",
@@ -19786,7 +19865,7 @@
     "set": "Art of the Bone Weaver",
     "mythic": false,
     "unique": false,
-    "tip": "Linta of the Bone Weaver\nAll Stats\nMinion Skills\nArt of the Bone Weaver\nPhoba of the Bone Weaver\nFer of the Bone Weaver\nMlor of the Bone Weaver\nLinta of the Bone Weaver\nBerú of the Bone Weaver\nArt of the Bone Weaver\n(2) Set: After spending 100 Essence on Bone Skills you gain Quintessence for 15 seconds. Quintessence increases your Critical Strike Chance by +10% and your Critical Strike Damage by x50%.\n(3) Set: Quintessence also grants 30% Damage Reduction.\n(5) Set: Whenever you gain Quintessence you spray out 12 piercing bone shards in all directions, dealing [X] damage each, generating 3 Essence per enemy hit, and causing enemies hit to take x200% increased damage from your Bone Skills."
+    "tip": "Linta of the Bone Weaver\nLightning Resistance\nBone Skills\nArt of the Bone Weaver\nPhoba of the Bone Weaver\nFer of the Bone Weaver\nMlor of the Bone Weaver\nLinta of the Bone Weaver\nBerú of the Bone Weaver\nArt of the Bone Weaver\n(2) Set: After spending 100 Essence on Bone Skills you gain Quintessence for 15 seconds. Quintessence increases your Critical Strike Chance by +10% and your Critical Strike Damage by x50%.\n(3) Set: Quintessence also grants 30% Damage Reduction.\n(5) Set: Whenever you gain Quintessence you spray out 12 piercing bone shards in all directions, dealing [X] damage each, generating 3 Essence per enemy hit, and causing enemies hit to take x200% increased damage from your Bone Skills."
    },
    "Mlor of the Bone Weaver": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/art_of_the_bone_weaver.png",
@@ -19794,12 +19873,19 @@
     "mythic": false,
     "unique": false,
     "tip": "Mlor of the Bone Weaver\nAll Stats\nMinion Skills\nArt of the Bone Weaver\nPhoba of the Bone Weaver\nFer of the Bone Weaver\nMlor of the Bone Weaver\nLinta of the Bone Weaver\nBerú of the Bone Weaver\nArt of the Bone Weaver\n(2) Set: After spending 100 Essence on Bone Skills you gain Quintessence for 15 seconds. Quintessence increases your Critical Strike Chance by +10% and your Critical Strike Damage by x50%.\n(3) Set: Quintessence also grants 30% Damage Reduction.\n(5) Set: Whenever you gain Quintessence you spray out 12 piercing bone shards in all directions, dealing [X] damage each, generating 3 Essence per enemy hit, and causing enemies hit to take x200% increased damage from your Bone Skills."
+   },
+   "Fists of Fate": {
+    "art": "https://sunderarmor.com/DIABLO4/Charms/1/unique_charm.png",
+    "set": "",
+    "mythic": false,
+    "unique": true,
+    "tip": "Fists of Fate\nBone Skills\nYour attacks randomly deal 1% to [250 - 300%] of their normal damage."
    }
   },
   "seals": {
    "Seal of the Diamond Mind": {
     "art": "https://sunderarmor.com/DIABLO4/Charms/1/seal.png",
-    "tip": "Seal of the Diamond Mind of the Diamond Mind\nReduces the number of Charms needed for Set bonuses by 1 (to a minimum of 2)"
+    "tip": "Seal of the Diamond Mind of the Diamond Mind\nDamage\nRadament's Desecration:\nMacabre Skill Damage\nArt of the Bone Weaver:\nBone Skill Damage\nReduces the number of Charms needed for Set bonuses by 1 (to a minimum of 2)"
    }
   },
   "runes": {
@@ -19892,6 +19978,9 @@
    },
    "Ruby": {
     "art": "https://sunderarmor.com/DIABLO4/Gems/grand-ruby.png"
+   },
+   "Emerald": {
+    "art": "https://sunderarmor.com/DIABLO4/Gems/grand-emerald.png"
    }
   }
  }
