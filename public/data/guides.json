@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:05:47.838Z",
+ "updated": "2026-12-02T02:17:17.764Z",
  "classes": [
   {
    "name": "Barbarian",
@@ -536,7 +536,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/whirlwind.png",
    "variant": "Immortal (Selig)",
    "url": "https://d4builds.gg/builds/whirlwind-barbarian-endgame/?var=2",
-   "updated": "November 30, 2026"
+   "updated": "December 1, 2026"
   },
   {
    "id": "whirlwind-barbarian-endgame-immortal-speed-130",
@@ -560,7 +560,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/whirlwind.png",
    "variant": "LIFE Stacker (P230) PTR 147",
    "url": "https://d4builds.gg/builds/whirlwind-barbarian-endgame/?var=1",
-   "updated": "November 30, 2026"
+   "updated": "December 1, 2026"
   },
   {
    "id": "whirlwind-barbarian-endgame-starter-no-mythic-p200",
@@ -572,7 +572,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/whirlwind.png",
    "variant": "Starter No Mythic (P200) ",
    "url": "https://d4builds.gg/builds/whirlwind-barbarian-endgame/?var=0",
-   "updated": "November 30, 2026"
+   "updated": "December 1, 2026"
   },
   {
    "id": "ancients-barbarian-endgame-standard-build",
@@ -1484,7 +1484,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dance_of_knives.png",
    "variant": "Lucion Full DPS (P300)",
    "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/?var=1",
-   "updated": "November 29, 2026"
+   "updated": "December 2, 2026"
   },
   {
    "id": "dance-of-knives-rogue-endgame-rapid-fire-boss-killer",
@@ -1496,7 +1496,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dance_of_knives.png",
    "variant": "Rapid Fire (Boss Killer)",
    "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/?var=3",
-   "updated": "November 29, 2026"
+   "updated": "December 2, 2026"
   },
   {
    "id": "dance-of-knives-rogue-endgame-starter",
@@ -1520,7 +1520,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dance_of_knives.png",
    "variant": "Starter (P200)",
    "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/?var=2",
-   "updated": "November 29, 2026"
+   "updated": "December 2, 2026"
   },
   {
    "id": "dance-of-knives-rogue-endgame-ultra-speed",
@@ -1544,7 +1544,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/dance_of_knives.png",
    "variant": "Ultra Speed (P270)",
    "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/?var=0",
-   "updated": "November 29, 2026"
+   "updated": "December 2, 2026"
   },
   {
    "id": "twisting-blades-rogue-endgame-standard-build",
@@ -1640,7 +1640,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/ball_lightning.png",
    "variant": "Endgame (P230)",
    "url": "https://d4builds.gg/builds/ball-lightning-sorcerer-endgame/?var=0",
-   "updated": "November 27, 2026"
+   "updated": "December 1, 2026"
   },
   {
    "id": "ball-lightning-sorcerer-endgame-starter-p200",
@@ -1652,7 +1652,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/ball_lightning.png",
    "variant": "Starter (P200)",
    "url": "https://d4builds.gg/builds/ball-lightning-sorcerer-endgame/?var=1",
-   "updated": "November 27, 2026"
+   "updated": "December 1, 2026"
   },
   {
    "id": "firewall-sorcerer-endgame-standard-build",

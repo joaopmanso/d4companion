@@ -5,9 +5,9 @@
  "build": "Shadow DoK Spin2Win Rogue",
  "variant": "Ultra Speed (P270)",
  "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/?var=0",
- "updated": "November 29, 2026",
+ "updated": "December 2, 2026",
  "author": "",
- "checked": "2026-11-30",
+ "checked": "2026-12-02",
  "tier": "A",
  "short": "Shadow Dance of Knives",
  "slots": {
@@ -283,11 +283,11 @@
   "ring2": {
    "name": "Ring 2",
    "item": {
-    "name": "Aspect of Encircling Blades",
-    "kind": "legendary",
+    "name": "Crushing Aspect",
+    "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Encircling Blades\nCodex • Rogue\nCutthroat Skills deal x [40 - 55%] increased damage. This bonus increases to x [51 - 70%] against Injured enemies.\nCritical Strike Chance\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nCooldown Reduction\nImbuement Potency\n+1 Set count to \nWay of the Blurring Blade\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Crushing Aspect\nCodex • Rogue\nWhile Fortified, you deal x [45 - 65%] increased damage.\nDamage Over Time Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDexterity\nImbuement Potency\n+1 Set count to \nSpellbound Steel\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "critChance",
