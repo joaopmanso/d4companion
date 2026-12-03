@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:17:17.764Z",
+ "updated": "2026-12-03T07:09:55.187Z",
  "classes": [
   {
    "name": "Barbarian",
@@ -239,6 +239,12 @@
      "name": "Abyssal Colossus",
      "className": "Warlock",
      "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/abyssal_colossus.png",
+     "url": "https://d4builds.gg/tierlist/null"
+    },
+    {
+     "name": "Shield Charge",
+     "className": "Paladin",
+     "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/shield_charge.png",
      "url": "https://d4builds.gg/tierlist/null"
     }
    ]
@@ -536,7 +542,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/whirlwind.png",
    "variant": "Immortal (Selig)",
    "url": "https://d4builds.gg/builds/whirlwind-barbarian-endgame/?var=2",
-   "updated": "December 1, 2026"
+   "updated": "December 3, 2026"
   },
   {
    "id": "whirlwind-barbarian-endgame-immortal-speed-130",
@@ -560,7 +566,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/whirlwind.png",
    "variant": "LIFE Stacker (P230) PTR 147",
    "url": "https://d4builds.gg/builds/whirlwind-barbarian-endgame/?var=1",
-   "updated": "December 1, 2026"
+   "updated": "December 3, 2026"
   },
   {
    "id": "whirlwind-barbarian-endgame-starter-no-mythic-p200",
@@ -572,7 +578,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/whirlwind.png",
    "variant": "Starter No Mythic (P200) ",
    "url": "https://d4builds.gg/builds/whirlwind-barbarian-endgame/?var=0",
-   "updated": "December 1, 2026"
+   "updated": "December 3, 2026"
   },
   {
    "id": "ancients-barbarian-endgame-standard-build",
@@ -1328,7 +1334,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/flurry.png",
    "variant": "Lucion (P300)",
    "url": "https://d4builds.gg/builds/flurry-rogue-endgame/?var=1",
-   "updated": "November 28, 2026"
+   "updated": "December 2, 2026"
   },
   {
    "id": "flurry-rogue-endgame-speed-nameless-p300",
@@ -1340,7 +1346,19 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/flurry.png",
    "variant": "Speed Nameless (P300)",
    "url": "https://d4builds.gg/builds/flurry-rogue-endgame/?var=0",
-   "updated": "November 28, 2026"
+   "updated": "December 2, 2026"
+  },
+  {
+   "id": "flurry-rogue-endgame-starter-p200-currently-playing",
+   "site": "d4builds",
+   "className": "Rogue",
+   "build": "Dance of Knives Spin2Win Poison",
+   "short": "Flurry Dance of Knives",
+   "tier": "S",
+   "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/flurry.png",
+   "variant": "Starter (P200 Currently Playing)",
+   "url": "https://d4builds.gg/builds/flurry-rogue-endgame/?var=2",
+   "updated": "December 2, 2026"
   },
   {
    "id": "flurry-rogue-endgame-starter-p200",
@@ -1376,7 +1394,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/rain_of_arrows.png",
    "variant": "Immortal Rogue (3 Unique Charms)",
    "url": "https://d4builds.gg/builds/rain-of-arrows-rogue-endgame/?var=1",
-   "updated": "November 30, 2026"
+   "updated": "December 3, 2026"
   },
   {
    "id": "rain-of-arrows-rogue-endgame-life-stacker-2-sets-p220",
@@ -1386,9 +1404,9 @@
    "short": "Rain of Arrows",
    "tier": "S",
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/rain_of_arrows.png",
-   "variant": "Life Stacker 2 Sets (P220)",
+   "variant": "Life Stacker 2 Sets (P220 )",
    "url": "https://d4builds.gg/builds/rain-of-arrows-rogue-endgame/?var=0",
-   "updated": "November 30, 2026"
+   "updated": "December 3, 2026"
   },
   {
    "id": "rain-of-arrows-rogue-endgame-speed-farm-perma-step",
@@ -1403,6 +1421,18 @@
    "updated": "November 30, 2026"
   },
   {
+   "id": "rain-of-arrows-rogue-endgame-speed-farm-perma-step-currently-playing",
+   "site": "d4builds",
+   "className": "Rogue",
+   "build": "Rain of Arrows RoA Rogue",
+   "short": "Rain of Arrows",
+   "tier": "S",
+   "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/rain_of_arrows.png",
+   "variant": "Speed Farm Perma Step Currently Playing",
+   "url": "https://d4builds.gg/builds/rain-of-arrows-rogue-endgame/?var=2",
+   "updated": "December 3, 2026"
+  },
+  {
    "id": "rain-of-arrows-rogue-endgame-starter-p200",
    "site": "d4builds",
    "className": "Rogue",
@@ -1412,7 +1442,7 @@
    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/rain_of_arrows.png",
    "variant": "Starter (P200)",
    "url": "https://d4builds.gg/builds/rain-of-arrows-rogue-endgame/?var=3",
-   "updated": "November 30, 2026"
+   "updated": "December 3, 2026"
   },
   {
    "id": "dance-of-knives-rogue-endgame-standard-build",

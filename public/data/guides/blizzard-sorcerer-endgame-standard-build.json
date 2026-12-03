@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/blizzard-sorcerer-endgame/?var=0",
  "updated": "November 29, 2026",
  "author": "",
- "checked": "2026-11-30",
+ "checked": "2026-12-03",
  "tier": "A",
  "short": "Blizzard",
  "slots": {
@@ -424,7 +424,7 @@
     "set": "Breath of the Frozen Sea",
     "mythic": false,
     "affix": "Frost Skills",
-    "tip": "Berú of the Frozen Sea\nFrost Skills\nBreath of the Frozen Sea\nPhoba of the Frozen Sea\nFer of the Frozen Sea\nMlor of the Frozen Sea\nLinta of the Frozen Sea\nBerú of the Frozen Sea\nBreath of the Frozen Sea\n(2) Set: Frost Skills deal 70% of their direct damage as bonus Frostbite over 12 seconds.\n(3) Set: You cannot be Chilled or Frozen. Your Maximum Life and Barrier generation is increased by x30%.\n(5) Set: Frost Skill damage is increased by x200%. Freezing enemies or when enemies become Unstoppable consumes all Frostbite on them, dealing its remaining damage instantly. Mana Cost of Frost skills reduced by 30%."
+    "tip": "Berú of the Frozen Sea\nFrost Skills\nBreath of the Frozen Sea\nPhoba of the Frozen Sea\nFer of the Frozen Sea\nMlor of the Frozen Sea\nLinta of the Frozen Sea\nBerú of the Frozen Sea\nBreath of the Frozen Sea\n(2) Set: Frost Skills deal 70% of their direct damage as bonus Frostbite over 12 seconds.\n(3) Set: You cannot be Chilled or Frozen. Your Maximum Life and Barrier generation is increased by x30%.\n(5) Set: Frost Skill damage is increased by x200% and Mana Costs are reduced by 30%. Attempting to Freeze enemies consumes all Frostbite on them, dealing its remaining damage instantly."
    },
    {
     "name": "Hellfire Torch",
@@ -440,7 +440,7 @@
     "set": "Breath of the Frozen Sea",
     "mythic": false,
     "affix": "Frost Skills",
-    "tip": "Fer of the Frozen Sea\nFrost Skills\nBreath of the Frozen Sea\nPhoba of the Frozen Sea\nFer of the Frozen Sea\nMlor of the Frozen Sea\nLinta of the Frozen Sea\nBerú of the Frozen Sea\nBreath of the Frozen Sea\n(2) Set: Frost Skills deal 70% of their direct damage as bonus Frostbite over 12 seconds.\n(3) Set: You cannot be Chilled or Frozen. Your Maximum Life and Barrier generation is increased by x30%.\n(5) Set: Frost Skill damage is increased by x200%. Freezing enemies or when enemies become Unstoppable consumes all Frostbite on them, dealing its remaining damage instantly. Mana Cost of Frost skills reduced by 30%."
+    "tip": "Fer of the Frozen Sea\nFrost Skills\nBreath of the Frozen Sea\nPhoba of the Frozen Sea\nFer of the Frozen Sea\nMlor of the Frozen Sea\nLinta of the Frozen Sea\nBerú of the Frozen Sea\nBreath of the Frozen Sea\n(2) Set: Frost Skills deal 70% of their direct damage as bonus Frostbite over 12 seconds.\n(3) Set: You cannot be Chilled or Frozen. Your Maximum Life and Barrier generation is increased by x30%.\n(5) Set: Frost Skill damage is increased by x200% and Mana Costs are reduced by 30%. Attempting to Freeze enemies consumes all Frostbite on them, dealing its remaining damage instantly."
    }
   ]
  },

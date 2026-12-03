@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/dance-of-knives-rogue-endgame/?var=3",
  "updated": "December 2, 2026",
  "author": "",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "tier": "A",
  "short": "Shadow Dance of Knives",
  "slots": {
@@ -451,7 +451,7 @@
     "set": "Way of the Blurring Blade",
     "mythic": false,
     "affix": "Cutthroat Skills",
-    "tip": "Berú of the Blurring Blade\nCutthroat Skills\nWay of the Blurring Blade\nPhoba of the Blurring Blade\nFer of the Blurring Blade\nMlor of the Blurring Blade\nLinta of the Blurring Blade\nBerú of the Blurring Blade\nWay of the Blurring Blade\n(2) Set: Cutthroat Skills deal x60% increased damage. Stabbing an enemy in the back with a Cutthroat Skill deals x10% increased Critical Strike Damage.\n(3) Set: Casting an Agility Skill grants you 30% Damage Reduction for 8 seconds and Slows Nearby enemy Small Missiles by 80% for 4 seconds.\n(5) Set: After stabbing an enemy in the back or Critically Striking an enemy, your senses heighten, allowing all your hits to count as backstabs and granting x40% increased Cast Speed and x250% increased damage for 4 seconds. Cutthroat Skill backstabs have a 10% chance to make your next Agility Skill free to Cast, up to a maximum of 3."
+    "tip": "Berú of the Blurring Blade\nCutthroat Skills\nWay of the Blurring Blade\nPhoba of the Blurring Blade\nFer of the Blurring Blade\nMlor of the Blurring Blade\nLinta of the Blurring Blade\nBerú of the Blurring Blade\nWay of the Blurring Blade\n(2) Set: Cutthroat Skills deal x60% increased damage. Stabbing an enemy in the back with a Cutthroat Skill deals x10% increased Critical Strike Damage.\n(3) Set: Casting an Agility Skill grants you 30% Damage Reduction for 8 seconds and Slows Nearby enemy Small Missiles by 80% for 4 seconds.\n(5) Set: After stabbing an enemy in the back or Critically Striking an enemy, your senses heighten, allowing all your Cutthroat hits to count as backstabs and granting x40% increased Cast Speed and x250% increased damage for 4 seconds. Cutthroat Skill backstabs have a 10% chance to make your next Agility Skill free to Cast, up to a maximum of 3."
    },
    {
     "name": "Fer of the Blurring Blade",
@@ -459,7 +459,7 @@
     "set": "Way of the Blurring Blade",
     "mythic": false,
     "affix": "Cutthroat Skills",
-    "tip": "Fer of the Blurring Blade\nCutthroat Skills\nWay of the Blurring Blade\nPhoba of the Blurring Blade\nFer of the Blurring Blade\nMlor of the Blurring Blade\nLinta of the Blurring Blade\nBerú of the Blurring Blade\nWay of the Blurring Blade\n(2) Set: Cutthroat Skills deal x60% increased damage. Stabbing an enemy in the back with a Cutthroat Skill deals x10% increased Critical Strike Damage.\n(3) Set: Casting an Agility Skill grants you 30% Damage Reduction for 8 seconds and Slows Nearby enemy Small Missiles by 80% for 4 seconds.\n(5) Set: After stabbing an enemy in the back or Critically Striking an enemy, your senses heighten, allowing all your hits to count as backstabs and granting x40% increased Cast Speed and x250% increased damage for 4 seconds. Cutthroat Skill backstabs have a 10% chance to make your next Agility Skill free to Cast, up to a maximum of 3."
+    "tip": "Fer of the Blurring Blade\nCutthroat Skills\nWay of the Blurring Blade\nPhoba of the Blurring Blade\nFer of the Blurring Blade\nMlor of the Blurring Blade\nLinta of the Blurring Blade\nBerú of the Blurring Blade\nWay of the Blurring Blade\n(2) Set: Cutthroat Skills deal x60% increased damage. Stabbing an enemy in the back with a Cutthroat Skill deals x10% increased Critical Strike Damage.\n(3) Set: Casting an Agility Skill grants you 30% Damage Reduction for 8 seconds and Slows Nearby enemy Small Missiles by 80% for 4 seconds.\n(5) Set: After stabbing an enemy in the back or Critically Striking an enemy, your senses heighten, allowing all your Cutthroat hits to count as backstabs and granting x40% increased Cast Speed and x250% increased damage for 4 seconds. Cutthroat Skill backstabs have a 10% chance to make your next Agility Skill free to Cast, up to a maximum of 3."
    }
   ]
  },

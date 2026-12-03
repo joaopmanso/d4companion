@@ -5,9 +5,9 @@
  "build": "Dance of Knives Spin2Win Poison",
  "variant": "Speed Nameless (P300)",
  "url": "https://d4builds.gg/builds/flurry-rogue-endgame/?var=0",
- "updated": "November 28, 2026",
+ "updated": "December 2, 2026",
  "author": "",
- "checked": "2026-11-29",
+ "checked": "2026-12-03",
  "tier": "S",
  "short": "Flurry Dance of Knives",
  "slots": {
@@ -418,7 +418,7 @@
     "set": "Spellbound Steel",
     "mythic": false,
     "affix": "Imbuement Skills",
-    "tip": "Fer of Spellbound Steel\nImbuement Skills\nSpellbound Steel\nPhoba of Spellbound Steel\nFer of Spellbound Steel\nMlor of Spellbound Steel\nLinta of Spellbound Steel\nBerú of Spellbound Steel\nSpellbound Steel\n(2) Set: Lucky Hit: Imbued Skills have up to a 50% chance to activate Inner Sight. While Inner Sight is active, Imbueable Skills are Shadow Imbued by default. Imbued Skills deal x60% increased damage.\n(3) Set: Automatically drink a free Healing Potion every 4 seconds. Drinking a Healing Potion increases your Maximum Life by 40% for 8 seconds.\n(5) Set: Your Imbuements gain all of their Side Upgrades, their potency is increased by x200%, and grant +50% Lucky Hit Chance while active. While Inner Sight is active, your Imbueable Skills apply all Imbuements."
+    "tip": "Fer of Spellbound Steel\nImbuement Skills\nSpellbound Steel\nPhoba of Spellbound Steel\nFer of Spellbound Steel\nMlor of Spellbound Steel\nLinta of Spellbound Steel\nBerú of Spellbound Steel\nSpellbound Steel\n(2) Set: Lucky Hit: Imbued Skills have up to a 50% chance to activate Inner Sight. While Inner Sight is active, Imbueable Skills are Shadow Imbued by default. Imbued Skills deal 60% increased damage.\n(3) Set: Your Maximum Life is increased by 40% and you heal for 10% of your Maximum Life every 1 second.\n(5) Set: Your Imbuements gain all of their Side Upgrades, their potency is increased by x200%, and grant +50% Lucky Hit Chance while active. While Inner Sight is active, your Imbueable Skills apply all Imbuements."
    },
    {
     "name": "Blood-Mad Idol",
@@ -434,7 +434,7 @@
     "set": "Spellbound Steel",
     "mythic": false,
     "affix": "Imbuement Skills",
-    "tip": "Berú of Spellbound Steel\nImbuement Skills\nSpellbound Steel\nPhoba of Spellbound Steel\nFer of Spellbound Steel\nMlor of Spellbound Steel\nLinta of Spellbound Steel\nBerú of Spellbound Steel\nSpellbound Steel\n(2) Set: Lucky Hit: Imbued Skills have up to a 50% chance to activate Inner Sight. While Inner Sight is active, Imbueable Skills are Shadow Imbued by default. Imbued Skills deal x60% increased damage.\n(3) Set: Automatically drink a free Healing Potion every 4 seconds. Drinking a Healing Potion increases your Maximum Life by 40% for 8 seconds.\n(5) Set: Your Imbuements gain all of their Side Upgrades, their potency is increased by x200%, and grant +50% Lucky Hit Chance while active. While Inner Sight is active, your Imbueable Skills apply all Imbuements."
+    "tip": "Berú of Spellbound Steel\nImbuement Skills\nSpellbound Steel\nPhoba of Spellbound Steel\nFer of Spellbound Steel\nMlor of Spellbound Steel\nLinta of Spellbound Steel\nBerú of Spellbound Steel\nSpellbound Steel\n(2) Set: Lucky Hit: Imbued Skills have up to a 50% chance to activate Inner Sight. While Inner Sight is active, Imbueable Skills are Shadow Imbued by default. Imbued Skills deal 60% increased damage.\n(3) Set: Your Maximum Life is increased by 40% and you heal for 10% of your Maximum Life every 1 second.\n(5) Set: Your Imbuements gain all of their Side Upgrades, their potency is increased by x200%, and grant +50% Lucky Hit Chance while active. While Inner Sight is active, your Imbueable Skills apply all Imbuements."
    },
    {
     "name": "Hellfire Torch",

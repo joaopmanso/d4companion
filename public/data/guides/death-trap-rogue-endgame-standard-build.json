@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/death-trap-rogue-endgame/?var=0",
  "updated": "November 29, 2026",
  "author": "",
- "checked": "2026-11-30",
+ "checked": "2026-12-03",
  "tier": "A",
  "short": "Death Trap",
  "slots": {
@@ -469,7 +469,7 @@
     "set": "Applied Alchemy",
     "mythic": false,
     "affix": "Trap Skills",
-    "tip": "Berú of Applied Alchemy\nTrap Skills\nApplied Alchemy\nPhoba of Applied Alchemy\nFer of Applied Alchemy\nMlor of Applied Alchemy\nLinta of Applied Alchemy\nBerú of Applied Alchemy\nApplied Alchemy\n(2) Set: Your Grenade and Trap Skills deal x60% increased damage. Casting a Grenade or Trap Skill reduces the active Cooldown of your Grenade and Trap Skills by 1 second.\n(3) Set: Gain 5% Damage Reduction for every Grenade or Trap Skill Casted within the last 12 seconds, up to 5%.\n(5) Set: Casting a Grenade or Trap Skill triggers a cluster of exploding Stun Grenades that deal [X] total Physical damage and Stun enemies for 1 second. Enemies hit by Stun Grenades take x250% increased damage from your Grenade and Trap Skills for 6 seconds."
+    "tip": "Berú of Applied Alchemy\nTrap Skills\nApplied Alchemy\nPhoba of Applied Alchemy\nFer of Applied Alchemy\nMlor of Applied Alchemy\nLinta of Applied Alchemy\nBerú of Applied Alchemy\nApplied Alchemy\n(2) Set: Your Grenade and Trap Skills deal x60% increased damage. Casting a Grenade or Trap Skill reduces the active Cooldown of your Grenade and Trap Skills by 1 second.\n(3) Set: Gain 5% Damage Reduction for every Grenade or Trap Skill Casted within the last 12 seconds, up to 30%.\n(5) Set: Casting a Grenade or Trap Skill triggers a cluster of exploding Stun Grenades that deal [X] total Physical damage and Stun enemies for 1 second. Enemies hit by Stun Grenades take x250% increased damage from your Grenade and Trap Skills for 6 seconds."
    },
    {
     "name": "Fer of Applied Alchemy",
@@ -477,7 +477,7 @@
     "set": "Applied Alchemy",
     "mythic": false,
     "affix": "Trap Skills",
-    "tip": "Fer of Applied Alchemy\nTrap Skills\nApplied Alchemy\nPhoba of Applied Alchemy\nFer of Applied Alchemy\nMlor of Applied Alchemy\nLinta of Applied Alchemy\nBerú of Applied Alchemy\nApplied Alchemy\n(2) Set: Your Grenade and Trap Skills deal x60% increased damage. Casting a Grenade or Trap Skill reduces the active Cooldown of your Grenade and Trap Skills by 1 second.\n(3) Set: Gain 5% Damage Reduction for every Grenade or Trap Skill Casted within the last 12 seconds, up to 5%.\n(5) Set: Casting a Grenade or Trap Skill triggers a cluster of exploding Stun Grenades that deal [X] total Physical damage and Stun enemies for 1 second. Enemies hit by Stun Grenades take x250% increased damage from your Grenade and Trap Skills for 6 seconds."
+    "tip": "Fer of Applied Alchemy\nTrap Skills\nApplied Alchemy\nPhoba of Applied Alchemy\nFer of Applied Alchemy\nMlor of Applied Alchemy\nLinta of Applied Alchemy\nBerú of Applied Alchemy\nApplied Alchemy\n(2) Set: Your Grenade and Trap Skills deal x60% increased damage. Casting a Grenade or Trap Skill reduces the active Cooldown of your Grenade and Trap Skills by 1 second.\n(3) Set: Gain 5% Damage Reduction for every Grenade or Trap Skill Casted within the last 12 seconds, up to 30%.\n(5) Set: Casting a Grenade or Trap Skill triggers a cluster of exploding Stun Grenades that deal [X] total Physical damage and Stun enemies for 1 second. Enemies hit by Stun Grenades take x250% increased damage from your Grenade and Trap Skills for 6 seconds."
    }
   ]
  },

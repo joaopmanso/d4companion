@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/auradin-paladin-endgame/?var=0",
  "updated": "November 27, 2026",
  "author": "",
- "checked": "2026-11-28",
+ "checked": "2026-12-03",
  "tier": "B",
  "short": "Auradin",
  "slots": {
@@ -407,7 +407,7 @@
     "set": "Cathan'S Iron Conviction",
     "mythic": false,
     "affix": "Aura Skills",
-    "tip": "Berú of Iron Conviction\nAura Skills\nCathan's Iron Conviction\nPhoba of Iron Conviction\nFer of Iron Conviction\nMlor of Iron Conviction\nLinta of Iron Conviction\nBerú of Iron Conviction\nCathan's Iron Conviction\n(2) Set: Gain 40% Aura Potency.\n(3) Set: You gain 30% Damage Reduction and your Auras Skills gain all of their Upgrades. Your Auras Skills actives no longer take Faith to Cast.\n(5) Set: You deal x80% increased damage and gain Conviction Aura, increasing the damage Nearby enemies take from all sources by x0.5% per Skill Rank you have in all your Aura Skills."
+    "tip": "Berú of Iron Conviction\nAura Skills\nCathan's Iron Conviction\nPhoba of Iron Conviction\nFer of Iron Conviction\nMlor of Iron Conviction\nLinta of Iron Conviction\nBerú of Iron Conviction\nCathan's Iron Conviction\n(2) Set: Gain 40% Aura Potency.\n(3) Set: You gain 30% Damage Reduction. Your Auras Skills gain all of their Variants and Upgrades. Your Auras Skills actives no longer take Faith to Cast.\n(5) Set: You deal x80% increased damage and gain Conviction Aura, increasing the damage Nearby enemies take from all sources by x0.5% per Skill Rank you have in all your Aura Skills."
    },
    {
     "name": "Fer of Iron Conviction",
@@ -415,7 +415,7 @@
     "set": "Cathan'S Iron Conviction",
     "mythic": false,
     "affix": "Cathan's Iron Conviction",
-    "tip": "Fer of Iron Conviction\nCathan's Iron Conviction\nPhoba of Iron Conviction\nFer of Iron Conviction\nMlor of Iron Conviction\nLinta of Iron Conviction\nBerú of Iron Conviction\nCathan's Iron Conviction\n(2) Set: Gain 40% Aura Potency.\n(3) Set: You gain 30% Damage Reduction and your Auras Skills gain all of their Upgrades. Your Auras Skills actives no longer take Faith to Cast.\n(5) Set: You deal x80% increased damage and gain Conviction Aura, increasing the damage Nearby enemies take from all sources by x0.5% per Skill Rank you have in all your Aura Skills."
+    "tip": "Fer of Iron Conviction\nCathan's Iron Conviction\nPhoba of Iron Conviction\nFer of Iron Conviction\nMlor of Iron Conviction\nLinta of Iron Conviction\nBerú of Iron Conviction\nCathan's Iron Conviction\n(2) Set: Gain 40% Aura Potency.\n(3) Set: You gain 30% Damage Reduction. Your Auras Skills gain all of their Variants and Upgrades. Your Auras Skills actives no longer take Faith to Cast.\n(5) Set: You deal x80% increased damage and gain Conviction Aura, increasing the damage Nearby enemies take from all sources by x0.5% per Skill Rank you have in all your Aura Skills."
    }
   ]
  },

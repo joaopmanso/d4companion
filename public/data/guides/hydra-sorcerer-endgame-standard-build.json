@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/hydra-sorcerer-endgame/?var=0",
  "updated": "November 29, 2026",
  "author": "",
- "checked": "2026-11-29",
+ "checked": "2026-12-03",
  "tier": "",
  "short": "Hydra - Sorcerer",
  "slots": {
@@ -344,7 +344,7 @@
     "set": "Tiraj'S Uncanny Insight",
     "mythic": false,
     "affix": "Conjuration Skills",
-    "tip": "Fer of Uncanny Insight\nConjuration Skills\nTiraj's Uncanny Insight\nPhoba of Uncanny Insight\nFer of Uncanny Insight\nMlor of Uncanny Insight\nLinta of Uncanny Insight\nBerú of Uncanny Insight\nTiraj's Uncanny Insight\n(2) Set: Your Conjuration Skills gain all of their side upgrades and now Weaken enemies for 3 seconds. Conjurations deal x60% increased damage.\n(3) Set: Casting Conjurations grants you +5% Damage Reduction for 5 seconds, to a max of +30%. Casts stack but do not refresh duration.\n(5) Set: Gain the Enchantment effect of each equipped Conjuration Skill and they deal x200% increased damage."
+    "tip": "Fer of Uncanny Insight\nConjuration Skills\nTiraj's Uncanny Insight\nPhoba of Uncanny Insight\nFer of Uncanny Insight\nMlor of Uncanny Insight\nLinta of Uncanny Insight\nBerú of Uncanny Insight\nTiraj's Uncanny Insight\n(2) Set: Your Conjuration Skills deal x60% increased damage, gain all Upgrades for free, and Weaken enemies for 3 seconds.\n(3) Set: Casting Conjurations grants you +5% Damage Reduction for 5 seconds, to a max of +30%. Casts stack but do not refresh duration.\n(5) Set: Gain the Enchantment effect of each equipped Conjuration Skill and they deal x200% increased damage."
    },
    {
     "name": "Linta of Uncanny Insight",
@@ -352,7 +352,7 @@
     "set": "Tiraj'S Uncanny Insight",
     "mythic": false,
     "affix": "Conjuration Skills",
-    "tip": "Linta of Uncanny Insight\nConjuration Skills\nTiraj's Uncanny Insight\nPhoba of Uncanny Insight\nFer of Uncanny Insight\nMlor of Uncanny Insight\nLinta of Uncanny Insight\nBerú of Uncanny Insight\nTiraj's Uncanny Insight\n(2) Set: Your Conjuration Skills gain all of their side upgrades and now Weaken enemies for 3 seconds. Conjurations deal x60% increased damage.\n(3) Set: Casting Conjurations grants you +5% Damage Reduction for 5 seconds, to a max of +30%. Casts stack but do not refresh duration.\n(5) Set: Gain the Enchantment effect of each equipped Conjuration Skill and they deal x200% increased damage."
+    "tip": "Linta of Uncanny Insight\nConjuration Skills\nTiraj's Uncanny Insight\nPhoba of Uncanny Insight\nFer of Uncanny Insight\nMlor of Uncanny Insight\nLinta of Uncanny Insight\nBerú of Uncanny Insight\nTiraj's Uncanny Insight\n(2) Set: Your Conjuration Skills deal x60% increased damage, gain all Upgrades for free, and Weaken enemies for 3 seconds.\n(3) Set: Casting Conjurations grants you +5% Damage Reduction for 5 seconds, to a max of +30%. Casts stack but do not refresh duration.\n(5) Set: Gain the Enchantment effect of each equipped Conjuration Skill and they deal x200% increased damage."
    },
    {
     "name": "Berú of Uncanny Insight",
@@ -360,7 +360,7 @@
     "set": "Tiraj'S Uncanny Insight",
     "mythic": false,
     "affix": "Conjuration Skills",
-    "tip": "Berú of Uncanny Insight\nConjuration Skills\nTiraj's Uncanny Insight\nPhoba of Uncanny Insight\nFer of Uncanny Insight\nMlor of Uncanny Insight\nLinta of Uncanny Insight\nBerú of Uncanny Insight\nTiraj's Uncanny Insight\n(2) Set: Your Conjuration Skills gain all of their side upgrades and now Weaken enemies for 3 seconds. Conjurations deal x60% increased damage.\n(3) Set: Casting Conjurations grants you +5% Damage Reduction for 5 seconds, to a max of +30%. Casts stack but do not refresh duration.\n(5) Set: Gain the Enchantment effect of each equipped Conjuration Skill and they deal x200% increased damage."
+    "tip": "Berú of Uncanny Insight\nConjuration Skills\nTiraj's Uncanny Insight\nPhoba of Uncanny Insight\nFer of Uncanny Insight\nMlor of Uncanny Insight\nLinta of Uncanny Insight\nBerú of Uncanny Insight\nTiraj's Uncanny Insight\n(2) Set: Your Conjuration Skills deal x60% increased damage, gain all Upgrades for free, and Weaken enemies for 3 seconds.\n(3) Set: Casting Conjurations grants you +5% Damage Reduction for 5 seconds, to a max of +30%. Casts stack but do not refresh duration.\n(5) Set: Gain the Enchantment effect of each equipped Conjuration Skill and they deal x200% increased damage."
    },
    {
     "name": "Fer of the Frozen Sea",
@@ -368,7 +368,7 @@
     "set": "Breath of the Frozen Sea",
     "mythic": false,
     "affix": "Conjuration Skills",
-    "tip": "Fer of the Frozen Sea\nConjuration Skills\nBreath of the Frozen Sea\nPhoba of the Frozen Sea\nFer of the Frozen Sea\nMlor of the Frozen Sea\nLinta of the Frozen Sea\nBerú of the Frozen Sea\nBreath of the Frozen Sea\n(2) Set: Frost Skills deal 70% of their direct damage as bonus Frostbite over 12 seconds.\n(3) Set: You cannot be Chilled or Frozen. Your Maximum Life and Barrier generation is increased by x30%.\n(5) Set: Frost Skill damage is increased by x200%. Freezing enemies or when enemies become Unstoppable consumes all Frostbite on them, dealing its remaining damage instantly. Mana Cost of Frost skills reduced by 30%."
+    "tip": "Fer of the Frozen Sea\nConjuration Skills\nBreath of the Frozen Sea\nPhoba of the Frozen Sea\nFer of the Frozen Sea\nMlor of the Frozen Sea\nLinta of the Frozen Sea\nBerú of the Frozen Sea\nBreath of the Frozen Sea\n(2) Set: Frost Skills deal 70% of their direct damage as bonus Frostbite over 12 seconds.\n(3) Set: You cannot be Chilled or Frozen. Your Maximum Life and Barrier generation is increased by x30%.\n(5) Set: Frost Skill damage is increased by x200% and Mana Costs are reduced by 30%. Attempting to Freeze enemies consumes all Frostbite on them, dealing its remaining damage instantly."
    },
    {
     "name": "Hellfire Torch",
@@ -384,7 +384,7 @@
     "set": "Breath of the Frozen Sea",
     "mythic": false,
     "affix": "Conjuration Skills",
-    "tip": "Berú of the Frozen Sea\nConjuration Skills\nBreath of the Frozen Sea\nPhoba of the Frozen Sea\nFer of the Frozen Sea\nMlor of the Frozen Sea\nLinta of the Frozen Sea\nBerú of the Frozen Sea\nBreath of the Frozen Sea\n(2) Set: Frost Skills deal 70% of their direct damage as bonus Frostbite over 12 seconds.\n(3) Set: You cannot be Chilled or Frozen. Your Maximum Life and Barrier generation is increased by x30%.\n(5) Set: Frost Skill damage is increased by x200%. Freezing enemies or when enemies become Unstoppable consumes all Frostbite on them, dealing its remaining damage instantly. Mana Cost of Frost skills reduced by 30%."
+    "tip": "Berú of the Frozen Sea\nConjuration Skills\nBreath of the Frozen Sea\nPhoba of the Frozen Sea\nFer of the Frozen Sea\nMlor of the Frozen Sea\nLinta of the Frozen Sea\nBerú of the Frozen Sea\nBreath of the Frozen Sea\n(2) Set: Frost Skills deal 70% of their direct damage as bonus Frostbite over 12 seconds.\n(3) Set: You cannot be Chilled or Frozen. Your Maximum Life and Barrier generation is increased by x30%.\n(5) Set: Frost Skill damage is increased by x200% and Mana Costs are reduced by 30%. Attempting to Freeze enemies consumes all Frostbite on them, dealing its remaining damage instantly."
    }
   ]
  },

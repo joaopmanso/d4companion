@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/companion-druid-endgame/?var=0",
  "updated": "November 29, 2026",
  "author": "",
- "checked": "2026-11-30",
+ "checked": "2026-12-03",
  "tier": "A",
  "short": "Companion",
  "slots": {
@@ -407,7 +407,7 @@
     "set": "Nafain'S Bestiary",
     "mythic": false,
     "affix": "Companion Skills",
-    "tip": "Mlor of Nafain's Bestiary\nCompanion Skills\nNafain's Bestiary\nPhoba of Nafain's Bestiary\nFer of Nafain's Bestiary\nMlor of Nafain's Bestiary\nLinta of Nafain's Bestiary\nBerú of Nafain's Bestiary\nNafain's Bestiary\n(2) Set: Summon a Bear Companion that attacks enemies for 1 damage and may cast Battle Roar increasing the damage of all Companions by x60% for 10 seconds. (5 second cooldown)\n(3) Set: 30% of the damage you take is split between you and your Bear Companion. When you or your Bear Companion becomes Injured, your Bear Companion casts Debilitating Roar on enemies and fully heals.\n(5) Set: Gain 1 additional Bear and all other Companions of each type. Gain all Companion Side Upgrades for free and increases Companion Damage by x250%. Your Companions slightly grow in size."
+    "tip": "Mlor of Nafain's Bestiary\nCompanion Skills\nNafain's Bestiary\nPhoba of Nafain's Bestiary\nFer of Nafain's Bestiary\nMlor of Nafain's Bestiary\nLinta of Nafain's Bestiary\nBerú of Nafain's Bestiary\nNafain's Bestiary\n(2) Set: Summon a Bear Companion that attacks enemies for X damage and may cast Battle Roar increasing the damage of all Companions by x90% for 10 seconds. (5 second cooldown)\n(3) Set: 30% of the damage you take is split between you and your Bear Companion. When you or your Bear Companion becomes Injured, your Bear Companion casts Debilitating Roar on enemies and fully heals.\n(5) Set: Gain 1 additional Bear and all other Companions of each type. Gain x250% increased Companion damage and all Companion Upgrades for free."
    },
    {
     "name": "Accord of the Wilds",
@@ -424,7 +424,7 @@
     "set": "Nafain'S Bestiary",
     "mythic": false,
     "affix": "Companion Skills",
-    "tip": "Phoba of Nafain's Bestiary\nCompanion Skills\nNafain's Bestiary\nPhoba of Nafain's Bestiary\nFer of Nafain's Bestiary\nMlor of Nafain's Bestiary\nLinta of Nafain's Bestiary\nBerú of Nafain's Bestiary\nNafain's Bestiary\n(2) Set: Summon a Bear Companion that attacks enemies for 1 damage and may cast Battle Roar increasing the damage of all Companions by x60% for 10 seconds. (5 second cooldown)\n(3) Set: 30% of the damage you take is split between you and your Bear Companion. When you or your Bear Companion becomes Injured, your Bear Companion casts Debilitating Roar on enemies and fully heals.\n(5) Set: Gain 1 additional Bear and all other Companions of each type. Gain all Companion Side Upgrades for free and increases Companion Damage by x250%. Your Companions slightly grow in size."
+    "tip": "Phoba of Nafain's Bestiary\nCompanion Skills\nNafain's Bestiary\nPhoba of Nafain's Bestiary\nFer of Nafain's Bestiary\nMlor of Nafain's Bestiary\nLinta of Nafain's Bestiary\nBerú of Nafain's Bestiary\nNafain's Bestiary\n(2) Set: Summon a Bear Companion that attacks enemies for X damage and may cast Battle Roar increasing the damage of all Companions by x90% for 10 seconds. (5 second cooldown)\n(3) Set: 30% of the damage you take is split between you and your Bear Companion. When you or your Bear Companion becomes Injured, your Bear Companion casts Debilitating Roar on enemies and fully heals.\n(5) Set: Gain 1 additional Bear and all other Companions of each type. Gain x250% increased Companion damage and all Companion Upgrades for free."
    },
    {
     "name": "Hellfire Torch",
@@ -440,7 +440,7 @@
     "set": "Song of the Old Mountain",
     "mythic": false,
     "affix": "Companion Skills",
-    "tip": "Fer of the Old Mountain\nCompanion Skills\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x20% for 4 seconds. Enemies become Fossilized at 3 stacks, Petrifying them for 5 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 300% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
+    "tip": "Fer of the Old Mountain\nCompanion Skills\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Earth Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from you by x20% for 4 seconds. Enemies become Fossilized at 3 stacks, Petrifying them for 5 seconds. Petrified enemies are Stunned and take x100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 300% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
    },
    {
     "name": "Berú of the Old Mountain",
@@ -448,7 +448,7 @@
     "set": "Song of the Old Mountain",
     "mythic": false,
     "affix": "Companion Skills",
-    "tip": "Berú of the Old Mountain\nCompanion Skills\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from your Skills by x20% for 4 seconds. Enemies become Fossilized at 3 stacks, Petrifying them for 5 seconds. Petrified enemies are Stunned and take 100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 300% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
+    "tip": "Berú of the Old Mountain\nCompanion Skills\nSong of the Old Mountain\nPhoba of the Old Mountain\nFer of the Old Mountain\nMlor of the Old Mountain\nLinta of the Old Mountain\nBerú of the Old Mountain\nSong of the Old Mountain\n(2) Set: Your Earth Skills Fossilize enemies, reducing their movement speed by 15% and increasing the damage they take from you by x20% for 4 seconds. Enemies become Fossilized at 3 stacks, Petrifying them for 5 seconds. Petrified enemies are Stunned and take x100% bonus Critical Strike Damage.\n(3) Set: Fossilizing enemies grants 30% Damage Reduction for 15 seconds.\n(5) Set: Petrified enemies absorb your damage dealt and will explode for 300% of the amount absorbed when Petrify expires or if the absorbed damage exceeds the target's remaining Life."
    }
   ]
  },

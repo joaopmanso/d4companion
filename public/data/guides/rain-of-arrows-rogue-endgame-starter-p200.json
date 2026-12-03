@@ -5,9 +5,9 @@
  "build": "Rain of Arrows RoA Rogue",
  "variant": "Starter (P200)",
  "url": "https://d4builds.gg/builds/rain-of-arrows-rogue-endgame/?var=3",
- "updated": "November 30, 2026",
+ "updated": "December 3, 2026",
  "author": "",
- "checked": "2026-11-30",
+ "checked": "2026-12-03",
  "tier": "S",
  "short": "Rain of Arrows",
  "slots": {
@@ -474,7 +474,7 @@
     "set": "Nilfur'S Narrow Eye",
     "mythic": false,
     "affix": "Marksman Skills",
-    "tip": "Fer of the Narrow Eye\nMarksman Skills\nNilfur's Narrow Eye\nPhoba of the Narrow Eye\nFer of the Narrow Eye\nMlor of the Narrow Eye\nLinta of the Narrow Eye\nBerú of the Narrow Eye\nNilfur's Narrow Eye\n(2) Set: When you Cast a Marksman Basic Skill, you gain a stack of Vengeance, which grants +3% increased Movement Speed and x15% increased damage for your Marksman Skills. Vengeance stacks up to 5 times and loses 1 stack every 8 seconds.\n(3) Set: While you have Vengeance, you gain 1 Dark Shroud shadow every 2 seconds. You also gain 30% Damage Reduction whenever you have at least 1 shadow and Knockback Close enemies when you lose a shadow.\n(5) Set: While you have Vengeance, your Marksman Skills deal x200% increased damage and range, and you trigger the last Marksman Basic Skill you used 3 times whenever you Cast a Marksman Skill at a random enemy."
+    "tip": "Fer of the Narrow Eye\nMarksman Skills\nNilfur's Narrow Eye\nPhoba of the Narrow Eye\nFer of the Narrow Eye\nMlor of the Narrow Eye\nLinta of the Narrow Eye\nBerú of the Narrow Eye\nNilfur's Narrow Eye\n(2) Set: When you Cast a Marksman Basic Skill, you gain a stack of Vengeance, which grants +3% increased Movement Speed and x15% increased damage for your Marksman Skills. Vengeance stacks up to 5 times and loses 1 stack every 8 seconds.\n(3) Set: While you have Vengeance, you gain 1 Dark Shroud shadow every 2 seconds. You also gain 30% Damage Reduction whenever you have at least 1 shadow and Knockback Close enemies when you lose a shadow.\n(5) Set: While you have Vengeance, your Marksman Skills deal x200% increased damage and you trigger the last Marksman Basic Skill you used 3 times whenever you Cast a Marksman Skill at a targeted enemy."
    },
    {
     "name": "Berú of the Sightless",

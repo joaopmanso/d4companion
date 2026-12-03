@@ -7,7 +7,7 @@
  "url": "https://d4builds.gg/builds/golem-necromancer-endgame/?var=0",
  "updated": "November 29, 2026",
  "author": "",
- "checked": "2026-11-30",
+ "checked": "2026-12-03",
  "tier": "A",
  "short": "Golem",
  "slots": {
@@ -441,7 +441,7 @@
     "set": "Peace of the Black Shroud",
     "mythic": false,
     "affix": "Macabre Skills",
-    "tip": "Berú of the Black Shroud\nMacabre Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
+    "tip": "Berú of the Black Shroud\nMacabre Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are permanently Vulnerable, Weakened, Slowed by 85%, take x50% increased damage from you, and are Feared every 5 seconds."
    },
    {
     "name": "Fer of the Black Shroud",
@@ -449,7 +449,7 @@
     "set": "Peace of the Black Shroud",
     "mythic": false,
     "affix": "Macabre Skills",
-    "tip": "Fer of the Black Shroud\nMacabre Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are Vulnerable, Weakened, Slowed by 85%, Feared for 5 seconds, and take an additional x50% increased damage from you."
+    "tip": "Fer of the Black Shroud\nMacabre Skills\nPeace of the Black Shroud\nPhoba of the Black Shroud\nFer of the Black Shroud\nMlor of the Black Shroud\nLinta of the Black Shroud\nBerú of the Black Shroud\nPeace of the Black Shroud\n(2) Set: Your Darkness Skills deal 90% of their damage as additional Corrupting or Frostbite damage over 10 seconds.\n(3) Set: You gain 30% Damage Reduction for 5 seconds whenever you deal damage over time to an enemy.\n(5) Set: You deal x200% increased Shadow and Cold damage. Enemies who are Corrupted or Frostbitten for more than their remaining life are permanently Vulnerable, Weakened, Slowed by 85%, take x50% increased damage from you, and are Feared every 5 seconds."
    }
   ]
  },
