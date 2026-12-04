@@ -16115,7 +16115,8 @@
   "Trapper's Aspect": "Trapper's Aspect\nCodex • Rogue\nTrap Skills deal x [40 - 60%] increased damage to Vulnerable enemies.\nCooldown Reduction\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nTraps Arm Faster\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
   "Aspect of Alchemical Advantage": "Aspect of Alchemical Advantage\nRogue\nDealing Non-Physical damage increases your Attack Speed and Lucky Hit Chance by + [4 - 6%] for 8 seconds, up to + [40 - 60%].\nCooldown Reduction\nCritical Strike Damage Multiplier\nVulnerable Damage Multiplier\nAll Damage Multiplier\nCooldown Reduction\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
   "El'druin, Sword of Justice": "El'druin, Sword of Justice\nMythic Unique 1h Sword\nIndestructible\n179 Weapon Damage\n37.5% All Damage Multiplier\nCritical Strike Chance\nAttacks will smite enemies with less than [22 - 35%] Health.",
-  "Stone of Jordan": "Stone of Jordan\nUnique Ring\nPrimary Core Stat\nRanks to All Skills\nVulnerable Damage Multiplier\nDamage Over Time Multiplier\n`\nImbuement Potency\n+1 Set count to \nLegacy of the Sightless\nYour Resistances are each equal to your highest, and you deal x [15 - 25%] more damage of that Element."
+  "Stone of Jordan": "Stone of Jordan\nUnique Ring\nPrimary Core Stat\nRanks to All Skills\nVulnerable Damage Multiplier\nDamage Over Time Multiplier\n`\nImbuement Potency\n+1 Set count to \nLegacy of the Sightless\nYour Resistances are each equal to your highest, and you deal x [15 - 25%] more damage of that Element.",
+  "Accelerating Aspect": "Accelerating Aspect\nEvery Class\nCritical Strikes with Core Skills increase your Attack Speed by + [30 - 50%] for 5 seconds.\nAll Skills\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDamage Over Time Multiplier\nMovement Speed\nEarthstriker's Aspect\n+1 Set count to \nLegacy of the Sightless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
  },
  "catalog": {
   "items": {
@@ -16741,6 +16742,13 @@
     "kind": "unique",
     "slot": "Dual-Wield Weapon 1",
     "tip": "Misericorde\nUnique 1h Sword\nAll Damage Multiplier\nCooldown Reduction\nCritical Strike Damage Multiplier\nDexterity\nCritical Strike Chance\nLucky Hit: Dealing damage to an enemy affected by a Trap Skill has up to a 40% chance to:\n- Reduce the active Cooldowns of your Trap Skills by 30%\n- Increase your Trap Skill damage by x [9 - 12%] for 10 seconds, up to x [45 - 60%].\nRogue\nDropped By:\nBartuc"
+   },
+   "Accelerating Aspect": {
+    "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
+    "rarity": "legendary",
+    "kind": "aspect",
+    "slot": "Amulet",
+    "tip": "Accelerating Aspect\nEvery Class\nCritical Strikes with Core Skills increase your Attack Speed by + [30 - 50%] for 5 seconds.\nAll Skills\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDamage Over Time Multiplier\nMovement Speed\nEarthstriker's Aspect\n+1 Set count to \nLegacy of the Sightless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    }
   },
   "charms": {

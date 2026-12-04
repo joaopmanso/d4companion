@@ -2235,6 +2235,13 @@
  ],
  "aspects": [
   {
+   "name": "Accelerating Aspect",
+   "tip": "Accelerating Aspect\nEvery Class\nCritical Strikes with Core Skills increase your Attack Speed by + [30 - 50%] for 5 seconds.\nAll Skills\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDamage Over Time Multiplier\nMovement Speed\nEarthstriker's Aspect\n+1 Set count to \nLegacy of the Sightless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
+   "classes": [
+    "Rogue"
+   ]
+  },
+  {
    "name": "Archdruid's Aspect",
    "tip": "Archdruid's Aspect\nCodex • Druid\nGain an additional passive bonus for each Druid form:\n\n- Human: x [45 - 60%] increased damage to Distant enemies.\n- Werewolf: x [45 - 60%] increased Critical Strike Damage to Close enemies.\n- Werebear: x [45 - 60%] increased damage while you have Resolve\nWillpower\nCritical Strike Damage Multiplier\nMaximum Life\nPhysical Damage Multiplier\nCritical Strike Chance\nRush of the Red Wolf Moon\n: Werewolf Skill Damage\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)",
    "classes": [

@@ -5,9 +5,9 @@
  "build": "Whirlwind Barb",
  "variant": "Immortal (Selig)",
  "url": "https://d4builds.gg/builds/whirlwind-barbarian-endgame/?var=2",
- "updated": "December 3, 2026",
+ "updated": "December 4, 2026",
  "author": "",
- "checked": "2026-12-03",
+ "checked": "2026-12-04",
  "tier": "A",
  "short": "Whirlwind",
  "slots": {
@@ -245,7 +245,7 @@
     "Life On Hit",
     "Critical Strike Damage Multiplier",
     "Physical Damage",
-    "Sescheron's Fury: Damage"
+    "Berserker's Crucible: Elite Damage"
    ],
    "tempers": [
     [

@@ -5,9 +5,9 @@
  "build": "Dance of Knives Spin2Win Poison",
  "variant": "Speed Nameless (P300)",
  "url": "https://d4builds.gg/builds/flurry-rogue-endgame/?var=0",
- "updated": "December 2, 2026",
+ "updated": "December 4, 2026",
  "author": "",
- "checked": "2026-12-03",
+ "checked": "2026-12-04",
  "tier": "S",
  "short": "Flurry Dance of Knives",
  "slots": {
@@ -215,11 +215,11 @@
   "amulet": {
    "name": "Amulet",
    "item": {
-    "name": "Aspect of Malice",
-    "kind": "legendary",
+    "name": "Accelerating Aspect",
+    "kind": "aspect",
     "rarity": "legendary",
     "art": "https://sunderarmor.com/DIABLO4/Codex/1/offensive.png",
-    "tip": "Aspect of Malice\nCodex • Rogue\nYou deal x [40 - 55%] increased damage to Vulnerable enemies, and x [15 - 20%] increased damage to Knocked Down enemies.\nAll Skills\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDamage Over Time Multiplier\nImbuement Potency\nEarthstriker's Aspect\n+1 Set count to \nLegacy of the Sightless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
+    "tip": "Accelerating Aspect\nEvery Class\nCritical Strikes with Core Skills increase your Attack Speed by + [30 - 50%] for 5 seconds.\nAll Skills\nVulnerable Damage Multiplier\nAll Damage Multiplier\nDamage Over Time Multiplier\nMovement Speed\nEarthstriker's Aspect\n+1 Set count to \nLegacy of the Sightless\nGloves, Offhand, Shield, 1H Weapon, 2H Weapon (+100%), Ring, Amulet (+50%)"
    },
    "affixes": [
     "ranksAll",

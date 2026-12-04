@@ -5,9 +5,9 @@
  "build": "Whirlwind Barb",
  "variant": "Starter No Mythic (P200) ",
  "url": "https://d4builds.gg/builds/whirlwind-barbarian-endgame/?var=0",
- "updated": "December 3, 2026",
+ "updated": "December 4, 2026",
  "author": "",
- "checked": "2026-12-03",
+ "checked": "2026-12-04",
  "tier": "A",
  "short": "Whirlwind",
  "slots": {
@@ -208,7 +208,7 @@
     "Maximum Life",
     "Weapon Damage",
     "Critical Strike Damage Multiplier",
-    "Sescheron's Fury: Damage"
+    "Berserker's Crucible: Elite Damage"
    ],
    "tempers": [
     [
@@ -246,7 +246,7 @@
     "All Damage Multiplier",
     "Maximum Life",
     "Critical Strike Damage Multiplier",
-    "Horadric Affix"
+    "Berserker's Crucible: Elite Damage"
    ],
    "tempers": [
     [
@@ -393,7 +393,7 @@
     "Critical Strike Damage Multiplier",
     "Maximum Life",
     "Physical Damage",
-    "Horadric Affix"
+    "Berserker's Crucible: Elite Damage"
    ],
    "tempers": [
     [
@@ -560,9 +560,9 @@
     "tip": "Iron Skin\nRank 15\nDefensive\nCombat\nCooldown: 14 seconds\nSteel yourself for 3 seconds, increasing only your Maximum Life by 10% and gaining a Barrier that absorbs [84%] of your Maximum Life in damage.\nModifiers\nEnemies attacking you while Iron Skin is active become Weakened for 3 seconds.\nIncrease the Maximum Life granted from Iron Skin to 15%.\nIron Skin also grants Unstoppable and enemies that hit you are Knocked back.\nPhysical Damage"
    },
    {
-    "name": "1h Axe",
-    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/1h_axe.png",
-    "tip": "1h Axe\n+20% increased Critical Strike Chance.\nLucky Hit: Critical Strikes have up to a 55% chance to grant +12% increased Attack Speed for 2 seconds."
+    "name": "Polearm",
+    "icon": "https://sunderarmor.com/DIABLO4/Skills/VoH2/polearm.png",
+    "tip": "Polearm\nx15% increased Lucky Hit Chance.\nYou deal x15% increased damage while Healthy."
    }
   ],
   "prime": [],
